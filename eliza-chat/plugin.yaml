@@ -1,0 +1,23 @@
+name: eliza-chat
+label: ELIZA Chat
+kind: platform
+version: 0.6.0
+requires_hermes: ">=0.23"
+description: >
+  ELIZA Chat als Hermes-Plattform. Startet eine Node-Bridge mit @chat/core als
+  Ende-zu-Ende-verschlüsseltes Chat-Gerät; der Bot schreibt nur im Direktchat
+  mit seinem Besitzer.
+author: ELIZA AG
+requires_env:
+  - name: ELIZA_CHAT_URL
+    description: "Chat-Server, z.B. https://chat.myeliza.ch"
+    prompt: "Chat-Server"
+    password: false
+  - name: ELIZA_CHAT_TENANT
+    description: "Mandanten-Kürzel, z. B. muster für muster.myeliza.ch; steht in der Anleitung aus den Chat-Einstellungen"
+    prompt: "Mandanten-Kürzel (z. B. muster für muster.myeliza.ch)"
+    password: false
+  - name: ELIZA_CHAT_STORAGE_KEY
+    description: "Schlüssel für den Gerätespeicher (openssl rand -base64 32)"
+    prompt: "Speicherschlüssel"
+    password: true
