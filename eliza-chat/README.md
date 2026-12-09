@@ -358,3 +358,7 @@ einzig, dass ohne Node im PATH das von Hermes mitgebrachte läuft.
 **Update auf 0.6.0 (Installation aus GitHub):** Am Plugin selbst ändert sich nichts. Neu kommt es
 mit `hermes plugins install` aus GitHub statt als Paket; der Umstieg steht unter «Umstieg vom Paket
 (bis 0.5.1)». Ab 0.6.0 verlangt das Plugin Hermes v0.23 oder neuer.
+
+**Update auf 0.6.1 (Vorschau in ELIZA Mobile):** Plugin aktualisieren wie unter «Plugin
+aktualisieren». Danach zeigt ELIZA Mobile ab Version 2026.12.9 bei Nachrichten des Bots Absender
+und Text statt «Neue Nachricht». Kopplung, `.env` und Themen bleiben.

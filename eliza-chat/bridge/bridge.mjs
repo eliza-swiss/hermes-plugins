@@ -4,6 +4,8 @@ import { createInterface } from "node:readline";
 import { chmod, mkdir, readFile, readdir, stat, unlink, writeFile } from "node:fs/promises";
 import { basename, dirname, extname, join } from "node:path";
 import { chmodSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
+import { createHash, timingSafeEqual } from "node:crypto";
+import { createServer } from "node:http";
 //#region \0rolldown/runtime.js
 var __create = Object.create;
 var __defProp = Object.defineProperty;
@@ -95,6 +97,7 @@ var en_default = {
 	"{names} hinzugefügt": "{names} added",
 	"{who} hat „Nur Admins senden\" aktiviert": "{who} turned on “Only admins can send”",
 	"{who} hat „Nur Admins senden\" deaktiviert": "{who} turned off “Only admins can send”",
+	"{who} hat das Chatbild geändert": "{who} changed the chat photo",
 	"{who} hat das Gruppenbild geändert": "{who} changed the group photo",
 	"{who} hat die angeheftete Nachricht gelöst": "{who} unpinned the message",
 	"{who} hat die Gruppe in „{title}\" umbenannt": "{who} renamed the group to “{title}”",
@@ -360,6 +363,7 @@ var en_default = {
 	"Gruppe umbenennen": "Rename group",
 	"Gruppe verlassen": "Leave group",
 	"Gruppenbeschreibung (für alle Mitglieder, verschlüsselt; leer = entfernen):": "Group description (for all members, encrypted; empty = remove):",
+	"Chatbild ändern": "Change chat photo",
 	"Gruppenbild ändern": "Change group photo",
 	Gruppeninfo: "Group info",
 	"Handle (z. B. alice)": "Handle (e.g. alice)",
@@ -682,7 +686,36 @@ var en_default = {
 	"Vollbild beenden": "Exit full screen",
 	"Chats einblenden": "Show chats",
 	"Chats ausblenden": "Hide chats",
-	"Einmalansichten lassen sich nicht weiterleiten.": "View-once messages cannot be forwarded."
+	"Einmalansichten lassen sich nicht weiterleiten.": "View-once messages cannot be forwarded.",
+	"{name} ist schon Mitglied": "{name} is already a member",
+	"{name} wirklich aus dem Kanal entfernen?": "Really remove {name} from the channel?",
+	"Art des Bots": "Bot type",
+	Bot: "Bot",
+	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Really delete bot «{name}»? Its paired device will be disconnected and it will no longer post in channels.",
+	"Danach im Chat einen Kanal öffnen und den Bot in der Kanalinfo hinzufügen.": "Then open a channel in the chat and add the bot in the channel info.",
+	"Das gekoppelte Hermes-Gerät wird getrennt.": "The paired Hermes device will be disconnected.",
+	"Der Code ist einmal verwendbar und gültig bis {time}.": "The code can be used once and is valid until {time}.",
+	"Dienst-Bot": "Service bot",
+	"Dienst-Bot (schreibt nur in Kanäle)": "Service bot (only posts in channels)",
+	"Dienst-Bot {name} hinzufügen": "Add service bot {name}",
+	"Ein Dienst-Bot ist Mitglied. Was du hier schreibst, kann auch der Server lesen, auf dem er läuft.": "A service bot is a member. The server it runs on can also read what you write here.",
+	"Feste ID des Kanals für Nachrichten aus Skripten. Sie ändert sich beim Umbenennen nicht.": "Permanent channel ID for messages from scripts. It does not change when the channel is renamed.",
+	"ID für Skripte kopieren": "Copy ID for scripts",
+	"In ELIZA bei den Chat-Einstellungen eingeben. ELIZA koppelt damit den Dienst-Bot.": "Enter it in ELIZA in the chat settings. ELIZA uses it to pair the service bot.",
+	"Kopplungscode: {code}": "Pairing code: {code}",
+	"Persönlicher Bot": "Personal bot",
+	"Persönlicher Bot (z.B. Hermes)": "Personal bot (e.g. Hermes)",
+	"Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Its paired device will be disconnected and it will no longer post in channels.",
+	"Emoji auswählen": "Choose emoji",
+	"Symbol entfernen": "Remove icon",
+	"{who} hat den Kanal in „{title}\" umbenannt": "{who} renamed the channel to “{title}”",
+	"Name des Kanals (für alle Abonnenten, verschlüsselt):": "Channel name (for all subscribers, encrypted):",
+	"Kanal umbenennen": "Rename channel",
+	"Kanal umbenannt": "Channel renamed",
+	"Bot umbenennen": "Rename bot",
+	"Thema umbenennen": "Rename topic",
+	"Kanalbild ändern": "Change channel photo",
+	"{who} hat das Kanalbild geändert": "{who} changed the channel photo"
 };
 var fr_default = {
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Il manque encore ton historique antérieur sur cet appareil. Si tu révoques l’autre appareil maintenant, il risque d’être perdu.",
@@ -734,6 +767,7 @@ var fr_default = {
 	"{names} hinzugefügt": "Ajouté : {names}",
 	"{who} hat „Nur Admins senden\" aktiviert": "{who} a activé « Envoi réservé aux admins »",
 	"{who} hat „Nur Admins senden\" deaktiviert": "{who} a désactivé « Envoi réservé aux admins »",
+	"{who} hat das Chatbild geändert": "{who} a changé la photo du chat",
 	"{who} hat das Gruppenbild geändert": "{who} a changé la photo du groupe",
 	"{who} hat die angeheftete Nachricht gelöst": "{who} a désépinglé le message",
 	"{who} hat die Gruppe in „{title}\" umbenannt": "{who} a renommé le groupe en « {title} »",
@@ -999,6 +1033,7 @@ var fr_default = {
 	"Gruppe umbenennen": "Renommer le groupe",
 	"Gruppe verlassen": "Quitter le groupe",
 	"Gruppenbeschreibung (für alle Mitglieder, verschlüsselt; leer = entfernen):": "Description du groupe (pour tous les membres, chiffrée ; vide = supprimer) :",
+	"Chatbild ändern": "Changer la photo du chat",
 	"Gruppenbild ändern": "Changer la photo du groupe",
 	Gruppeninfo: "Infos du groupe",
 	"Handle (z. B. alice)": "Identifiant (p. ex. alice)",
@@ -1321,7 +1356,36 @@ var fr_default = {
 	"Vollbild beenden": "Quitter le plein écran",
 	"Chats einblenden": "Afficher les chats",
 	"Chats ausblenden": "Masquer les chats",
-	"Einmalansichten lassen sich nicht weiterleiten.": "Les messages à vue unique ne peuvent pas être transférés."
+	"Einmalansichten lassen sich nicht weiterleiten.": "Les messages à vue unique ne peuvent pas être transférés.",
+	"{name} ist schon Mitglied": "{name} est déjà membre",
+	"{name} wirklich aus dem Kanal entfernen?": "Retirer vraiment {name} du canal ?",
+	"Art des Bots": "Type de bot",
+	Bot: "Bot",
+	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Supprimer vraiment le bot « {name} » ? Son appareil couplé sera déconnecté et il ne publiera plus dans les canaux.",
+	"Danach im Chat einen Kanal öffnen und den Bot in der Kanalinfo hinzufügen.": "Ouvre ensuite un canal dans le chat et ajoute le bot dans les infos du canal.",
+	"Das gekoppelte Hermes-Gerät wird getrennt.": "L'appareil Hermes couplé sera déconnecté.",
+	"Der Code ist einmal verwendbar und gültig bis {time}.": "Le code est à usage unique et valable jusqu'à {time}.",
+	"Dienst-Bot": "Bot de service",
+	"Dienst-Bot (schreibt nur in Kanäle)": "Bot de service (publie seulement dans des canaux)",
+	"Dienst-Bot {name} hinzufügen": "Ajouter le bot de service {name}",
+	"Ein Dienst-Bot ist Mitglied. Was du hier schreibst, kann auch der Server lesen, auf dem er läuft.": "Un bot de service est membre. Le serveur sur lequel il tourne peut aussi lire ce que tu écris ici.",
+	"Feste ID des Kanals für Nachrichten aus Skripten. Sie ändert sich beim Umbenennen nicht.": "ID permanent du canal pour les messages envoyés par des scripts. Il ne change pas quand on renomme le canal.",
+	"ID für Skripte kopieren": "Copier l'ID pour les scripts",
+	"In ELIZA bei den Chat-Einstellungen eingeben. ELIZA koppelt damit den Dienst-Bot.": "Saisis-le dans ELIZA, dans les réglages du chat. ELIZA couple ainsi le bot de service.",
+	"Kopplungscode: {code}": "Code d'association : {code}",
+	"Persönlicher Bot": "Bot personnel",
+	"Persönlicher Bot (z.B. Hermes)": "Bot personnel (p. ex. Hermes)",
+	"Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Son appareil couplé sera déconnecté et il ne publiera plus dans les canaux.",
+	"Emoji auswählen": "Choisir un emoji",
+	"Symbol entfernen": "Supprimer l'icône",
+	"{who} hat den Kanal in „{title}\" umbenannt": "{who} a renommé le canal en « {title} »",
+	"Name des Kanals (für alle Abonnenten, verschlüsselt):": "Nom du canal (pour tous les abonnés, chiffré) :",
+	"Kanal umbenennen": "Renommer le canal",
+	"Kanal umbenannt": "Canal renommé",
+	"Bot umbenennen": "Renommer le bot",
+	"Thema umbenennen": "Renommer le sujet",
+	"Kanalbild ändern": "Changer la photo du canal",
+	"{who} hat das Kanalbild geändert": "{who} a changé la photo du canal"
 };
 var it_default = {
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Su questo dispositivo manca ancora la tua cronologia precedente. Se revochi ora l’altro dispositivo, potrebbe andare persa.",
@@ -1373,6 +1437,7 @@ var it_default = {
 	"{names} hinzugefügt": "Hai aggiunto {names}",
 	"{who} hat „Nur Admins senden\" aktiviert": "{who} ha attivato «Solo gli admin inviano»",
 	"{who} hat „Nur Admins senden\" deaktiviert": "{who} ha disattivato «Solo gli admin inviano»",
+	"{who} hat das Chatbild geändert": "{who} ha cambiato l'immagine della chat",
 	"{who} hat das Gruppenbild geändert": "{who} ha cambiato l'immagine del gruppo",
 	"{who} hat die angeheftete Nachricht gelöst": "{who} ha rimosso il messaggio fissato",
 	"{who} hat die Gruppe in „{title}\" umbenannt": "{who} ha rinominato il gruppo in «{title}»",
@@ -1638,6 +1703,7 @@ var it_default = {
 	"Gruppe umbenennen": "Rinomina gruppo",
 	"Gruppe verlassen": "Abbandona gruppo",
 	"Gruppenbeschreibung (für alle Mitglieder, verschlüsselt; leer = entfernen):": "Descrizione del gruppo (per tutti i membri, crittografata; vuota = rimuovi):",
+	"Chatbild ändern": "Cambia immagine della chat",
 	"Gruppenbild ändern": "Cambia immagine del gruppo",
 	Gruppeninfo: "Info gruppo",
 	"Handle (z. B. alice)": "Nome utente (ad es. alice)",
@@ -1960,7 +2026,36 @@ var it_default = {
 	"Vollbild beenden": "Esci da schermo intero",
 	"Chats einblenden": "Mostra le chat",
 	"Chats ausblenden": "Nascondi le chat",
-	"Einmalansichten lassen sich nicht weiterleiten.": "I messaggi a visualizzazione singola non si possono inoltrare."
+	"Einmalansichten lassen sich nicht weiterleiten.": "I messaggi a visualizzazione singola non si possono inoltrare.",
+	"{name} ist schon Mitglied": "{name} è già membro",
+	"{name} wirklich aus dem Kanal entfernen?": "Rimuovere davvero {name} dal canale?",
+	"Art des Bots": "Tipo di bot",
+	Bot: "Bot",
+	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Eliminare davvero il bot «{name}»? Il suo dispositivo abbinato verrà scollegato e non scriverà più nei canali.",
+	"Danach im Chat einen Kanal öffnen und den Bot in der Kanalinfo hinzufügen.": "Poi apri un canale nella chat e aggiungi il bot nelle info del canale.",
+	"Das gekoppelte Hermes-Gerät wird getrennt.": "Il dispositivo Hermes abbinato verrà scollegato.",
+	"Der Code ist einmal verwendbar und gültig bis {time}.": "Il codice è utilizzabile una sola volta ed è valido fino alle {time}.",
+	"Dienst-Bot": "Bot di servizio",
+	"Dienst-Bot (schreibt nur in Kanäle)": "Bot di servizio (scrive solo nei canali)",
+	"Dienst-Bot {name} hinzufügen": "Aggiungi il bot di servizio {name}",
+	"Ein Dienst-Bot ist Mitglied. Was du hier schreibst, kann auch der Server lesen, auf dem er läuft.": "Un bot di servizio è membro. Anche il server su cui gira può leggere ciò che scrivi qui.",
+	"Feste ID des Kanals für Nachrichten aus Skripten. Sie ändert sich beim Umbenennen nicht.": "ID fisso del canale per i messaggi inviati da script. Non cambia quando il canale viene rinominato.",
+	"ID für Skripte kopieren": "Copia ID per gli script",
+	"In ELIZA bei den Chat-Einstellungen eingeben. ELIZA koppelt damit den Dienst-Bot.": "Inseriscilo in ELIZA nelle impostazioni della chat. ELIZA abbina così il bot di servizio.",
+	"Kopplungscode: {code}": "Codice di collegamento: {code}",
+	"Persönlicher Bot": "Bot personale",
+	"Persönlicher Bot (z.B. Hermes)": "Bot personale (ad es. Hermes)",
+	"Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Il suo dispositivo abbinato verrà scollegato e non scriverà più nei canali.",
+	"Emoji auswählen": "Scegli emoji",
+	"Symbol entfernen": "Rimuovi icona",
+	"{who} hat den Kanal in „{title}\" umbenannt": "{who} ha rinominato il canale in «{title}»",
+	"Name des Kanals (für alle Abonnenten, verschlüsselt):": "Nome del canale (per tutti gli abbonati, crittografato):",
+	"Kanal umbenennen": "Rinomina canale",
+	"Kanal umbenannt": "Canale rinominato",
+	"Bot umbenennen": "Rinomina bot",
+	"Thema umbenennen": "Rinomina argomento",
+	"Kanalbild ändern": "Cambia immagine del canale",
+	"{who} hat das Kanalbild geändert": "{who} ha cambiato l'immagine del canale"
 };
 //#endregion
 //#region ../core/src/i18n/i18n.ts
@@ -2206,6 +2301,14 @@ function addGroupMembers(config, token, conversationId, memberHandles) {
 function removeGroupMember(config, token, conversationId, handle) {
 	return request(config, "DELETE", `/api/v1/conversations/${encodeURIComponent(conversationId)}/members/${encodeURIComponent(handle)}`, void 0, token);
 }
+/** Eigenen Dienst-Bot als Publisher in einen Kanal aufnehmen (nur Publisher des Kanals). */
+function addChannelBot(config, token, conversationId, botId) {
+	return request(config, "POST", `/api/v1/conversations/${encodeURIComponent(conversationId)}/bots`, { bot_id: botId }, token);
+}
+/** Dienst-Bot aus einem Kanal entfernen; liefert seine Geräte für den Remove-Commit. */
+function removeChannelBot(config, token, conversationId, botId) {
+	return request(config, "DELETE", `/api/v1/conversations/${encodeURIComponent(conversationId)}/bots/${encodeURIComponent(botId)}`, void 0, token);
+}
 function leaveConversation(config, token, conversationId) {
 	return request(config, "DELETE", `/api/v1/conversations/${encodeURIComponent(conversationId)}/membership`, void 0, token);
 }
@@ -2342,8 +2445,11 @@ function pairDevice(config, tenant, code, deviceName, identityKeyB64) {
 function listBots(config, token) {
 	return request(config, "GET", "/api/v1/bots", void 0, token);
 }
-function createBot(config, token, name) {
-	return request(config, "POST", "/api/v1/bots", { name }, token);
+function createBot(config, token, name, type = "personal") {
+	return request(config, "POST", "/api/v1/bots", {
+		name,
+		type
+	}, token);
 }
 /** Neuen Kopplungscode für den Bot holen; das alte Gerät fällt erst beim Einlösen. */
 function repairBot(config, token, botId) {
@@ -7359,6 +7465,10 @@ var decodeKeySchedule = mapDecoders([
 	epochAuthenticator,
 	initSecret
 }));
+/** @public */
+async function mlsExporter(exporterSecret, label, context, length, cs) {
+	return expandWithLabel(await deriveSecret(exporterSecret, label, cs.kdf), "exported", await cs.hash.digest(context), length, cs.kdf);
+}
 async function deriveKeySchedule(joinerSecret, pskSecret, groupContext, kdf) {
 	const epochSecret = await extractEpochSecret(groupContext, joinerSecret, kdf, pskSecret);
 	const encryptionSecret = await deriveSecret(epochSecret, "encryption", kdf);
@@ -14515,6 +14625,8 @@ function mlsCryptoProvider(supports = (algorithm) => webCryptoSupports(algorithm
 		return result;
 	} };
 }
+/** MLS exporter label for the push preview key; shared with lib/pushPreview.ts (defined here to avoid a circular import). */
+var PREVIEW_EXPORTER_LABEL = "eliza-chat push preview v1";
 function toBase64(bytes) {
 	let binary = "";
 	for (const b of bytes) binary += String.fromCharCode(b);
@@ -14788,6 +14900,14 @@ function deserializeSession(b64) {
 		...decoded,
 		clientConfig: defaultClientConfig
 	} };
+}
+/**
+* 32-byte AES key for the push preview, derived from the MLS exporter secret of
+* the current epoch: all members get the same key, a removed member loses it at
+* the next commit.
+*/
+async function previewKey(session) {
+	return mlsExporter(session.state.keySchedule.exporterSecret, PREVIEW_EXPORTER_LABEL, /* @__PURE__ */ new Uint8Array(0), 32, await impl());
 }
 //#endregion
 //#region ../../node_modules/minisearch/dist/es/index.js
@@ -17141,6 +17261,7 @@ function mergeOffered(local, offered) {
 	if (offered.deleted) return offered;
 	return {
 		...offered,
+		senderUserId: offered.senderUserId ?? local.senderUserId,
 		reactions: local.reactions,
 		pollVotes: local.pollVotes,
 		actionReply: local.actionReply ?? offered.actionReply,
@@ -19398,6 +19519,10 @@ O.walkTokens;
 O.parseInline;
 S.parse;
 y.lex;
+//#endregion
+//#region ../core/src/lib/markdown.ts
+/** Längstes angenommenes Markdown; der Bot sendet höchstens 4000 Zeichen je Nachricht. */
+var MARKDOWN_MAX$1 = 8e3;
 /** Empfangenes markdown-Feld prüfen (ungeprüftes JSON); Unbrauchbares fällt weg, es bleibt der Klartext. */
 function normalizeMarkdown(value) {
 	return typeof value === "string" && value.trim() && value.length <= 8e3 ? value : void 0;
@@ -20093,6 +20218,134 @@ async function pushHandle(keyB64, conversationId) {
 	return toBase64Url(new Uint8Array(mac).slice(0, 16));
 }
 //#endregion
+//#region ../core/src/lib/pushPreview.ts
+/**
+* Encrypted push preview: the sender attaches a fixed-size sealed text to each message; the
+* server seals it with the sender handle into one push box per device, so the mobile
+* notification can show "sender: text" without the server, Google or Apple reading either or
+* linking devices. Byte formats and test vectors: docs/push-preview-format.md.
+*/
+var VERSION = 1;
+var NONCE_BYTES = 12;
+var PREVIEW_BLOCK_BYTES = 256;
+var PREVIEW_MAX_TEXT_BYTES = PREVIEW_BLOCK_BYTES - 2;
+/** Bit in the length field: the text replaces that of an edited message. */
+var EDITED_FLAG = 32768;
+var ELLIPSIS = "…";
+var PREVIEW_AAD_PREFIX = new TextEncoder().encode("eliza-chat preview v1\0");
+new TextEncoder().encode("eliza-chat push v2");
+var SENDER_KEY_INFO = new TextEncoder().encode("eliza-chat push sender v1");
+var SNAPSHOT_MAX_NAMES = 5e3;
+/** Cuts a title or name to SNAPSHOT_MAX_TEXT code units; drops a high surrogate the cut would leave alone. */
+function snapshotText(text) {
+	if (text.length <= 200) return text;
+	const cut = text.slice(0, 200);
+	const last = cut.charCodeAt(199);
+	return last >= 55296 && last <= 56319 ? cut.slice(0, -1) : cut;
+}
+/** Language-neutral one-line preview of a message payload; null when nothing should be shown. */
+function previewText(payload) {
+	const line = (icon, rest) => {
+		const trimmed = rest?.trim();
+		return trimmed ? `${icon} ${trimmed}` : icon;
+	};
+	switch (payload.kind) {
+		case "text": return payload.text?.trim() || null;
+		case "file": {
+			const mime = payload.mime ?? "";
+			if (payload.view_once) {
+				if (mime.startsWith("image/")) return "📷";
+				if (mime.startsWith("video/")) return "🎥";
+				if (mime.startsWith("audio/")) return "🎤";
+				return "📎";
+			}
+			if (mime.startsWith("image/")) return line("📷", payload.caption);
+			if (mime.startsWith("video/")) return line("🎥", payload.caption);
+			if (mime.startsWith("audio/")) return line("🎤", payload.caption);
+			return line("📎", payload.name);
+		}
+		case "poll": return line("📊", payload.question);
+		case "contact": return line("👤", payload.display_name?.trim() || (payload.handle ? `@${payload.handle}` : void 0));
+		case "live": return "📍";
+		default: return null;
+	}
+}
+/** Cuts at a code point boundary so that the text, including a final "…", fits into maxBytes of UTF-8. */
+function fitUtf8(text, maxBytes) {
+	const encoder = new TextEncoder();
+	const whole = encoder.encode(text);
+	if (whole.length <= maxBytes) return whole;
+	const budget = maxBytes - encoder.encode(ELLIPSIS).length;
+	let used = 0;
+	let kept = "";
+	for (const char of text) {
+		const size = encoder.encode(char).length;
+		if (used + size > budget) break;
+		used += size;
+		kept += char;
+	}
+	return encoder.encode(kept + ELLIPSIS);
+}
+async function aesKey(key, usage) {
+	return crypto.subtle.importKey("raw", key.slice().buffer, "AES-GCM", false, [usage]);
+}
+async function seal$1(key, block, aad, nonce) {
+	const ciphertext = new Uint8Array(await crypto.subtle.encrypt({
+		name: "AES-GCM",
+		iv: nonce.slice().buffer,
+		additionalData: aad.slice().buffer
+	}, await aesKey(key, "encrypt"), block.slice().buffer));
+	const out = new Uint8Array(13 + ciphertext.length);
+	out[0] = VERSION;
+	out.set(nonce, 1);
+	out.set(ciphertext, 13);
+	return toBase64(out);
+}
+/** Binds the preview to the sender: a receiver passes the handle from the opened sender box. */
+function previewAad(senderHandle) {
+	const handle = new TextEncoder().encode(senderHandle);
+	const aad = new Uint8Array(PREVIEW_AAD_PREFIX.length + handle.length);
+	aad.set(PREVIEW_AAD_PREFIX);
+	aad.set(handle, PREVIEW_AAD_PREFIX.length);
+	return aad;
+}
+/** Seals the text into a fixed 285-byte message (base64), padded so the length reveals nothing. */
+async function sealPreview(key, text, senderHandle, nonce = crypto.getRandomValues(new Uint8Array(NONCE_BYTES))) {
+	return sealText(key, text, senderHandle, nonce, 0);
+}
+/** Like sealPreview, marked as the new text of an edited message: the app only replaces a notification still shown. */
+async function sealEditPreview(key, text, senderHandle, nonce = crypto.getRandomValues(new Uint8Array(NONCE_BYTES))) {
+	return sealText(key, text, senderHandle, nonce, EDITED_FLAG);
+}
+async function sealText(key, text, senderHandle, nonce, flag) {
+	const utf8 = fitUtf8(text, PREVIEW_MAX_TEXT_BYTES);
+	const length = utf8.length | flag;
+	const block = new Uint8Array(PREVIEW_BLOCK_BYTES);
+	block[0] = length >> 8;
+	block[1] = length & 255;
+	block.set(utf8, 2);
+	return seal$1(key, block, previewAad(senderHandle), nonce);
+}
+/**
+* Seals the marker that the sender deleted a message for everyone, so the app replaces a notification that still shows
+* its text. Same size as any preview.
+*/
+async function sealDeletionPreview(key, senderHandle, nonce = crypto.getRandomValues(new Uint8Array(NONCE_BYTES))) {
+	const block = new Uint8Array(PREVIEW_BLOCK_BYTES);
+	block[0] = 255;
+	block[1] = 255;
+	return seal$1(key, block, previewAad(senderHandle), nonce);
+}
+/** HMAC-SHA256(push_handle_key bytes, "eliza-chat push sender v1"): the key the server seals push boxes with. */
+async function senderBoxKey(pushHandleKeyB64url) {
+	const padded = pushHandleKeyB64url.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(pushHandleKeyB64url.length / 4) * 4, "=");
+	const hmacKey = await crypto.subtle.importKey("raw", fromBase64(padded).slice().buffer, {
+		name: "HMAC",
+		hash: "SHA-256"
+	}, false, ["sign"]);
+	return new Uint8Array(await crypto.subtle.sign("HMAC", hmacKey, SENDER_KEY_INFO.slice().buffer));
+}
+//#endregion
 //#region ../core/src/chat/chatClient.ts
 /** Längstes Warten auf laufende Arbeit, bevor der Socket im Hintergrund trennt. */
 var SUSPEND_MAX_WAIT_MS = 3e4;
@@ -20407,6 +20660,7 @@ var ChatClient = class ChatClient {
 	keyChangeListeners = [];
 	handleChangeListeners = [];
 	memberNames = /* @__PURE__ */ new Map();
+	botHandles = /* @__PURE__ */ new Set();
 	memberNameListeners = [];
 	memberNameFetches = /* @__PURE__ */ new Set();
 	memberNameAsked = /* @__PURE__ */ new Set();
@@ -21143,12 +21397,23 @@ var ChatClient = class ChatClient {
 		return peer !== void 0 && this.ownBotHandles.has(peer);
 	}
 	/**
-	* Markdown einer Nachricht, sofern sie formatiert erscheinen darf: nur vom eigenen Bot. Von
-	* anderen gilt der Klartext, sonst könnte ein Mitglied Links beliebig beschriften.
+	* Markdown einer Nachricht, sofern sie formatiert erscheinen darf: vom eigenen Bot im
+	* Direktchat und von einem Dienst-Bot im Kanal. Von anderen gilt der Klartext, sonst
+	* könnte ein Mitglied Links beliebig beschriften.
 	*/
 	markdownFor(message) {
-		if (message.own || message.deleted || !this.isOwnBotChat(message.conversationId)) return void 0;
-		return message.markdown;
+		if (message.own || message.deleted || message.markdown === void 0) return void 0;
+		if (this.isOwnBotChat(message.conversationId) || this.isChannelBotMessage(message)) return message.markdown;
+		this.askForUnknownSender(message);
+	}
+	/**
+	* Nachricht eines Bots im Kanal: Den Absender bestätigt der Server (sender_handle), dass er
+	* ein Bot ist, sagt die Mitgliederliste des Servers. In Kanäle kommt ein Bot nur über
+	* «Dienst-Bot hinzufügen» eines Betreibers.
+	*/
+	isChannelBotMessage(message) {
+		const handle = message.senderHandle;
+		return handle !== void 0 && this.convTypes.get(message.conversationId) === "channel" && this.botHandles.has(handle);
 	}
 	/**
 	* Bot-Liste holen und zwischenspeichern; ein Fehler (offline, Alt-Server)
@@ -21171,8 +21436,8 @@ var ChatClient = class ChatClient {
 		} catch {}
 	}
 	/** Bot anlegen; der Kopplungscode gehört in die Einrichtung des Bot-Geräts. */
-	createBot(name) {
-		return createBot(this.config, this.deviceToken, name);
+	createBot(name, type = "personal") {
+		return createBot(this.config, this.deviceToken, name, type);
 	}
 	/** Neuer Kopplungscode für den Bot (z. B. für ein neues Gerät). */
 	repairBot(id) {
@@ -21299,6 +21564,34 @@ var ChatClient = class ChatClient {
 		const key = await this.pushHandleKey();
 		for (const id of this.conversationIds()) if (await pushHandle(key, id) === handle) return id;
 		return null;
+	}
+	/**
+	* Preview keys and names for the notification code of ELIZA Mobile (without the note-to-self), within the limits
+	* ELIZA Mobile accepts: titles and names shortened, the first 1000 conversations and 5000 names.
+	*/
+	async pushPreviewSnapshot() {
+		const pushKey = await this.pushHandleKey();
+		const conversations = [];
+		for (const [id, session] of this.sessions) {
+			if (conversations.length >= 1e3) break;
+			const type = this.convTypes.get(id);
+			if (type === "self") continue;
+			const peer = type === "dm" ? this.dmPeers.get(id) : void 0;
+			const title = type === "dm" ? peer ? this.memberNames.get(peer) ?? `@${peer}` : null : this.conversationTitles.get(id) ?? null;
+			conversations.push({
+				handle: await pushHandle(pushKey, id),
+				key: toBase64(await previewKey(session)),
+				title: title === null ? null : snapshotText(title),
+				group: type !== "dm"
+			});
+		}
+		const names = [...this.memberNames].slice(0, SNAPSHOT_MAX_NAMES);
+		return {
+			version: 1,
+			senderKey: toBase64(await senderBoxKey(pushKey)),
+			conversations,
+			names: Object.fromEntries(names.map(([handle, name]) => [handle, snapshotText(name)]))
+		};
 	}
 	/**
 	* Meldet dieses Gerät für Mobile-Push an. Erst danach darf der Hintergrund den
@@ -22104,14 +22397,36 @@ var ChatClient = class ChatClient {
 	async addMembers(conversationId, memberHandles) {
 		if (!this.sessions.has(conversationId)) throw new Error("Konversation nicht initialisiert");
 		await addGroupMembers(this.config, this.deviceToken, conversationId, memberHandles);
+		await this.commitAdd(conversationId, memberHandles);
+	}
+	/**
+	* Nimmt einen eigenen Dienst-Bot als Publisher in einen Kanal auf (nur
+	* Publisher): REST-Mitgliedschaft, dann Add-Commit wie bei addMembers.
+	* Auch bei «already_member» wird geclaimt: Scheiterte beim letzten Mal der
+	* Commit, holt das ihn nach; Geräte, die schon in der Gruppe sind, claimt es nicht.
+	*/
+	async addChannelBot(conversationId, botId) {
+		if (!this.sessions.has(conversationId)) throw new Error("Konversation nicht initialisiert");
+		const { status, bot } = await addChannelBot(this.config, this.deviceToken, conversationId, botId);
+		await this.commitAdd(conversationId, [bot.handle], true);
+		return status;
+	}
+	/**
+	* Claimt die Geräte der Handles und nimmt sie per Add-Commit auf; die
+	* Mitgliedschaft auf dem Server steht schon. `skipPresent` lässt Geräte aus,
+	* die bereits in der Gruppe sind (ihr Paket ginge sonst verloren).
+	*/
+	async commitAdd(conversationId, handles, skipPresent = false) {
+		const session = this.sessions.get(conversationId);
+		const present = skipPresent && session ? groupMembers(session).map((m) => m.identity) : void 0;
 		const claims = [];
-		for (const handle of memberHandles) {
-			const claim = await claimKeyPackages(this.config, this.deviceToken, handle);
+		for (const handle of handles) {
+			const claim = await claimKeyPackages(this.config, this.deviceToken, handle, present);
 			claims.push(...this.bindClaimedPackages(claim.key_packages).map((kp) => kp.key_package));
 		}
 		if (claims.length > 0) {
-			if (await this.enqueue(conversationId, () => this.sendCommitWithRebase(conversationId, async (session) => {
-				const { session: newSession, commitB64, welcomeB64 } = await addToGroup(session, claims);
+			if (await this.enqueue(conversationId, () => this.sendCommitWithRebase(conversationId, async (current) => {
+				const { session: newSession, commitB64, welcomeB64 } = await addToGroup(current, claims);
 				return {
 					session: newSession,
 					commitB64,
@@ -22130,9 +22445,22 @@ var ChatClient = class ChatClient {
 	async removeMember(conversationId, handle) {
 		if (!this.sessions.has(conversationId)) throw new Error("Konversation nicht initialisiert");
 		const { removed_device_ids } = await removeGroupMember(this.config, this.deviceToken, conversationId, handle);
-		if (removed_device_ids.length === 0) return;
+		await this.commitRemovals(conversationId, removed_device_ids);
+	}
+	/**
+	* Entfernt einen Dienst-Bot aus einem Kanal (nur sein Besitzer als
+	* Publisher): REST-Delete, dann Remove-Commits für seine Geräte. Danach
+	* kann der Server, auf dem der Bot läuft, neue Nachrichten nicht mehr lesen.
+	*/
+	async removeChannelBot(conversationId, botId) {
+		if (!this.sessions.has(conversationId)) throw new Error("Konversation nicht initialisiert");
+		const { removed_device_ids } = await removeChannelBot(this.config, this.deviceToken, conversationId, botId);
+		await this.commitRemovals(conversationId, removed_device_ids);
+	}
+	async commitRemovals(conversationId, deviceIds) {
+		if (deviceIds.length === 0) return;
 		await this.enqueue(conversationId, async () => {
-			for (const deviceId of removed_device_ids) await this.sendCommitWithRebase(conversationId, async (session) => {
+			for (const deviceId of deviceIds) await this.sendCommitWithRebase(conversationId, async (session) => {
 				const member = groupMembers(session).find((m) => m.identity === deviceId);
 				if (!member) return null;
 				const { session: newSession, commitB64 } = await removeFromGroup(session, member.leafIndex);
@@ -22259,15 +22587,20 @@ var ChatClient = class ChatClient {
 	*/
 	async learnMemberNames(members) {
 		let changed = false;
-		for (const { handle, display_name: name } of members) {
+		let botsChanged = false;
+		for (const { handle, display_name: name, bot } of members) {
+			if (bot === true && !this.botHandles.has(handle)) {
+				this.botHandles.add(handle);
+				botsChanged = true;
+			}
 			const trimmed = typeof name === "string" ? name.trim() : "";
 			if (!trimmed || this.memberNames.get(handle) === trimmed) continue;
 			this.memberNames.set(handle, trimmed);
 			changed = true;
 		}
-		if (!changed) return;
-		await this.persistMemberNames();
-		this.notifyMemberNames();
+		if (changed) await this.persistMemberNames();
+		if (botsChanged) await this.storage.setSetting("bot_handles", JSON.stringify([...this.botHandles])).catch((error) => console.warn("Bot-Handles nicht gespeichert:", error));
+		if (changed || botsChanged) this.notifyMemberNames();
 	}
 	notifyMemberNames() {
 		for (const listener of this.memberNameListeners) listener();
@@ -22276,6 +22609,12 @@ var ChatClient = class ChatClient {
 		await this.storage.setSetting("member_names", JSON.stringify(Object.fromEntries(this.memberNames))).catch((error) => console.warn("Anzeigenamen nicht gespeichert:", error));
 	}
 	async loadMemberNames() {
+		try {
+			const bots = JSON.parse(await this.storage.getSetting("bot_handles") ?? "[]");
+			if (Array.isArray(bots)) {
+				for (const handle of bots) if (typeof handle === "string") this.botHandles.add(handle);
+			}
+		} catch {}
 		const raw = await this.storage.getSetting("member_names");
 		if (!raw) return;
 		try {
@@ -22294,7 +22633,8 @@ var ChatClient = class ChatClient {
 		if (!handle || message.own || message.system || handle === this.user.handle) return;
 		const type = this.convTypes.get(message.conversationId);
 		if (type !== "group" && type !== "channel") return;
-		if (this.memberNames.has(handle)) return;
+		const botUnknown = type === "channel" && message.markdown !== void 0 && !this.botHandles.has(handle);
+		if (this.memberNames.has(handle) && !botUnknown) return;
 		const key = JSON.stringify([message.conversationId, handle]);
 		if (this.memberNameAsked.has(key)) return;
 		this.memberNameAsked.add(key);
@@ -22725,33 +23065,39 @@ var ChatClient = class ChatClient {
 			if (target && !withinEditWindow(target.ts)) throw new Error(t("Nachrichten lassen sich nur 24 Stunden lang bearbeiten."));
 		}
 		const { markdown } = markdownField(opts?.markdown);
+		const line = previewText({
+			kind: "text",
+			text
+		});
 		const seq = await this.sendControl(conversationId, {
 			kind: "edit",
 			target_seq: targetSeq,
 			text,
 			...markdownField(markdown),
 			...closeActions ? { close_actions: true } : {}
-		});
-		await this.applyEdit(conversationId, targetSeq, this.deviceId, text, markdown, seq, closeActions, { handle: this.user.handle });
+		}, void 0, line === null ? void 0 : { sealPreview: (key) => sealEditPreview(key, line, this.user.handle) });
+		await this.applyEdit(conversationId, targetSeq, this.deviceId, text, markdown, seq, closeActions, { userId: this.user.id });
 	}
 	/** Löscht eine eigene Nachricht für alle, auch eine von einem anderen eigenen Gerät (verschlüsselte Kontrollnachricht). */
 	async deleteMessage(conversationId, targetSeq) {
 		const seq = await this.sendControl(conversationId, {
 			kind: "delete",
 			target_seq: targetSeq
-		});
-		await this.applyDelete(conversationId, targetSeq, this.deviceId, seq, this.user.handle);
+		}, void 0, { sealPreview: (key) => sealDeletionPreview(key, this.user.handle) });
+		await this.applyDelete(conversationId, targetSeq, this.deviceId, seq, this.user.id);
 	}
-	sendControl(conversationId, payload, blobIds) {
+	sendControl(conversationId, payload, blobIds, opts) {
 		return this.enqueue(conversationId, async () => {
 			const session = this.sessions.get(conversationId);
 			if (!session) throw new Error("Konversation nicht initialisiert");
 			const channel = await this.joinConversationChannel(conversationId);
+			const push_preview = opts?.sealPreview ? await this.sealPushPreviewWith(session, opts.sealPreview) : void 0;
 			const { session: newSession, envelopeB64 } = await encryptMessage(session, JSON.stringify(payload));
 			const ack = await this.transport.sendEnvelope(channel, {
 				id: ulid(),
 				type: "control",
 				ciphertext: envelopeB64,
+				...push_preview === void 0 ? {} : { push_preview },
 				blob_ids: blobIds
 			});
 			await this.storeSession(conversationId, newSession, ack.seq);
@@ -22783,7 +23129,7 @@ var ChatClient = class ChatClient {
 	onTitleChange(listener) {
 		this.titleListeners.push(listener);
 	}
-	/** Benennt die Gruppe um, für alle Mitglieder, als Kontrollnachricht. */
+	/** Benennt die Gruppe oder den Kanal um, für alle Mitglieder, als Kontrollnachricht. */
 	async setConversationTitle(conversationId, title) {
 		const seq = await this.sendControl(conversationId, {
 			kind: "title",
@@ -22798,7 +23144,10 @@ var ChatClient = class ChatClient {
 		await this.emit({
 			conversationId,
 			seq,
-			text: t("{who} hat die Gruppe in „{title}\" umbenannt", {
+			text: this.conversationType(conversationId) === "channel" ? t("{who} hat den Kanal in „{title}\" umbenannt", {
+				who,
+				title
+			}) : t("{who} hat die Gruppe in „{title}\" umbenannt", {
 				who,
 				title
 			}),
@@ -23631,7 +23980,7 @@ var ChatClient = class ChatClient {
 					await this.storage.saveMessage(merged);
 					imported++;
 					const blobId = merged.deleted && known.get(record.seq)?.file?.blobId;
-					if (blobId) await this.storage.deleteMedia(blobId).catch(() => {});
+					if (blobId) await this.deleteMediaUnlessReferenced(blobId);
 					if (merged.file && !merged.deleted && merged.file.byteSize <= 15 * 1024 * 1024) this.downloadFile(merged.file).catch(() => {});
 				}
 			});
@@ -24151,9 +24500,10 @@ var ChatClient = class ChatClient {
 			try {
 				const peer = typeOf(id) === "dm" ? this.dmPeers.get(id) : void 0;
 				const handles = peer ? [peer, me] : (await this.listMembers(id)).members.filter((m) => !m.inactive).map((m) => m.handle);
-				if (handles.some((handle) => this.ownBotHandles.has(handle))) continue;
-				const users = handles.filter((handle) => !this.userAvatars.has(handle) && due(`user:${handle}`) && (handle !== me || askForMine));
-				const group = typeOf(id) === "group" && !this.groupAvatars.has(id) && due(`group:${id}`);
+				const botChat = this.isOwnBotChat(id);
+				if (!botChat && handles.some((handle) => this.ownBotHandles.has(handle))) continue;
+				const users = botChat ? [] : handles.filter((handle) => !this.userAvatars.has(handle) && due(`user:${handle}`) && (handle !== me || askForMine));
+				const group = (typeOf(id) === "group" || botChat) && !this.groupAvatars.has(id) && due(`group:${id}`);
 				if (users.length === 0 && !group) continue;
 				await this.sendControl(id, {
 					kind: "avatar_request",
@@ -24311,10 +24661,12 @@ var ChatClient = class ChatClient {
 		this.notifyAvatars();
 		if (reshare) return;
 		const who = sender ?? t("Ein Mitglied");
+		const type = this.convTypes.get(conversationId);
+		const text = type === "dm" ? t("{who} hat das Chatbild geändert", { who }) : type === "channel" ? t("{who} hat das Kanalbild geändert", { who }) : t("{who} hat das Gruppenbild geändert", { who });
 		await this.emit({
 			conversationId,
 			seq,
-			text: t("{who} hat das Gruppenbild geändert", { who }),
+			text,
 			senderDeviceId,
 			own,
 			ts,
@@ -24436,17 +24788,33 @@ var ChatClient = class ChatClient {
 			const session = this.sessions.get(conversationId);
 			if (!session) throw new Error("Konversation nicht initialisiert");
 			const channel = await this.joinConversationChannel(conversationId);
+			const push_preview = await this.sealPushPreview(session, payload);
 			const { session: newSession, envelopeB64 } = await encryptMessage(session, JSON.stringify(payload));
 			const ack = await this.transport.sendEnvelope(channel, {
 				id: ulid(),
 				type: "app",
 				ciphertext: envelopeB64,
+				...push_preview === void 0 ? {} : { push_preview },
 				blob_ids: payload.kind === "file" ? [payload.blobId] : void 0
 			});
 			await this.storeSession(conversationId, newSession, ack.seq);
 			await this.emit(this.toChatMessage(conversationId, ack.seq, this.deviceId, true, payload));
 			return ack.seq;
 		});
+	}
+	async sealPushPreview(session, payload) {
+		const line = previewText(payload);
+		if (line === null) return void 0;
+		return this.sealPushPreviewWith(session, (key) => sealPreview(key, line, this.user.handle));
+	}
+	/** The preview is optional: if sealing fails, the message goes out without it and the app shows the neutral text. */
+	async sealPushPreviewWith(session, seal) {
+		try {
+			return await seal(await previewKey(session));
+		} catch (error) {
+			console.warn("Push preview not sealed, sending without it:", error);
+			return;
+		}
 	}
 	toChatMessage(conversationId, seq, senderDeviceId, own, payload, ts = Date.now()) {
 		if (payload.kind === "file") {
@@ -25315,7 +25683,7 @@ var ChatClient = class ChatClient {
 				senderDeviceId: envelope.sender_device_id,
 				myHandle: this.user.handle,
 				myDeviceId: this.deviceId
-			}), payload, Date.parse(envelope.inserted_at) || Date.now()));
+			}), payload, Date.parse(envelope.inserted_at) || Date.now()), envelope.sender_user_id);
 			if (payload.kind === "system") await this.handleSystemPayload(envelope.conversation_id, payload);
 			if (payload.kind === "file" && payload.byteSize <= 15 * 1024 * 1024) this.downloadFile(payload).catch(() => {});
 		}
@@ -25609,6 +25977,7 @@ var ChatClient = class ChatClient {
 	}
 	async claimAndAddDevices(conversationId, handle, logContext, backfill = false) {
 		if (this.supersededDms.has(conversationId)) return;
+		if (this.botSigningKeyB64 && this.convTypes.get(conversationId) === "channel") return;
 		const existing = this.sessions.get(conversationId);
 		const present = existing ? groupMembers(existing).map((m) => m.identity) : [];
 		const claim = await claimKeyPackages(this.config, this.deviceToken, handle, present);
@@ -25662,7 +26031,9 @@ var ChatClient = class ChatClient {
 	* Liefert, ob der Schalter in der Gruppe angekommen ist.
 	*/
 	async shareGroupState(conversationId) {
-		if (this.convTypes.get(conversationId) !== "group") return false;
+		const type = this.convTypes.get(conversationId);
+		const channelPublisher = type === "channel" && this.channelRoles.get(conversationId) === "publisher";
+		if (type !== "group" && !channelPublisher) return false;
 		let modeSent = false;
 		try {
 			await this.enqueue(conversationId, async () => {});
@@ -25833,7 +26204,7 @@ var ChatClient = class ChatClient {
 				ts: item.ts ?? fallbackTs,
 				topic: item.topic,
 				markdown: item.markdown
-			});
+			}, envelope.sender_user_id);
 			return;
 		}
 		if (payload.kind === "avatar_request") {
@@ -25895,7 +26266,7 @@ var ChatClient = class ChatClient {
 		}
 		if (payload.kind === "group_state") {
 			const type = this.convTypes.get(conversationId);
-			if (type !== void 0 && type !== "group") return;
+			if (type !== void 0 && type !== "group" && type !== "channel") return;
 			if (carriesMode(payload.mode, envelope.seq, this.topicsModeStore.get(conversationId)?.seq ?? 0)) this.settleTopicsRequests(conversationId, envelope.seq);
 			const { title, mode, metas } = planGroupState(payload, {
 				envelopeSeq: envelope.seq,
@@ -25963,12 +26334,12 @@ var ChatClient = class ChatClient {
 				break;
 			case "edit":
 				if (payload.text !== void 0) await this.applyEdit(conversationId, payload.target_seq, sender, payload.text, normalizeMarkdown(payload.markdown), envelope.seq, payload.close_actions === true, {
-					handle: envelope.sender_handle,
+					userId: envelope.sender_user_id,
 					at: Date.parse(envelope.inserted_at) || void 0
 				});
 				break;
 			case "delete":
-				await this.applyDelete(conversationId, payload.target_seq, sender, envelope.seq, envelope.sender_handle);
+				await this.applyDelete(conversationId, payload.target_seq, sender, envelope.seq, envelope.sender_user_id);
 				break;
 		}
 	}
@@ -25977,7 +26348,7 @@ var ChatClient = class ChatClient {
 	* der Bearbeitung; closeActions schliesst zugleich die Knöpfe, siehe closeActionsAt.
 	*/
 	async applyEdit(conversationId, targetSeq, senderDeviceId, text, markdown, seq, closeActions, by = {}) {
-		await this.updateRecord(conversationId, targetSeq, senderDeviceId, by.handle, seq, (record) => {
+		await this.updateRecord(conversationId, targetSeq, senderDeviceId, by.userId, seq, (record) => {
 			if (record.deleted) return void 0;
 			const unlimited = !!this.botSigningKeyB64 || !record.own && this.isOwnBotChat(conversationId) || closeActions && !!record.actions;
 			if (by.at && !unlimited && !withinEditWindow(record.ts, by.at - EDIT_GRACE_MS)) return void 0;
@@ -25990,9 +26361,9 @@ var ChatClient = class ChatClient {
 			};
 		});
 	}
-	async applyDelete(conversationId, targetSeq, senderDeviceId, seq, senderHandle) {
+	async applyDelete(conversationId, targetSeq, senderDeviceId, seq, senderUserId) {
 		let blobId;
-		await this.updateRecord(conversationId, targetSeq, senderDeviceId, senderHandle, seq, (record) => {
+		await this.updateRecord(conversationId, targetSeq, senderDeviceId, senderUserId, seq, (record) => {
 			blobId = record.file?.blobId;
 			return {
 				...record,
@@ -26010,21 +26381,32 @@ var ChatClient = class ChatClient {
 				deleted: true
 			};
 		});
-		if (blobId) await this.storage.deleteMedia(blobId).catch(() => {});
+		if (blobId) await this.deleteMediaUnlessReferenced(blobId);
 	}
 	/**
-	* Ändern darf die Person, die geschrieben hat, von jedem ihrer Geräte. Massgeblich ist der vom Server
-	* bestätigte sender_handle; ohne ihn (Alt-Envelopes) und nach einem Namenswechsel zählt das Gerät.
+	* The blobId comes from the sender's encrypted payload, so any member can copy one from someone
+	* else's attachment into their own message. The cache is keyed by blobId alone: deleting that copy
+	* must not drop bytes another message or a status still shows.
 	*/
-	isAuthor(record, deviceId, handle) {
-		if (record.senderDeviceId === deviceId) return true;
-		if (!handle || record.system) return false;
-		return record.own ? handle === this.user.handle : handle === record.senderHandle;
+	async deleteMediaUnlessReferenced(blobId) {
+		for (const posts of this.statuses.values()) if (posts.some((p) => p.file?.blobId === blobId)) return;
+		for (const id of this.conversationIds()) if ((await this.storage.loadMessages(id)).some((r) => r.file?.blobId === blobId)) return;
+		await this.storage.deleteMedia(blobId).catch(() => {});
 	}
-	async updateRecord(conversationId, targetSeq, senderDeviceId, senderHandle, seq, change) {
+	/**
+	* The author may change a message from any of their devices. The account comes from the server
+	* (sender_user_id); the handle must not decide, because a released handle goes to someone else
+	* after the reservation period. Records without an account only accept their original device.
+	*/
+	isAuthor(record, deviceId, userId) {
+		if (record.senderDeviceId === deviceId) return true;
+		if (!userId || record.system) return false;
+		return record.own ? userId === this.user.id : userId === record.senderUserId;
+	}
+	async updateRecord(conversationId, targetSeq, senderDeviceId, senderUserId, seq, change) {
 		const target = (await this.storage.loadMessages(conversationId)).find((r) => r.seq === targetSeq);
 		if (!target) await this.noteMissingTarget(conversationId, targetSeq);
-		if (!target || !this.isAuthor(target, senderDeviceId, senderHandle)) return;
+		if (!target || !this.isAuthor(target, senderDeviceId, senderUserId)) return;
 		const changed = change(target);
 		if (!changed) return;
 		const updated = {
@@ -26158,7 +26540,7 @@ var ChatClient = class ChatClient {
 		}
 		await uploadKeyPackages(this.config, this.deviceToken, fresh.map((p) => p.publicB64));
 	}
-	async emit(message) {
+	async emit(message, senderUserId) {
 		if (!message.own) this.learnDmPeer(message.conversationId, message.senderHandle);
 		const timer = this.expireTimers.get(message.conversationId) ?? 0;
 		const expiresAt = timer > 0 && !message.system ? (message.ts ?? Date.now()) + timer * 1e3 : void 0;
@@ -26168,6 +26550,7 @@ var ChatClient = class ChatClient {
 			text: message.text,
 			senderDeviceId: message.senderDeviceId,
 			senderHandle: message.senderHandle,
+			senderUserId,
 			own: message.own,
 			ts: message.ts,
 			file: message.file,
@@ -26346,6 +26729,7 @@ function encryptedStorage(inner, keySource) {
 		setSetting: async (settingKey, value) => inner.setSetting(settingKey, SEALED_SETTINGS.has(settingKey) ? await seal(await key(), value) : value)
 	};
 }
+"😀 😃 😄 😁 😆 😅 😂 🤣 🥲 🥹 😊 😇 🙂 🙃 😉 😌 😍 🥰 😘 😗 😙 😚 😋 😛 😝 😜 🤪 🤨 🧐 🤓 😎 🥸 🤩 🥳 😏 😒 😞 😔 😟 😕 🙁 😣 😖 😫 😩 🥺 😢 😭 😤 😠 😡 🤬 🤯 😳 🥵 🥶 😱 😨 😰 😥 😓 🫣 🤗 🫡 🤔 🫢 🤭 🤫 🤥 😶 😐 😑 😬 🫠 🙄 😯 😮 😲 🥱 😴 🤤 😪 😵 🤐 🥴 🤢 🤮 🤧 😷 🤒 🤕 🤑 🤠 😈 🤡 💩 👻 💀 👽 🤖 🎃 😺 😸 😹 😻 😼 🙀 😿 👋 🤚 ✋ 🖖 👌 🤌 🤏 ✌️ 🤞 🫰 🤟 🤘 🤙 👈 👉 👆 👇 ☝️ 👍 👎 ✊ 👊 🤛 🤜 👏 🙌 🫶 👐 🤲 🤝 🙏 ✍️ 💅 🤳 💪 👂 👃 🧠 👀 👁 👄 💋 🫦".split(" "), "🐶 🐱 🐭 🐹 🐰 🦊 🐻 🐼 🐨 🐯 🦁 🐮 🐷 🐸 🐵 🙈 🙉 🙊 🐒 🐔 🐧 🐦 🐤 🦆 🦅 🦉 🦇 🐺 🐗 🐴 🦄 🐝 🐛 🦋 🐌 🐞 🐜 🐢 🐍 🦎 🦂 🦀 🐙 🦑 🦐 🐠 🐟 🐬 🐳 🐋 🦈 🐊 🐅 🦓 🦍 🐘 🦛 🦏 🐪 🦒 🦘 🐄 🐎 🐖 🐑 🦙 🐐 🦌 🐕 🐈 🐓 🦃 🦚 🦜 🦢 🕊 🐇 🦝 🦨 🦦 🦥 🐿 🦔 🌵 🎄 🌲 🌳 🌴 🌱 🌿 ☘️ 🍀 🎋 🍃 🍂 🍁 🌾 🌺 🌻 🌹 🥀 🌷 🌼 🌸 💐 🍄 🌰 🌍 🌙 ⭐ 🌟 ✨ ⚡ ☄️ 💥 🔥 🌈 ☀️ ⛅ ☁️ ❄️ ⛄ 💨 💧 💦 ☔ 🌊".split(" "), "🍏 🍎 🍐 🍊 🍋 🍌 🍉 🍇 🍓 🫐 🍈 🍒 🍑 🥭 🍍 🥥 🥝 🍅 🍆 🥑 🥦 🥬 🥒 🌶 🌽 🥕 🧄 🧅 🥔 🍠 🥐 🥯 🍞 🥖 🥨 🧀 🥚 🍳 🧈 🥞 🧇 🥓 🥩 🍗 🍖 🌭 🍔 🍟 🍕 🥪 🥙 🧆 🌮 🌯 🥗 🥘 🍝 🍜 🍲 🍛 🍣 🍱 🥟 🍤 🍙 🍚 🍘 🥠 🍢 🍡 🍧 🍨 🍦 🥧 🧁 🍰 🎂 🍮 🍭 🍬 🍫 🍿 🍩 🍪 🥜 🍯 🥛 🍼 ☕ 🫖 🍵 🧃 🥤 🧋 🍶 🍺 🍻 🥂 🍷 🥃 🍸 🍹 🧉 🍾 🧊".split(" "), "⚽ 🏀 🏈 ⚾ 🥎 🎾 🏐 🏉 🥏 🎱 🏓 🏸 🏒 🏑 🥍 🏏 🥅 ⛳ 🪁 🏹 🎣 🤿 🥊 🥋 🎽 🛹 🛼 🛷 ⛸ 🥌 🎿 🏂 🪂 🏋️ 🤸 🤺 🏇 🧘 🏄 🏊 🚣 🧗 🚵 🚴 🏆 🥇 🥈 🥉 🏅 🎖 🎫 🎟 🎪 🤹 🎭 🩰 🎨 🎬 🎤 🎧 🎼 🎵 🎶 🥁 🎹 🎷 🎺 🎸 🪕 🎻 🎲 ♟ 🎯 🎳 🎮 🎰 🧩".split(" "), "🚗 🚕 🚙 🚌 🚎 🏎 🚓 🚑 🚒 🚐 🛻 🚚 🚛 🚜 🛴 🚲 🛵 🏍 🚨 🚡 🚠 🚃 🚝 🚄 🚅 🚂 🚆 🚇 🚊 ✈️ 🛫 🛬 🛩 💺 🛰 🚀 🛸 🚁 🛶 ⛵ 🚤 🛥 🛳 ⛴ 🚢 ⚓ ⛽ 🚧 🚦 🚥 🗺 🗿 🗽 🗼 🏰 🏯 🏟 🎡 🎢 🎠 ⛲ ⛱ 🏖 🏝 🏜 🌋 ⛰ 🏔 🗻 🏕 ⛺ 🏠 🏡 🏘 🏗 🏭 🏢 🏬 🏥 🏦 🏨 🏪 🏫 💒 🏛 ⛪ 🕌 🕍 🛕 ⛩ 🌅 🌄 🌠 🎇 🎆 🌇 🌆 🏙 🌃 🌌 🌉".split(" "), "⌚ 📱 💻 ⌨️ 🖥 🖨 🖱 🕹 💽 💾 💿 📀 📼 📷 📸 📹 🎥 📞 ☎️ 📺 📻 🎙 🧭 ⏱ ⏰ ⌛ ⏳ 📡 🔋 🔌 💡 🔦 🕯 💸 💵 💶 🪙 💰 💳 💎 ⚖️ 🧰 🔧 🔨 🛠 ⚙️ 🧲 💣 🔪 🛡 🔮 🧿 🔭 🔬 💊 💉 🩹 🌡 🧹 🧺 🚽 🚿 🛁 🧼 🪥 🧽 🔑 🗝 🚪 🪑 🛋 🛏 🧸 🖼 🛍 🛒 🎁 🎈 🎀 🪄 🎊 🎉 🏮 ✉️ 📩 📧 💌 📦 🏷 📪 📬 📜 📄 📑 🧾 📊 📈 📉 🗓 📆 📅 📋 📁 📂 🗞 📰 📓 📕 📗 📘 📙 📚 📖 🔖 🔗 📎 📐 📏 📌 📍 ✂️ 🖊 ✒️ 🖌 🖍 📝 ✏️ 🔍 🔒 🔓".split(" "), "❤️ 🧡 💛 💚 💙 💜 🖤 🤍 🤎 💔 ❣️ 💕 💞 💓 💗 💖 💘 💝 💯 💢 💬 💭 💤 ♨️ 💫 ☮️ ✝️ ☪️ 🕉 ✡️ ☯️ ⛎ ♈ ♉ ♊ ♋ ♌ ♍ ♎ ♏ ♐ ♑ ♒ ♓ 🆔 ⚛️ ™️ ©️ ®️ 🔞 ❗ ❕ ❓ ❔ ‼️ ⁉️ ⚠️ 🚸 🔱 ⚜️ 🔰 ♻️ ✅ ❌ ❎ ➕ ➖ ➗ ✖️ 💲 🔴 🟠 🟡 🟢 🔵 🟣 ⚫ ⚪ 🟤 🔺 🔸 🔹 🔶 🔷 🔳 🔲 🟥 🟧 🟨 🟩 🟦 🟪 ⬛ ⬜ 🔈 🔊 🔇 📣 📢 🔔 🔕 ♠️ ♣️ ♥️ ♦️ 🃏".split(" "), "🏳️ 🏴 🏁 🚩 🇨🇭 🇩🇪 🇦🇹 🇫🇷 🇮🇹 🇬🇧 🇺🇸 🇪🇸 🇵🇹 🇳🇱 🇧🇪 🇱🇺 🇱🇮 🇩🇰 🇸🇪 🇳🇴 🇫🇮 🇮🇸 🇮🇪 🇵🇱 🇨🇿 🇸🇰 🇭🇺 🇸🇮 🇭🇷 🇬🇷 🇹🇷 🇺🇦 🇷🇴 🇧🇬 🇷🇸 🇦🇱 🇯🇵 🇰🇷 🇨🇳 🇮🇳 🇧🇷 🇦🇷 🇲🇽 🇨🇦 🇦🇺 🇳🇿 🇿🇦 🇪🇬 🇲🇦 🇮🇱 🇸🇦 🇦🇪 🇹🇭 🇻🇳 🇮🇩 🇵🇭 🇸🇬 🇪🇺".split(" ");
 //#endregion
 //#region src/protocol.ts
 function str(v, name) {
@@ -28722,7 +29106,7 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var http$1 = __require("http");
 	var net = __require("net");
 	var tls = __require("tls");
-	var { randomBytes, createHash: createHash$1 } = __require("crypto");
+	var { randomBytes, createHash: createHash$2 } = __require("crypto");
 	var { Duplex: Duplex$2, Readable } = __require("stream");
 	var { URL } = __require("url");
 	var PerMessageDeflate = require_permessage_deflate();
@@ -29390,7 +29774,7 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 				abortHandshake(websocket, socket, "Invalid Upgrade header");
 				return;
 			}
-			const digest = createHash$1("sha1").update(key + GUID).digest("base64");
+			const digest = createHash$2("sha1").update(key + GUID).digest("base64");
 			if (res.headers["sec-websocket-accept"] !== digest) {
 				abortHandshake(websocket, socket, "Invalid Sec-WebSocket-Accept header");
 				return;
@@ -29864,7 +30248,7 @@ var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) 
 	var EventEmitter = __require("events");
 	var http = __require("http");
 	var { Duplex } = __require("stream");
-	var { createHash } = __require("crypto");
+	var { createHash: createHash$1 } = __require("crypto");
 	var extension = require_extension();
 	var PerMessageDeflate = require_permessage_deflate();
 	var subprotocol = require_subprotocol();
@@ -30133,7 +30517,7 @@ var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) 
 				"HTTP/1.1 101 Switching Protocols",
 				"Upgrade: websocket",
 				"Connection: Upgrade",
-				`Sec-WebSocket-Accept: ${createHash("sha1").update(key + GUID).digest("base64")}`
+				`Sec-WebSocket-Accept: ${createHash$1("sha1").update(key + GUID).digest("base64")}`
 			];
 			const ws = new this.options.WebSocket(null, void 0, this.options);
 			if (protocols.size) {
@@ -30283,7 +30667,7 @@ var CURSOR_KEY = "bridge_last_emitted_seq:";
 /** Setting: Zeitpunkt der Kopplung. Nachrichten davor (Backfill des Besitzers) werden nie gemeldet. */
 var PAIRED_AT_KEY = "bridge_paired_at";
 var PAIRED_AT_TOLERANCE_MS = 60 * 1e3;
-var DEVICE_NAME = "Hermes";
+var DEVICE_NAME$1 = "Hermes";
 /** Höchstens so lange wartet die Warteschlange auf einen Download, dann `download_failed`. */
 var DOWNLOAD_TIMEOUT_MS = 12e4;
 /** MIME-Typ nach Endung, wenn `send_file` keinen angibt. */
@@ -30489,7 +30873,7 @@ var Bridge = class {
 				client = await this.deps.bootstrapBot(options, {
 					tenant: cmd.tenant,
 					code: cmd.pairingCode,
-					deviceName: DEVICE_NAME
+					deviceName: DEVICE_NAME$1
 				});
 				pairing = false;
 				await this.rememberPairedAt();
@@ -30866,39 +31250,797 @@ async function readOutgoing(path) {
 	}
 }
 //#endregion
+//#region src/notify/http.ts
+/**
+* Lokaler HTTP-Server des Modus «notify». Hört nur auf 127.0.0.1; jeder
+* Aufruf braucht `Authorization: Bearer <ELIZA_CHAT_NOTIFY_TOKEN>`.
+*
+*   POST /pair           {code}                                     → 200 {state, handle}
+*   GET  /status                                                    → 200 {state, paired, handle?, queue}
+*   GET  /conversations                                             → 200 {conversations: [{id, title, type, topics}]}
+*   POST /send           {conversation, text, markdown?, topic?, idempotency_key?} → 202 {id}
+*
+* Ein Header `Idempotency-Key` gilt wie das Feld `idempotency_key`.
+*/
+var NOTIFY_HOST = "127.0.0.1";
+function createNotifyServer(api, token, log) {
+	const expected = digest(token);
+	return createServer((req, res) => {
+		handle(api, expected, req, res).catch((err) => {
+			log("Anfrage fehlgeschlagen:", err instanceof Error ? err.stack ?? err.message : err);
+			if (!res.headersSent) reply(res, {
+				status: 500,
+				body: { error: "internal" }
+			});
+		});
+	});
+}
+async function handle(api, expected, req, res) {
+	if (!authorized(req.headers.authorization, expected)) return reply(res, {
+		status: 401,
+		body: { error: "unauthorized" }
+	});
+	const path = (req.url ?? "/").split("?")[0];
+	const route = `${req.method ?? "GET"} ${path}`;
+	switch (route) {
+		case "GET /status": return reply(res, api.status());
+		case "GET /conversations": return reply(res, api.conversations());
+		case "POST /pair":
+		case "POST /send": {
+			const body = await readJson(req);
+			if ("error" in body) return reply(res, {
+				status: body.status,
+				body: { error: body.error }
+			});
+			if (route === "POST /pair") return reply(res, await api.pair(body.value));
+			return reply(res, await api.send(withHeaderKey(body.value, req.headers["idempotency-key"])));
+		}
+		default: return reply(res, [
+			"/status",
+			"/conversations",
+			"/pair",
+			"/send"
+		].includes(path) ? {
+			status: 405,
+			body: { error: "method_not_allowed" }
+		} : {
+			status: 404,
+			body: { error: "not_found" }
+		});
+	}
+}
+function reply(res, result) {
+	const payload = JSON.stringify(result.body);
+	res.writeHead(result.status, {
+		"content-type": "application/json; charset=utf-8",
+		"content-length": Buffer.byteLength(payload),
+		"cache-control": "no-store"
+	});
+	res.end(payload);
+}
+/** Vergleich in konstanter Zeit, auch bei ungleicher Länge (über SHA-256). */
+function authorized(header, expected) {
+	const match = /^Bearer (.+)$/.exec(header ?? "");
+	if (!match) return false;
+	return timingSafeEqual(digest(match[1]), expected);
+}
+function digest(value) {
+	return createHash("sha256").update(value).digest();
+}
+async function readJson(req) {
+	const chunks = [];
+	let size = 0;
+	for await (const chunk of req) {
+		size += chunk.length;
+		if (size > 262144) return {
+			status: 413,
+			error: "body_too_large"
+		};
+		chunks.push(chunk);
+	}
+	const raw = Buffer.concat(chunks).toString("utf8");
+	if (!raw.trim()) return { value: {} };
+	try {
+		return { value: JSON.parse(raw) };
+	} catch {
+		return {
+			status: 400,
+			error: "bad_json"
+		};
+	}
+}
+/** Header `Idempotency-Key` ergänzt das Feld, das Feld hat Vorrang. */
+function withHeaderKey(body, header) {
+	const key = Array.isArray(header) ? header[0] : header;
+	if (!key || typeof body !== "object" || body === null || Array.isArray(body)) return body;
+	const record = body;
+	return record.idempotency_key === void 0 ? {
+		...record,
+		idempotency_key: key
+	} : body;
+}
+var OUTBOX_MAX_AGE_MS = 24 * 3600 * 1e3;
+var FILE_NAME = "notify-outbox.json";
+var Outbox = class {
+	items = [];
+	keys = /* @__PURE__ */ new Map();
+	known = [];
+	path;
+	log;
+	constructor(dataDir, log) {
+		mkdirSync(dataDir, {
+			recursive: true,
+			mode: 448
+		});
+		this.path = join(dataDir, FILE_NAME);
+		this.log = log;
+		this.load();
+	}
+	get length() {
+		return this.items.length;
+	}
+	/** Älteste Meldung, die als nächste zugestellt wird. */
+	peek() {
+		return this.items[0];
+	}
+	/** Erste `id` zu einem Schlüssel, solange er gilt. */
+	duplicateOf(key, now) {
+		const hit = this.keys.get(key);
+		return hit && now - hit.at < 864e5 ? hit.id : void 0;
+	}
+	/** Reiht ein; ist die Schlange voll, fällt die älteste Meldung weg. */
+	add(item, idempotencyKey) {
+		this.prune(item.acceptedAt);
+		while (this.items.length >= 500) {
+			const dropped = this.items.shift();
+			this.log(`Warteschlange voll (500): Meldung ${dropped.id} verworfen`);
+		}
+		this.items.push(item);
+		if (idempotencyKey) this.keys.set(idempotencyKey, {
+			id: item.id,
+			at: item.acceptedAt
+		});
+		this.save();
+	}
+	remove(id) {
+		const before = this.items.length;
+		this.items = this.items.filter((item) => item.id !== id);
+		if (this.items.length !== before) this.save();
+	}
+	/** Alles verwerfen (Bot widerrufen oder Bots ausgeschaltet); liefert die Anzahl. */
+	clear() {
+		const count = this.items.length;
+		if (count === 0) return 0;
+		this.items = [];
+		this.save();
+		return count;
+	}
+	/** Abgelaufene Meldungen und Schlüssel entfernen. */
+	prune(now) {
+		const fresh = this.items.filter((item) => now - item.acceptedAt < OUTBOX_MAX_AGE_MS);
+		let changed = false;
+		if (fresh.length !== this.items.length) {
+			this.log(`${this.items.length - fresh.length} Meldung(en) älter als 24 Stunden verworfen`);
+			this.items = fresh;
+			changed = true;
+		}
+		for (const [key, hit] of this.keys) if (now - hit.at >= 864e5) {
+			this.keys.delete(key);
+			changed = true;
+		}
+		if (changed) this.save();
+	}
+	get conversations() {
+		return this.known;
+	}
+	/** Stand der Kanäle merken, damit `/send` auch ohne Verbindung prüfen kann. */
+	rememberConversations(conversations) {
+		if (JSON.stringify(conversations) === JSON.stringify(this.known)) return;
+		this.known = conversations;
+		this.save();
+	}
+	load() {
+		let raw;
+		try {
+			raw = readFileSync(this.path, "utf8");
+		} catch {
+			return;
+		}
+		try {
+			const data = JSON.parse(raw);
+			this.items = Array.isArray(data.items) ? data.items.filter(isItem) : [];
+			this.keys = new Map(Array.isArray(data.keys) ? data.keys : []);
+			this.known = Array.isArray(data.conversations) ? data.conversations : [];
+		} catch (err) {
+			this.log("Warteschlange unlesbar, beginne leer:", err instanceof Error ? err.message : err);
+		}
+	}
+	save() {
+		const data = {
+			items: this.items,
+			keys: [...this.keys],
+			conversations: this.known
+		};
+		const tmp = `${this.path}.tmp`;
+		writeFileSync(tmp, JSON.stringify(data), { mode: 384 });
+		chmodSync(tmp, 384);
+		replaceFile(tmp, this.path);
+	}
+};
+function isItem(value) {
+	const item = value;
+	return typeof item?.id === "string" && typeof item.conversationId === "string" && typeof item.text === "string" && typeof item.acceptedAt === "number";
+}
+/** Nach einem gescheiterten Versand erneut versuchen. */
+var DELIVERY_RETRY_MS = 30 * 1e3;
+/**
+* Höchstlänge von `markdown`: die Grenze des Cores (längeres verwirft er stillschweigend,
+* dann käme nur der Klartext an), abzüglich Platz für den Hinweis auf Verspätung.
+*/
+var MARKDOWN_MAX = MARKDOWN_MAX$1 - 32;
+var IDEMPOTENCY_KEY_MAX = 200;
+var PAIRING_CODE = /^[A-Za-z0-9-]{4,32}$/;
+var DEVICE_NAME = "Dienst-Bot";
+var PROFILE = "notify";
+/** Zustände, in denen `/send` nichts annimmt (mit dem Zustand als Fehlercode). */
+var REFUSING = /* @__PURE__ */ new Set([
+	"unpaired",
+	"bots_disabled",
+	"revoked",
+	"config"
+]);
+var NotifyService = class {
+	state = "starting";
+	stateMessage = "";
+	client = null;
+	generation = 0;
+	stopped = false;
+	retryTimer;
+	drainTimer;
+	backoff = BACKOFF_START_MS;
+	storageFactory = null;
+	outbox = null;
+	draining = null;
+	deps;
+	config;
+	constructor(deps, config) {
+		this.deps = deps;
+		this.config = config;
+	}
+	/** Lädt Schlüssel und Warteschlange und verbindet im Hintergrund. */
+	async start() {
+		try {
+			this.outbox = new Outbox(this.config.dataDir, (...args) => this.deps.log(...args));
+			const keySource = await this.deps.storageKey();
+			this.storageFactory = this.deps.createStorage(this.config.dataDir, keySource);
+		} catch (err) {
+			const message = err instanceof StorageKeyError || err instanceof Error ? err.message : String(err);
+			this.setState("config", message);
+			return;
+		}
+		this.connect();
+	}
+	stop() {
+		this.stopped = true;
+		clearTimeout(this.retryTimer);
+		clearTimeout(this.drainTimer);
+		this.dropClient();
+	}
+	/** Wartet, bis die laufende Zustellung fertig ist (Tests). */
+	async whenIdle() {
+		while (this.draining) await this.draining;
+	}
+	status() {
+		return {
+			status: 200,
+			body: {
+				state: this.state,
+				paired: [
+					"online",
+					"offline",
+					"bots_disabled"
+				].includes(this.state),
+				...this.client ? { handle: this.client.user.handle } : {},
+				...this.stateMessage ? { message: this.stateMessage } : {},
+				queue: this.outbox?.length ?? 0
+			}
+		};
+	}
+	conversations() {
+		if (this.state === "config") return refuse(this.state, this.stateMessage);
+		return {
+			status: 200,
+			body: { conversations: this.knownConversations() }
+		};
+	}
+	/**
+	* Koppelt das Gerät mit einem Code aus den Chat-Einstellungen. Ein bereits
+	* gekoppeltes Gerät wird ersetzt (der Server widerruft es beim Einlösen);
+	* scheitert der Code, verbindet die Bridge das bisherige Gerät wieder.
+	*/
+	async pair(body) {
+		if (this.state === "config") return refuse(this.state, this.stateMessage);
+		const code = typeof body?.code === "string" ? body.code.trim() : "";
+		if (!PAIRING_CODE.test(code)) return {
+			status: 400,
+			body: { error: "invalid_code" }
+		};
+		clearTimeout(this.retryTimer);
+		this.dropClient();
+		const gen = this.generation;
+		this.setState("connecting");
+		try {
+			const client = await this.deps.bootstrapBot(this.options(gen, {
+				restoring: false,
+				revoked: false
+			}), {
+				tenant: this.config.tenant,
+				code,
+				deviceName: DEVICE_NAME
+			});
+			if (gen !== this.generation || this.stopped) {
+				client.disconnect();
+				return {
+					status: 409,
+					body: { error: "superseded" }
+				};
+			}
+			this.activate(client);
+			this.deps.log(`Gekoppelt als @${client.user.handle}`);
+			return {
+				status: 200,
+				body: {
+					state: this.state,
+					handle: client.user.handle
+				}
+			};
+		} catch (err) {
+			this.deps.log("Kopplung fehlgeschlagen:", err instanceof Error ? err.message : err);
+			this.connect();
+			if (err instanceof ApiError && err.code === "bots_disabled") return {
+				status: 503,
+				body: { error: "bots_disabled" }
+			};
+			if (err instanceof ApiError && !(err instanceof ConnectionUnavailableError) && err.status >= 400 && err.status < 500 && err.status !== 429) return {
+				status: 400,
+				body: {
+					error: "invalid_code",
+					message: err.message
+				}
+			};
+			return {
+				status: 502,
+				body: {
+					error: "pairing_failed",
+					message: err instanceof Error ? err.message : String(err)
+				}
+			};
+		}
+	}
+	/**
+	* Prüft die Meldung und reiht sie ein (202); zugestellt wird danach aus der
+	* Warteschlange. Ohne Verbindung prüft sie gegen den zuletzt bekannten Stand.
+	*/
+	async send(body) {
+		const input = parseSend(body);
+		if ("error" in input) return {
+			status: input.status,
+			body: { error: input.error }
+		};
+		if (REFUSING.has(this.state)) return refuse(this.state, this.stateMessage);
+		const outbox = this.outbox;
+		const now = this.deps.now();
+		if (input.idempotencyKey) {
+			const first = outbox.duplicateOf(input.idempotencyKey, now);
+			if (first) return {
+				status: 202,
+				body: {
+					id: first,
+					duplicate: true
+				}
+			};
+		}
+		const known = this.knownConversations();
+		const resolved = resolveConversation(known, input.conversation);
+		if ("error" in resolved) return {
+			status: resolved.status,
+			body: {
+				error: resolved.error,
+				conversations: known.map(({ id, title }) => ({
+					id,
+					title
+				}))
+			}
+		};
+		let topic;
+		if (input.topic !== void 0) {
+			topic = normalizeTopic(input.topic);
+			if (!topic) return {
+				status: 400,
+				body: { error: "invalid_topic" }
+			};
+			if (!resolved.topics.some((t) => t.id === topic)) return {
+				status: 404,
+				body: {
+					error: "unknown_topic",
+					topics: resolved.topics
+				}
+			};
+		}
+		const id = ulid();
+		outbox.add({
+			id,
+			conversationId: resolved.id,
+			text: input.text,
+			...input.markdown ? { markdown: input.markdown } : {},
+			...topic ? { topic } : {},
+			acceptedAt: now
+		}, input.idempotencyKey);
+		this.kickDrain();
+		return {
+			status: 202,
+			body: { id }
+		};
+	}
+	options(gen, attempt) {
+		return {
+			apiBaseUrl: this.config.apiBaseUrl,
+			socketUrl: this.config.socketUrl,
+			profile: PROFILE,
+			createStorage: this.storageFactory,
+			webSocket: BRIDGE_WEBSOCKET,
+			onFatal: (reason) => {
+				if (gen !== this.generation) return;
+				if (attempt.restoring) {
+					if (reason === "revoked") attempt.revoked = true;
+					return;
+				}
+				this.onRuntimeFatal(reason);
+			}
+		};
+	}
+	async connect() {
+		if (this.stopped || this.state === "config" || !this.storageFactory) return;
+		const gen = ++this.generation;
+		if (this.state !== "offline" && this.state !== "bots_disabled") this.setState("connecting");
+		const attempt = {
+			restoring: true,
+			revoked: false
+		};
+		try {
+			const client = await this.deps.restoreBot(this.options(gen, attempt));
+			attempt.restoring = false;
+			if (gen !== this.generation || this.stopped) {
+				client?.disconnect();
+				return;
+			}
+			if (!client) {
+				this.setState(attempt.revoked ? "revoked" : "unpaired");
+				if (attempt.revoked) this.discardQueue("Gerät widerrufen");
+				return;
+			}
+			this.activate(client);
+		} catch (err) {
+			attempt.restoring = false;
+			if (gen !== this.generation || this.stopped) return;
+			if (err instanceof StorageFileError) return this.setState("config", err.message);
+			if (err instanceof ApiError && err.code === "bots_disabled") return this.goDisabled();
+			this.deps.log("Verbindung fehlgeschlagen:", err instanceof Error ? err.message : err);
+			this.goOffline();
+		}
+	}
+	activate(client) {
+		this.client = client;
+		this.backoff = BACKOFF_START_MS;
+		this.setState("online");
+		this.knownConversations();
+		this.kickDrain();
+	}
+	onRuntimeFatal(reason) {
+		if (reason === "revoked") {
+			this.dropClient();
+			this.setState("revoked", "Das Gerät des Bots wurde widerrufen. Kopple den Bot neu.");
+			this.discardQueue("Gerät widerrufen");
+		} else this.goDisabled();
+	}
+	goDisabled() {
+		this.dropClient();
+		this.setState("bots_disabled");
+		this.discardQueue("Bots ausgeschaltet");
+		this.scheduleRetry(BOTS_DISABLED_RETRY_MS);
+	}
+	goOffline() {
+		this.dropClient();
+		this.setState("offline");
+		this.scheduleRetry(this.backoff);
+		this.backoff = Math.min(this.backoff * 2, BACKOFF_MAX_MS);
+	}
+	scheduleRetry(ms) {
+		clearTimeout(this.retryTimer);
+		this.retryTimer = setTimeout(() => void this.connect(), ms);
+	}
+	dropClient() {
+		const client = this.client;
+		this.client = null;
+		this.generation++;
+		client?.disconnect();
+	}
+	setState(state, message = "") {
+		if (state !== this.state) this.deps.log(`Zustand: ${state}${message ? ` (${message})` : ""}`);
+		this.state = state;
+		this.stateMessage = message;
+	}
+	discardQueue(reason) {
+		const count = this.outbox?.clear() ?? 0;
+		if (count > 0) this.deps.log(`${count} Meldung(en) verworfen: ${reason}`);
+	}
+	/**
+	* Kanäle, in die der Bot schreiben darf. Bots kommen nur über «Dienst-Bot
+	* hinzufügen» in einen Kanal und sind dort immer Publisher; die DM mit dem
+	* Besitzer zählt nicht. Verbunden: aktueller Stand, sonst der zuletzt gespeicherte.
+	*/
+	knownConversations() {
+		const outbox = this.outbox;
+		if (!outbox) return [];
+		const client = this.client;
+		if (client) {
+			const list = client.conversationIds().filter((id) => client.conversationType(id) === "channel").map((id) => ({
+				id,
+				title: client.conversationTitle(id) ?? "",
+				type: "channel",
+				topics: Object.entries(client.topicMetas(id)).filter(([, meta]) => !meta.closed).map(([topic, meta]) => ({
+					id: topic,
+					title: meta.title ?? ""
+				}))
+			})).sort((a, b) => a.title.localeCompare(b.title) || a.id.localeCompare(b.id));
+			outbox.rememberConversations(list);
+		}
+		return outbox.conversations;
+	}
+	kickDrain() {
+		if (!this.draining) this.draining = this.drain().finally(() => this.draining = null);
+	}
+	async drain() {
+		const outbox = this.outbox;
+		while (outbox && this.client && this.state === "online" && !this.stopped) {
+			const client = this.client;
+			const now = this.deps.now();
+			outbox.prune(now);
+			const item = outbox.peek();
+			if (!item) return;
+			if (!client.conversationIds().includes(item.conversationId)) {
+				this.deps.log(`Meldung ${item.id} verworfen: Der Bot ist nicht mehr im Kanal ${item.conversationId}`);
+				outbox.remove(item.id);
+				continue;
+			}
+			const note = delayNote(item.acceptedAt, now, this.config.timeZone);
+			const text = note ? `${note} ${item.text}` : item.text;
+			const markdown = item.markdown && note ? `${note} ${item.markdown}` : item.markdown;
+			try {
+				const seq = await client.send(item.conversationId, text, {
+					...item.topic ? { topic: item.topic } : {},
+					...markdown ? { markdown } : {}
+				});
+				outbox.remove(item.id);
+				this.deps.log(`Meldung ${item.id} zugestellt (seq ${seq})`);
+			} catch (err) {
+				this.deps.log(`Meldung ${item.id} nicht zugestellt:`, err instanceof Error ? err.message : err);
+				clearTimeout(this.drainTimer);
+				this.drainTimer = setTimeout(() => this.kickDrain(), DELIVERY_RETRY_MS);
+				return;
+			}
+		}
+	}
+};
+function refuse(state, message) {
+	return {
+		status: 503,
+		body: {
+			error: state === "unpaired" ? "not_paired" : state,
+			...message ? { message } : {}
+		}
+	};
+}
+function parseSend(body) {
+	if (typeof body !== "object" || body === null || Array.isArray(body)) return {
+		status: 400,
+		error: "bad_json"
+	};
+	const b = body;
+	const conversation = typeof b.conversation === "string" ? b.conversation.trim() : "";
+	if (!conversation) return {
+		status: 400,
+		error: "missing_conversation"
+	};
+	const text = typeof b.text === "string" ? b.text : "";
+	if (!text.trim()) return {
+		status: 400,
+		error: "missing_text"
+	};
+	if (text.length > 2e4) return {
+		status: 413,
+		error: "text_too_long"
+	};
+	if (b.markdown !== void 0 && typeof b.markdown !== "string") return {
+		status: 400,
+		error: "invalid_markdown"
+	};
+	const markdown = typeof b.markdown === "string" && b.markdown.trim() ? b.markdown : void 0;
+	if (markdown && markdown.length > MARKDOWN_MAX) return {
+		status: 413,
+		error: "markdown_too_long"
+	};
+	if (b.topic !== void 0 && b.topic !== null && typeof b.topic !== "string") return {
+		status: 400,
+		error: "invalid_topic"
+	};
+	const topic = typeof b.topic === "string" && b.topic.trim() ? b.topic.trim() : void 0;
+	const key = b.idempotency_key;
+	if (key !== void 0 && key !== null && (typeof key !== "string" || key.length > IDEMPOTENCY_KEY_MAX)) return {
+		status: 400,
+		error: "invalid_idempotency_key"
+	};
+	const idempotencyKey = typeof key === "string" && key ? key : void 0;
+	return {
+		conversation,
+		text,
+		...markdown ? { markdown } : {},
+		...topic ? { topic } : {},
+		...idempotencyKey ? { idempotencyKey } : {}
+	};
+}
+/**
+* Kanal über die ID, sonst über den Titel, aber nur wenn er eindeutig ist. Die
+* Bridge rät nie: Bei mehreren oder keinem Treffer gibt es einen Fehler.
+*/
+function resolveConversation(known, ref) {
+	const byId = known.find((c) => c.id === ref);
+	if (byId) return byId;
+	const byTitle = known.filter((c) => c.title.trim() !== "" && c.title.trim() === ref);
+	if (byTitle.length === 1) return byTitle[0];
+	if (byTitle.length > 1) return {
+		status: 409,
+		error: "ambiguous_conversation"
+	};
+	return {
+		status: 404,
+		error: "unknown_conversation"
+	};
+}
+/** «🕒 05.12. 14:32», wenn die Meldung mehr als 5 Minuten nach der Annahme zugestellt wird. */
+function delayNote(acceptedAt, now, timeZone) {
+	if (now - acceptedAt <= 3e5) return void 0;
+	const parts = new Intl.DateTimeFormat("de-CH", {
+		timeZone,
+		day: "2-digit",
+		month: "2-digit",
+		hour: "2-digit",
+		minute: "2-digit",
+		hourCycle: "h23"
+	}).formatToParts(new Date(acceptedAt));
+	const part = (type) => parts.find((p) => p.type === type)?.value ?? "";
+	return `🕒 ${part("day")}.${part("month")}. ${part("hour")}:${part("minute")}`;
+}
+//#endregion
+//#region src/notify/main.ts
+/**
+* Start des Modus «notify» (`eliza-chat-bot-bridge --notify`): liest die
+* Umgebung, startet den Dienst und den lokalen HTTP-Server. Logs gehen nach
+* stderr. Ein Fehler in der Umgebung beendet den Prozess mit Exit 2.
+*/
+/** Liest und prüft die Umgebung; wirft mit einer verständlichen Meldung. */
+function notifyEnv(env) {
+	const missing = [
+		"ELIZA_CHAT_URL",
+		"ELIZA_CHAT_TENANT",
+		"ELIZA_CHAT_DATA_DIR",
+		"ELIZA_CHAT_NOTIFY_TOKEN",
+		"ELIZA_CHAT_NOTIFY_PORT"
+	].filter((name) => !env[name]?.trim());
+	if (missing.length > 0) throw new Error(`Fehlt in der Umgebung: ${missing.join(", ")}`);
+	const url = env.ELIZA_CHAT_URL.trim().replace(/\/+$/, "");
+	if (!/^https?:\/\/[^/]+$/.test(url)) throw new Error("ELIZA_CHAT_URL muss eine Adresse wie https://chat.myeliza.ch sein");
+	const token = env.ELIZA_CHAT_NOTIFY_TOKEN.trim();
+	if (token.length < 16) throw new Error(`ELIZA_CHAT_NOTIFY_TOKEN ist zu kurz (mindestens 16 Zeichen, z. B. openssl rand -hex 32)`);
+	const port = Number(env.ELIZA_CHAT_NOTIFY_PORT);
+	if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error("ELIZA_CHAT_NOTIFY_PORT ist keine gültige Portnummer");
+	const timeZone = env.ELIZA_CHAT_TIMEZONE?.trim() || void 0;
+	if (timeZone) try {
+		new Intl.DateTimeFormat("de-CH", { timeZone });
+	} catch {
+		throw new Error(`ELIZA_CHAT_TIMEZONE ist keine bekannte Zeitzone: ${timeZone}`);
+	}
+	return {
+		apiBaseUrl: url,
+		socketUrl: url.replace(/^http/, "ws") + "/socket",
+		tenant: env.ELIZA_CHAT_TENANT.trim(),
+		dataDir: env.ELIZA_CHAT_DATA_DIR.trim(),
+		token,
+		port,
+		...timeZone ? { timeZone } : {}
+	};
+}
+async function runNotify(log) {
+	let env;
+	try {
+		env = notifyEnv(process.env);
+	} catch (err) {
+		log(err instanceof Error ? err.message : err);
+		process.exit(2);
+	}
+	const service = new NotifyService({
+		log,
+		restoreBot: (options) => ChatClient.restoreBot(options),
+		bootstrapBot: (options, params) => ChatClient.bootstrapBot(options, params),
+		storageKey: () => storageKeySource(process.env[STORAGE_KEY_ENV]),
+		createStorage: (dataDir, keySource) => {
+			const files = createFileStorageFactory(dataDir);
+			const sealed = /* @__PURE__ */ new Map();
+			return (profile) => {
+				let storage = sealed.get(profile);
+				if (!storage) {
+					storage = encryptedStorage(files(profile), keySource);
+					sealed.set(profile, storage);
+				}
+				return storage;
+			};
+		},
+		now: () => Date.now()
+	}, env);
+	await service.start();
+	const server = createNotifyServer(service, env.token, log);
+	server.on("error", (err) => {
+		log("HTTP-Server:", err.message);
+		process.exit(1);
+	});
+	server.listen(env.port, NOTIFY_HOST, () => log(`notify hört auf http://${NOTIFY_HOST}:${env.port}`));
+	const shutdown = () => {
+		service.stop();
+		server.close(() => process.exit(0));
+		setTimeout(() => process.exit(0), 2e3).unref();
+	};
+	process.on("SIGTERM", shutdown);
+	process.on("SIGINT", shutdown);
+}
+//#endregion
 //#region src/main.ts
 /**
-* Einstieg der Bot-Bridge: liest JSON-Befehle von stdin, schreibt Antworten
-* und Ereignisse nach stdout (eine JSON-Zeile je Nachricht). Logs gehen nach
-* stderr, stdout gehört ausschliesslich dem Protokoll. Siehe README.md.
+* Einstieg der Bot-Bridge. Ohne Argument (Hermes): liest JSON-Befehle von stdin,
+* schreibt Antworten und Ereignisse nach stdout (eine JSON-Zeile je Nachricht).
+* Mit `--notify` (Dienst-Bot): lokaler HTTP-Server, siehe notify/http.ts.
+* Logs gehen in beiden Fällen nach stderr. Siehe README.md.
 */
-var toStderr = (...args) => process.stderr.write(`[bridge] ${args.map(String).join(" ")}\n`);
-console.log = toStderr;
-console.info = toStderr;
-console.debug = toStderr;
-var bridge = new Bridge({
-	emit: (message) => process.stdout.write(JSON.stringify(message) + "\n"),
-	log: (...args) => process.stderr.write(`[bridge] ${args.map(String).join(" ")}\n`),
-	restoreBot: (options) => ChatClient.restoreBot(options),
-	bootstrapBot: (options, params) => ChatClient.bootstrapBot(options, params),
-	storageKey: () => storageKeySource(process.env[STORAGE_KEY_ENV]),
-	createStorage: (dataDir, keySource) => {
-		const files = createFileStorageFactory(dataDir);
-		const sealed = /* @__PURE__ */ new Map();
-		return (profile) => {
-			let storage = sealed.get(profile);
-			if (!storage) {
-				storage = encryptedStorage(files(profile), keySource);
-				sealed.set(profile, storage);
-			}
-			return storage;
-		};
-	},
-	exit: (code) => process.exit(code)
-});
-var rl = createInterface({ input: process.stdin });
-rl.on("line", (line) => void bridge.handleLine(line));
-rl.on("close", () => bridge.close());
-process.on("unhandledRejection", (err) => process.stderr.write(`[bridge] unhandledRejection ${String(err)}\n`));
+var log = (...args) => process.stderr.write(`[bridge] ${args.map(String).join(" ")}\n`);
+console.log = log;
+console.info = log;
+console.debug = log;
+process.on("unhandledRejection", (err) => log("unhandledRejection", String(err)));
+if (process.argv.includes("--notify")) runNotify(log);
+else runStdio();
+function runStdio() {
+	const bridge = new Bridge({
+		emit: (message) => process.stdout.write(JSON.stringify(message) + "\n"),
+		log,
+		restoreBot: (options) => ChatClient.restoreBot(options),
+		bootstrapBot: (options, params) => ChatClient.bootstrapBot(options, params),
+		storageKey: () => storageKeySource(process.env[STORAGE_KEY_ENV]),
+		createStorage: (dataDir, keySource) => {
+			const files = createFileStorageFactory(dataDir);
+			const sealed = /* @__PURE__ */ new Map();
+			return (profile) => {
+				let storage = sealed.get(profile);
+				if (!storage) {
+					storage = encryptedStorage(files(profile), keySource);
+					sealed.set(profile, storage);
+				}
+				return storage;
+			};
+		},
+		exit: (code) => process.exit(code)
+	});
+	const rl = createInterface({ input: process.stdin });
+	rl.on("line", (line) => void bridge.handleLine(line));
+	rl.on("close", () => bridge.close());
+}
 //#endregion
 export { sha512 as a, sha384 as i, edwards as n, sha256$1 as r, eddsa as t };

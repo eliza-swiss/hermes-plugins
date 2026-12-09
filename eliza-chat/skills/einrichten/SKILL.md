@@ -288,6 +288,10 @@ zeigen weiter Klartext.»
 **Update auf 0.6.0 (Installation aus GitHub):** Am Verhalten ändert sich nichts. Künftige Updates
 gehen mit `hermes plugins update eliza-chat` (Schritt 2).
 
+**Update auf 0.6.1 (Vorschau in ELIZA Mobile):** Am Verhalten in Hermes ändert sich nichts. Sag
+der Person dazu: «ELIZA Mobile zeigt bei meinen Nachrichten jetzt Absender und Text statt ‹Neue
+Nachricht›, ab Version 2026.12.9 der App.»
+
 Melde der Person das Ergebnis in einem Satz. Bei Erfolg: «ELIZA Chat ist eingerichtet. Schreib
 mir dort, ich antworte auch dort.» Telegram bleibt eingerichtet, bis die Person ausdrücklich etwas
 anderes will.
