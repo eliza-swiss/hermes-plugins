@@ -362,3 +362,13 @@ mit `hermes plugins install` aus GitHub statt als Paket; der Umstieg steht unter
 **Update auf 0.6.1 (Vorschau in ELIZA Mobile):** Plugin aktualisieren wie unter «Plugin
 aktualisieren». Danach zeigt ELIZA Mobile ab Version 2026.12.9 bei Nachrichten des Bots Absender
 und Text statt «Neue Nachricht». Kopplung, `.env` und Themen bleiben.
+
+**Update auf 0.7.0 (eigener Kontoschlüssel des Bots):** Zuerst das Plugin aktualisieren wie unter
+«Plugin aktualisieren», danach den Bot einmal neu koppeln wie unter «Neu koppeln». Erst dann hat
+der Bot einen eigenen Kontoschlüssel, der sein Gerät bestätigt. Ohne Neukopplung, oder wenn noch
+eine ältere Version den Code einlöst, meldet ELIZA Chat im Chat mit dem Bot «Der Bot … ist nicht
+bestätigt», mindestens auf jedem Gerät, das neu dazukommt. Die Neukopplung braucht einen
+Chat-Server mit Kontoschlüsseln (chat.myeliza.ch ab dem Erscheinen von 0.7.0). Ein älterer Server
+koppelt den Bot, übernimmt den Schlüssel aber nicht; dann nach dem Update des Servers nochmals neu
+koppeln. `.env` samt Speicherschlüssel, Themen und der Direktchat mit dem Verlauf bleiben, neu ist
+nur der Kopplungscode.

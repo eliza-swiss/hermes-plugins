@@ -249,7 +249,6 @@ var en_default = {
 	"Die ELIZA-Anmeldung ist auf diesem Server nicht eingerichtet.": "ELIZA sign-in is not set up on this server.",
 	"Die ELIZA-Anmeldung ist fehlgeschlagen. Bitte versuche es nochmal.": "ELIZA sign-in failed. Try again.",
 	"Die Passwort-Anmeldung ist deaktiviert. Bitte melde dich mit ELIZA an.": "Password sign-in is disabled. Sign in with ELIZA.",
-	"Die Sicherheitsnummer dieser Unterhaltung hat sich geändert. Das passiert bei einem Gerätewechsel, oder wenn jemand mitlesen will. Vergleicht die Nummer über einen zweiten Kanal. Neu: {number}": "The safety number of this conversation has changed. This happens when someone switches devices, or when someone is trying to listen in. Compare the number through a second channel. New: {number}",
 	"Diese Gruppe wirklich verlassen? Der Verlauf bleibt auf diesem Gerät erhalten.": "Really leave this group? The history stays on this device.",
 	"Diese Nachricht wurde gelöscht": "This message was deleted",
 	"Diese Organisation gibt es nicht. Prüfe die Server-Adresse.": "This organization does not exist. Check the server address.",
@@ -566,7 +565,6 @@ var en_default = {
 	"Verpasster Anruf": "Missed call",
 	Verschlüsselung: "Encryption",
 	"verschwindet nach dem Schliessen": "disappears after closing",
-	Verstanden: "Got it",
 	Verwerfen: "Discard",
 	Video: "Video",
 	"Video ansehen": "Watch video",
@@ -715,7 +713,30 @@ var en_default = {
 	"Bot umbenennen": "Rename bot",
 	"Thema umbenennen": "Rename topic",
 	"Kanalbild ändern": "Change channel photo",
-	"{who} hat das Kanalbild geändert": "{who} changed the channel photo"
+	"{who} hat das Kanalbild geändert": "{who} changed the channel photo",
+	"Ungültiger Kopplungscode (erwartet 8 oder 24 Zeichen)": "Invalid pairing code (8 or 24 characters expected)",
+	"Gekoppelt, aber nicht bestätigt: Der Kopplungscode war unvollständig oder falsch. Melde dich ab und kopple das Gerät mit einem neuen Code.": "Paired, but not confirmed: the pairing code was incomplete or wrong. Sign out and pair the device with a new code.",
+	"Ungültiger Kopplungscode (erlaubt sind A bis Z und 2 bis 7)": "Invalid pairing code (only A to Z and 2 to 7 are allowed)",
+	"Das Gerät ist gekoppelt, aber noch nicht bestätigt, weil der Server den Schlüssel nicht mitgeschickt hat. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "The device is paired but not yet confirmed, because the server did not send the key along. Sign out and sign in again with ELIZA on this device to confirm it.",
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "This device is not confirmed and is not added to new chats. Sign out and sign in again with ELIZA on this device to confirm it.",
+	"Hast du den Bot {name} gerade selbst neu gekoppelt, ist das erwartet.": "If you just paired the bot {name} again yourself, this is expected.",
+	"Ein Gerät von {name} ist nicht bestätigt.": "A device of {name} is not confirmed.",
+	"Ein Gerät deines Kontos ist nicht bestätigt.": "A device on your account is not confirmed.",
+	"Ein unbekanntes Gerät ist in diesem Chat.": "An unknown device is in this chat.",
+	"Die Sicherheitsnummer von {name} hat sich geändert.": "{name}'s safety number has changed.",
+	"Die Sicherheitsnummer deines Kontos hat sich geändert.": "The safety number of your account has changed.",
+	"Der Bot {name} ist nicht bestätigt.": "The bot {name} is not confirmed.",
+	"In diesem Chat sind Geräte, die sich nicht prüfen lassen.": "This chat has devices that cannot be checked.",
+	"Dein ELIZA-Konto hat eine neue Sicherheitsnummer. Das passiert, wenn dein Konto neu eingerichtet wurde. Hast du nichts neu eingerichtet, wende dich an deine ELIZA-Administration.": "Your ELIZA account has a new safety number. This happens when your account was set up again. If you did not set anything up again, contact your ELIZA administration.",
+	"{name} hat eine neue Sicherheitsnummer. Das passiert, wenn {name} das ELIZA-Konto neu eingerichtet hat oder wenn jemand mitlesen will. Vergleicht die Sicherheitsnummer auf einem anderen Weg, etwa persönlich oder am Telefon.": "{name} has a new safety number. This happens when {name} set up the ELIZA account again, or when someone is trying to listen in. Compare the safety number through another channel, for example in person or by phone.",
+	"In diesem Chat ist ein Gerät deines Kontos, das nicht mit deinem ELIZA-Konto bestätigt ist. Meist ist es ein Gerät, das du vor dem Update angemeldet hast: Melde dich dort ab und mit ELIZA wieder an. Kennst du das Gerät nicht, widerrufe es in den Einstellungen und wende dich an deine ELIZA-Administration.": "This chat has a device on your account that is not confirmed with your ELIZA account. Usually it is a device you signed in on before the update: sign out there and sign in again with ELIZA. If you do not know the device, revoke it in the settings and contact your ELIZA administration.",
+	"In diesem Chat ist ein Gerät, das sich keiner Person im Chat zuordnen lässt. Wer es eingerichtet hat, kann mitlesen. Schreib hier nichts Vertrauliches und wende dich an deine ELIZA-Administration.": "This chat has a device that cannot be linked to anyone in the chat. Whoever set it up can read along. Do not write anything confidential here and contact your ELIZA administration.",
+	"In diesem Chat ist ein Gerät von {name}, das nicht mit dem ELIZA-Konto bestätigt ist. Meist ist es ein älteres Gerät oder eine alte App-Version. Es kann aber auch ein fremdes Gerät sein, das mitlesen will. Frag {name} auf einem anderen Weg, etwa persönlich oder am Telefon, ob das Gerät dazugehört.": "This chat has a device of {name} that is not confirmed with the ELIZA account. Usually it is an older device or an old app version. But it can also be someone else’s device trying to listen in. Ask {name} through another channel, for example in person or by phone, whether the device belongs to them.",
+	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Aktualisiere den Bot und wähle in den Einstellungen unter Bots «Neu koppeln». Der Chat und sein Verlauf bleiben.": "The bot {name} is paired without its own key, usually with an older version. Update the bot and choose «Pair again» under Bots in the settings. The chat and its history stay.",
+	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "The bot {name} is paired without its own key, usually with an older version. Whoever set it up has to update it and pair it again.",
+	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "The member list of this chat was unavailable for 24 hours. So it cannot be checked whether the new devices are confirmed. Ask the others through another channel whether they have new devices.",
+	"Mehr erfahren": "Learn more",
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "This device is not confirmed and is not added to new chats: it cannot read your account key. Update the app. If that does not help, contact your ELIZA administration."
 };
 var fr_default = {
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Il manque encore ton historique antérieur sur cet appareil. Si tu révoques l’autre appareil maintenant, il risque d’être perdu.",
@@ -919,7 +940,6 @@ var fr_default = {
 	"Die ELIZA-Anmeldung ist auf diesem Server nicht eingerichtet.": "La connexion ELIZA n'est pas configurée sur ce serveur.",
 	"Die ELIZA-Anmeldung ist fehlgeschlagen. Bitte versuche es nochmal.": "La connexion ELIZA a échoué. Réessaie.",
 	"Die Passwort-Anmeldung ist deaktiviert. Bitte melde dich mit ELIZA an.": "La connexion par mot de passe est désactivée. Connecte-toi avec ELIZA.",
-	"Die Sicherheitsnummer dieser Unterhaltung hat sich geändert. Das passiert bei einem Gerätewechsel, oder wenn jemand mitlesen will. Vergleicht die Nummer über einen zweiten Kanal. Neu: {number}": "Le numéro de sécurité de cette conversation a changé. Cela arrive lors d'un changement d'appareil, ou si quelqu'un tente de lire les messages. Compare le numéro avec ton interlocuteur par un autre canal. Nouveau : {number}",
 	"Diese Gruppe wirklich verlassen? Der Verlauf bleibt auf diesem Gerät erhalten.": "Quitter vraiment ce groupe ? L'historique reste sur cet appareil.",
 	"Diese Nachricht wurde gelöscht": "Ce message a été supprimé",
 	"Diese Organisation gibt es nicht. Prüfe die Server-Adresse.": "Cette organisation n'existe pas. Vérifie l'adresse du serveur.",
@@ -1236,7 +1256,6 @@ var fr_default = {
 	"Verpasster Anruf": "Appel manqué",
 	Verschlüsselung: "Chiffrement",
 	"verschwindet nach dem Schliessen": "disparaît après fermeture",
-	Verstanden: "Compris",
 	Verwerfen: "Abandonner",
 	Video: "Vidéo",
 	"Video ansehen": "Voir la vidéo",
@@ -1385,7 +1404,30 @@ var fr_default = {
 	"Bot umbenennen": "Renommer le bot",
 	"Thema umbenennen": "Renommer le sujet",
 	"Kanalbild ändern": "Changer la photo du canal",
-	"{who} hat das Kanalbild geändert": "{who} a changé la photo du canal"
+	"{who} hat das Kanalbild geändert": "{who} a changé la photo du canal",
+	"Ungültiger Kopplungscode (erwartet 8 oder 24 Zeichen)": "Code d'association non valide (8 ou 24 caractères attendus)",
+	"Gekoppelt, aber nicht bestätigt: Der Kopplungscode war unvollständig oder falsch. Melde dich ab und kopple das Gerät mit einem neuen Code.": "Associé, mais non confirmé : le code d'association était incomplet ou incorrect. Déconnecte-toi et associe l'appareil avec un nouveau code.",
+	"Ungültiger Kopplungscode (erlaubt sind A bis Z und 2 bis 7)": "Code d'association non valide (seuls A à Z et 2 à 7 sont autorisés)",
+	"Das Gerät ist gekoppelt, aber noch nicht bestätigt, weil der Server den Schlüssel nicht mitgeschickt hat. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "L'appareil est associé, mais pas encore confirmé, car le serveur n'a pas transmis la clé. Déconnecte-toi, puis reconnecte-toi avec ELIZA sur cet appareil pour le confirmer.",
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "Cet appareil n'est pas confirmé et n'est pas ajouté aux nouveaux chats. Déconnecte-toi, puis reconnecte-toi avec ELIZA sur cet appareil pour le confirmer.",
+	"Hast du den Bot {name} gerade selbst neu gekoppelt, ist das erwartet.": "Si tu viens de recoupler toi-même le bot {name}, c’est normal.",
+	"Ein Gerät von {name} ist nicht bestätigt.": "Un appareil de {name} n’est pas confirmé.",
+	"Ein Gerät deines Kontos ist nicht bestätigt.": "Un appareil de ton compte n’est pas confirmé.",
+	"Ein unbekanntes Gerät ist in diesem Chat.": "Un appareil inconnu se trouve dans ce chat.",
+	"Die Sicherheitsnummer von {name} hat sich geändert.": "Le numéro de sécurité de {name} a changé.",
+	"Die Sicherheitsnummer deines Kontos hat sich geändert.": "Le numéro de sécurité de ton compte a changé.",
+	"Der Bot {name} ist nicht bestätigt.": "Le bot {name} n’est pas confirmé.",
+	"In diesem Chat sind Geräte, die sich nicht prüfen lassen.": "Ce chat contient des appareils qui ne peuvent pas être vérifiés.",
+	"Dein ELIZA-Konto hat eine neue Sicherheitsnummer. Das passiert, wenn dein Konto neu eingerichtet wurde. Hast du nichts neu eingerichtet, wende dich an deine ELIZA-Administration.": "Ton compte ELIZA a un nouveau numéro de sécurité. Cela arrive lorsque ton compte a été reconfiguré. Si tu n’as rien reconfiguré, contacte ton administration ELIZA.",
+	"{name} hat eine neue Sicherheitsnummer. Das passiert, wenn {name} das ELIZA-Konto neu eingerichtet hat oder wenn jemand mitlesen will. Vergleicht die Sicherheitsnummer auf einem anderen Weg, etwa persönlich oder am Telefon.": "{name} a un nouveau numéro de sécurité. Cela arrive lorsque {name} a reconfiguré son compte ELIZA, ou si quelqu’un tente de lire les messages. Comparez le numéro de sécurité par un autre moyen, par exemple en personne ou par téléphone.",
+	"In diesem Chat ist ein Gerät deines Kontos, das nicht mit deinem ELIZA-Konto bestätigt ist. Meist ist es ein Gerät, das du vor dem Update angemeldet hast: Melde dich dort ab und mit ELIZA wieder an. Kennst du das Gerät nicht, widerrufe es in den Einstellungen und wende dich an deine ELIZA-Administration.": "Ce chat contient un appareil de ton compte qui n’est pas confirmé avec ton compte ELIZA. Le plus souvent, c’est un appareil connecté avant la mise à jour : déconnecte-toi sur cet appareil et reconnecte-toi avec ELIZA. Si tu ne connais pas cet appareil, révoque-le dans les paramètres et contacte ton administration ELIZA.",
+	"In diesem Chat ist ein Gerät, das sich keiner Person im Chat zuordnen lässt. Wer es eingerichtet hat, kann mitlesen. Schreib hier nichts Vertrauliches und wende dich an deine ELIZA-Administration.": "Ce chat contient un appareil qui ne peut être attribué à aucune personne du chat. La personne qui l’a configuré peut lire les messages. N’écris rien de confidentiel ici et contacte ton administration ELIZA.",
+	"In diesem Chat ist ein Gerät von {name}, das nicht mit dem ELIZA-Konto bestätigt ist. Meist ist es ein älteres Gerät oder eine alte App-Version. Es kann aber auch ein fremdes Gerät sein, das mitlesen will. Frag {name} auf einem anderen Weg, etwa persönlich oder am Telefon, ob das Gerät dazugehört.": "Ce chat contient un appareil de {name} qui n’est pas confirmé avec le compte ELIZA. Le plus souvent, c’est un ancien appareil ou une ancienne version de l’app. Mais cela peut aussi être un appareil étranger qui tente de lire les messages. Demande à {name} par un autre moyen, par exemple en personne ou par téléphone, si l’appareil lui appartient.",
+	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Aktualisiere den Bot und wähle in den Einstellungen unter Bots «Neu koppeln». Der Chat und sein Verlauf bleiben.": "Le bot {name} est couplé sans clé propre, le plus souvent avec une ancienne version. Mets le bot à jour et choisis « Recoupler » sous Bots dans les paramètres. Le chat et son historique restent.",
+	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "Le bot {name} est couplé sans clé propre, le plus souvent avec une ancienne version. La personne qui l’a configuré doit le mettre à jour et le recoupler.",
+	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "La liste des membres de ce chat est restée indisponible pendant 24 heures. Il n’est donc pas possible de vérifier si les nouveaux appareils sont confirmés. Demande aux autres par un autre moyen s’ils ont de nouveaux appareils.",
+	"Mehr erfahren": "En savoir plus",
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "Cet appareil n’est pas confirmé et n’est pas ajouté aux nouveaux chats : il ne peut pas lire la clé de ton compte. Mets l’app à jour. Si cela ne suffit pas, contacte ton administration ELIZA."
 };
 var it_default = {
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Su questo dispositivo manca ancora la tua cronologia precedente. Se revochi ora l’altro dispositivo, potrebbe andare persa.",
@@ -1589,7 +1631,6 @@ var it_default = {
 	"Die ELIZA-Anmeldung ist auf diesem Server nicht eingerichtet.": "L'accesso con ELIZA non è configurato su questo server.",
 	"Die ELIZA-Anmeldung ist fehlgeschlagen. Bitte versuche es nochmal.": "Accesso con ELIZA non riuscito. Riprova.",
 	"Die Passwort-Anmeldung ist deaktiviert. Bitte melde dich mit ELIZA an.": "L'accesso con password è disattivato. Accedi con ELIZA.",
-	"Die Sicherheitsnummer dieser Unterhaltung hat sich geändert. Das passiert bei einem Gerätewechsel, oder wenn jemand mitlesen will. Vergleicht die Nummer über einen zweiten Kanal. Neu: {number}": "Il numero di sicurezza di questa conversazione è cambiato. Succede quando si cambia dispositivo o quando qualcuno vuole intercettare i messaggi. Confrontate il numero tramite un secondo canale. Nuovo: {number}",
 	"Diese Gruppe wirklich verlassen? Der Verlauf bleibt auf diesem Gerät erhalten.": "Lasciare davvero questo gruppo? La cronologia resta su questo dispositivo.",
 	"Diese Nachricht wurde gelöscht": "Questo messaggio è stato eliminato",
 	"Diese Organisation gibt es nicht. Prüfe die Server-Adresse.": "Questa organizzazione non esiste. Controlla l'indirizzo del server.",
@@ -1906,7 +1947,6 @@ var it_default = {
 	"Verpasster Anruf": "Chiamata persa",
 	Verschlüsselung: "Crittografia",
 	"verschwindet nach dem Schliessen": "scompare dopo la chiusura",
-	Verstanden: "Ho capito",
 	Verwerfen: "Scarta",
 	Video: "Video",
 	"Video ansehen": "Guarda video",
@@ -2055,7 +2095,30 @@ var it_default = {
 	"Bot umbenennen": "Rinomina bot",
 	"Thema umbenennen": "Rinomina argomento",
 	"Kanalbild ändern": "Cambia immagine del canale",
-	"{who} hat das Kanalbild geändert": "{who} ha cambiato l'immagine del canale"
+	"{who} hat das Kanalbild geändert": "{who} ha cambiato l'immagine del canale",
+	"Ungültiger Kopplungscode (erwartet 8 oder 24 Zeichen)": "Codice di collegamento non valido (attesi 8 o 24 caratteri)",
+	"Gekoppelt, aber nicht bestätigt: Der Kopplungscode war unvollständig oder falsch. Melde dich ab und kopple das Gerät mit einem neuen Code.": "Collegato, ma non confermato: il codice di collegamento era incompleto o errato. Esci e collega il dispositivo con un nuovo codice.",
+	"Ungültiger Kopplungscode (erlaubt sind A bis Z und 2 bis 7)": "Codice di collegamento non valido (sono ammessi solo i caratteri da A a Z e da 2 a 7)",
+	"Das Gerät ist gekoppelt, aber noch nicht bestätigt, weil der Server den Schlüssel nicht mitgeschickt hat. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "Il dispositivo è collegato, ma non ancora confermato, perché il server non ha inviato la chiave. Esci e accedi di nuovo con ELIZA su questo dispositivo per confermarlo.",
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "Questo dispositivo non è confermato e non viene aggiunto alle nuove chat. Esci e accedi di nuovo con ELIZA su questo dispositivo per confermarlo.",
+	"Hast du den Bot {name} gerade selbst neu gekoppelt, ist das erwartet.": "Se hai appena abbinato di nuovo tu stesso il bot {name}, è normale.",
+	"Ein Gerät von {name} ist nicht bestätigt.": "Un dispositivo di {name} non è confermato.",
+	"Ein Gerät deines Kontos ist nicht bestätigt.": "Un dispositivo del tuo account non è confermato.",
+	"Ein unbekanntes Gerät ist in diesem Chat.": "Un dispositivo sconosciuto è in questa chat.",
+	"Die Sicherheitsnummer von {name} hat sich geändert.": "Il numero di sicurezza di {name} è cambiato.",
+	"Die Sicherheitsnummer deines Kontos hat sich geändert.": "Il numero di sicurezza del tuo account è cambiato.",
+	"Der Bot {name} ist nicht bestätigt.": "Il bot {name} non è confermato.",
+	"In diesem Chat sind Geräte, die sich nicht prüfen lassen.": "In questa chat ci sono dispositivi che non si possono verificare.",
+	"Dein ELIZA-Konto hat eine neue Sicherheitsnummer. Das passiert, wenn dein Konto neu eingerichtet wurde. Hast du nichts neu eingerichtet, wende dich an deine ELIZA-Administration.": "Il tuo account ELIZA ha un nuovo numero di sicurezza. Succede quando il tuo account è stato configurato di nuovo. Se non hai configurato nulla di nuovo, contatta la tua amministrazione ELIZA.",
+	"{name} hat eine neue Sicherheitsnummer. Das passiert, wenn {name} das ELIZA-Konto neu eingerichtet hat oder wenn jemand mitlesen will. Vergleicht die Sicherheitsnummer auf einem anderen Weg, etwa persönlich oder am Telefon.": "{name} ha un nuovo numero di sicurezza. Succede quando {name} ha configurato di nuovo l’account ELIZA, o quando qualcuno vuole intercettare i messaggi. Confrontate il numero di sicurezza tramite un altro canale, per esempio di persona o al telefono.",
+	"In diesem Chat ist ein Gerät deines Kontos, das nicht mit deinem ELIZA-Konto bestätigt ist. Meist ist es ein Gerät, das du vor dem Update angemeldet hast: Melde dich dort ab und mit ELIZA wieder an. Kennst du das Gerät nicht, widerrufe es in den Einstellungen und wende dich an deine ELIZA-Administration.": "In questa chat c’è un dispositivo del tuo account che non è confermato con il tuo account ELIZA. Di solito è un dispositivo su cui hai effettuato l’accesso prima dell’aggiornamento: esci su quel dispositivo e accedi di nuovo con ELIZA. Se non conosci il dispositivo, revocalo nelle impostazioni e contatta la tua amministrazione ELIZA.",
+	"In diesem Chat ist ein Gerät, das sich keiner Person im Chat zuordnen lässt. Wer es eingerichtet hat, kann mitlesen. Schreib hier nichts Vertrauliches und wende dich an deine ELIZA-Administration.": "In questa chat c’è un dispositivo che non si può attribuire a nessuna persona della chat. Chi l’ha configurato può leggere i messaggi. Non scrivere nulla di riservato qui e contatta la tua amministrazione ELIZA.",
+	"In diesem Chat ist ein Gerät von {name}, das nicht mit dem ELIZA-Konto bestätigt ist. Meist ist es ein älteres Gerät oder eine alte App-Version. Es kann aber auch ein fremdes Gerät sein, das mitlesen will. Frag {name} auf einem anderen Weg, etwa persönlich oder am Telefon, ob das Gerät dazugehört.": "In questa chat c’è un dispositivo di {name} che non è confermato con l’account ELIZA. Di solito è un dispositivo vecchio o una vecchia versione dell’app. Ma può anche essere un dispositivo estraneo che vuole intercettare i messaggi. Chiedi a {name} tramite un altro canale, per esempio di persona o al telefono, se il dispositivo gli appartiene.",
+	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Aktualisiere den Bot und wähle in den Einstellungen unter Bots «Neu koppeln». Der Chat und sein Verlauf bleiben.": "Il bot {name} è abbinato senza una propria chiave, di solito con una versione precedente. Aggiorna il bot e scegli «Abbina di nuovo» in Bot nelle impostazioni. La chat e la sua cronologia restano.",
+	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "Il bot {name} è abbinato senza una propria chiave, di solito con una versione precedente. Chi l’ha configurato deve aggiornarlo e abbinarlo di nuovo.",
+	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "L’elenco dei membri di questa chat non è stato disponibile per 24 ore. Per questo non si può verificare se i nuovi dispositivi sono confermati. Chiedi agli altri tramite un altro canale se hanno nuovi dispositivi.",
+	"Mehr erfahren": "Scopri di più",
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "Questo dispositivo non è confermato e non viene aggiunto alle nuove chat: non riesce a leggere la chiave del tuo account. Aggiorna l’app. Se non basta, contatta la tua amministrazione ELIZA."
 };
 //#endregion
 //#region ../core/src/i18n/i18n.ts
@@ -2206,7 +2269,17 @@ function describeError(status, payload) {
 	if (status >= 500) return t("Der Server hat gerade ein Problem. Bitte versuche es gleich nochmal.");
 	return t("Die Anfrage war ungültig. Bitte prüfe deine Eingaben.");
 }
-async function request(config, method, path, body, token) {
+async function request(config, method, path, body, token, options = {}) {
+	const controller = options.timeoutMs === void 0 ? void 0 : new AbortController();
+	const timer = controller && setTimeout(() => controller.abort(), options.timeoutMs);
+	try {
+		return await fetchJson(config, method, path, body, token, controller?.signal);
+	} finally {
+		clearTimeout(timer);
+	}
+}
+async function fetchJson(config, method, path, body, token, signal) {
+	const unreachable = () => new ApiError(t("Server nicht erreichbar. Prüfe deine Internetverbindung."), 0);
 	let response;
 	try {
 		response = await fetch(config.baseUrl + path, {
@@ -2215,12 +2288,14 @@ async function request(config, method, path, body, token) {
 				"content-type": "application/json",
 				...token ? { authorization: `Bearer ${token}` } : {}
 			},
-			body: body === void 0 ? void 0 : JSON.stringify(body)
+			body: body === void 0 ? void 0 : JSON.stringify(body),
+			...signal ? { signal } : {}
 		});
 	} catch {
-		throw new ApiError(t("Server nicht erreichbar. Prüfe deine Internetverbindung."), 0);
+		throw unreachable();
 	}
 	const payload = await response.json().catch(() => ({}));
+	if (signal?.aborted) throw unreachable();
 	if (!response.ok) {
 		const code = typeof payload?.error === "string" ? payload.error : void 0;
 		if (response.status === 403 && code === "tenant_suspended") throw new TenantSuspendedError();
@@ -2271,8 +2346,12 @@ async function renewDeviceToken(config, userToken, deviceId, storedDeviceToken) 
 function announceDevice(config, deviceToken) {
 	return request(config, "POST", "/api/v1/devices/announce", {}, deviceToken);
 }
-function uploadKeyPackages(config, deviceToken, keyPackagesB64) {
-	return request(config, "POST", "/api/v1/key-packages", { key_packages: keyPackagesB64 }, deviceToken);
+/** `replace` ersetzt den ganzen Vorrat dieses Geräts statt ihn aufzufüllen. */
+function uploadKeyPackages(config, deviceToken, keyPackagesB64, options) {
+	return request(config, "POST", "/api/v1/key-packages", options?.replace ? {
+		key_packages: keyPackagesB64,
+		replace: true
+	} : { key_packages: keyPackagesB64 }, deviceToken);
 }
 /**
 * Claimt ein KeyPackage pro aktivem Gerät von `handle`. `excludeDeviceIds` nimmt Geräte aus,
@@ -2285,6 +2364,24 @@ function claimKeyPackages(config, deviceToken, handle, excludeDeviceIds) {
 		exclude_device_ids: excludeDeviceIds
 	} : { handle }, deviceToken);
 }
+function getAccountKey(config, token) {
+	return request(config, "GET", "/api/v1/account/key", void 0, token);
+}
+/** Ein 409 `account_key_exists` ist ein Ergebnis (jemand war schneller), keine Exception. */
+async function putAccountKey(config, token, body) {
+	try {
+		return await request(config, "PUT", "/api/v1/account/key", body, token);
+	} catch (e) {
+		if (!(e instanceof ApiError) || e.status !== 409 || e.code !== "account_key_exists") throw e;
+		const stored = await getAccountKey(config, token);
+		if (!stored.account_key) throw e;
+		return {
+			status: "conflict",
+			account_key: stored.account_key,
+			escrow: stored.escrow
+		};
+	}
+}
 /** Wie viele KeyPackages dieses Geräts der Server noch hat. */
 function keyPackageStock(config, deviceToken) {
 	return request(config, "GET", "/api/v1/key-packages/stock", void 0, deviceToken);
@@ -2292,8 +2389,8 @@ function keyPackageStock(config, deviceToken) {
 function createDm(config, token, peerHandle) {
 	return request(config, "POST", "/api/v1/conversations", { peer_handle: peerHandle }, token);
 }
-function listMembers(config, token, conversationId) {
-	return request(config, "GET", `/api/v1/conversations/${encodeURIComponent(conversationId)}/members`, void 0, token);
+function listMembers(config, token, conversationId, options) {
+	return request(config, "GET", `/api/v1/conversations/${encodeURIComponent(conversationId)}/members`, void 0, token, options);
 }
 function addGroupMembers(config, token, conversationId, memberHandles) {
 	return request(config, "POST", `/api/v1/conversations/${encodeURIComponent(conversationId)}/members`, { member_handles: memberHandles }, token);
@@ -2428,9 +2525,12 @@ function getBackupSlot(config, token) {
 function listConversations(config, token) {
 	return request(config, "GET", "/api/v1/conversations", void 0, token);
 }
-/** Kopplungscode erzeugen (bestehendes Gerät, 5 min gültig, einmalig). */
-function createPairingCode(config, deviceToken) {
-	return request(config, "POST", "/api/v1/devices/pairing", {}, deviceToken);
+/**
+* Creates a pairing code (existing device, valid for 5 minutes, single use). `sealedBackupKey`
+* travels with the code to the new device; only the code's secret part opens it.
+*/
+function createPairingCode(config, deviceToken, sealedBackupKey) {
+	return request(config, "POST", "/api/v1/devices/pairing", sealedBackupKey ? { sealed_backup_key: sealedBackupKey } : {}, deviceToken);
 }
 /** Neues Gerät per Kopplungscode registrieren, ohne Passwort. */
 function pairDevice(config, tenant, code, deviceName, identityKeyB64) {
@@ -2462,12 +2562,13 @@ async function deleteBot(config, token, botId) {
 	await request(config, "DELETE", `/api/v1/bots/${encodeURIComponent(botId)}`, void 0, token);
 }
 /** Bot-Gerät per Code koppeln (öffentlich, ohne Token). */
-function botPair(config, tenant, code, deviceName, identityKeyB64) {
+function botPair(config, tenant, code, deviceName, identityKeyB64, accountKeyB64) {
 	return request(config, "POST", "/api/v1/auth/bot-pair", {
 		tenant,
 		code,
 		device_name: deviceName,
-		identity_key_public: identityKeyB64
+		identity_key_public: identityKeyB64,
+		account_key_public: accountKeyB64
 	});
 }
 /** Schritt 1 der Token-Erneuerung per Besitznachweis: Nonce anfordern. */
@@ -8001,6 +8102,12 @@ var decodeGroupState = mapDecoders([
 	groupActiveState
 }));
 bigintMapEncoder(epochReceiverDataEncoder);
+function getOwnLeafNode(state) {
+	const idx = leafToNodeIndex(toLeafIndex(state.privatePath.leafIndex));
+	const leaf = state.ratchetTree[idx];
+	if (leaf?.nodeType !== "leaf") throw new InternalError("Expected leaf node");
+	return leaf.leaf;
+}
 function getGroupMembers(state) {
 	return extractFromGroupMembers(state, () => false, (l) => l);
 }
@@ -13332,156 +13439,18 @@ function defaultCapabilities() {
 	});
 }
 //#endregion
-//#region ../../node_modules/@hpke/dhkem-x25519/esm/src/primitives/x25519.js
-/**
-* This file is based on noble-curves (https://github.com/paulmillr/noble-curves).
-*
-* noble-curves - MIT License (c) 2022 Paul Miller (paulmillr.com)
-*
-* The original file is located at:
-* https://github.com/paulmillr/noble-curves/blob/b9d49d2b41d550571a0c5be443ecb62109fa3373/src/ed25519.ts
-*/
-/**
-* ed25519 Twisted Edwards curve with following addons:
-* - X25519 ECDH
-* - Ristretto cofactor elimination
-* - Elligator hash-to-group / point indistinguishability
-* @module
-*/
-/*! noble-curves - MIT License (c) 2022 Paul Miller (paulmillr.com) */
-var _1n$2 = 1n;
-var _2n$2 = 2n;
-var _3n = 3n;
-var _5n$1 = 5n;
-var ed25519_CURVE_p$1 = 57896044618658097711785492504343953926634992332820282019728792003956564819949n;
-function ed25519_pow_2_252_3$1(x) {
-	const _10n = 10n;
-	const _20n = 20n;
-	const _40n = 40n;
-	const _80n = 80n;
-	const P = ed25519_CURVE_p$1;
-	const b2 = x * x % P * x % P;
-	const b5 = pow2(pow2(b2, _2n$2, P) * b2 % P, _1n$2, P) * x % P;
-	const b10 = pow2(b5, _5n$1, P) * b5 % P;
-	const b20 = pow2(b10, _10n, P) * b10 % P;
-	const b40 = pow2(b20, _20n, P) * b20 % P;
-	const b80 = pow2(b40, _40n, P) * b40 % P;
-	return {
-		pow_p_5_8: pow2(pow2(pow2(pow2(b80, _80n, P) * b80 % P, _80n, P) * b80 % P, _10n, P) * b10 % P, _2n$2, P) * x % P,
-		b2
-	};
+//#region ../core/src/crypto/base64.ts
+function toBase64(bytes) {
+	let binary = "";
+	for (const b of bytes) binary += String.fromCharCode(b);
+	return btoa(binary);
 }
-function adjustScalarBytes$1(bytes) {
-	bytes[0] &= 248;
-	bytes[31] &= 127;
-	bytes[31] |= 64;
+function fromBase64(b64) {
+	const binary = atob(b64);
+	const bytes = new Uint8Array(binary.length);
+	for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
 	return bytes;
 }
-var x25519 = /* @__PURE__ */ (() => {
-	const P = ed25519_CURVE_p$1;
-	return montgomery({
-		P,
-		type: "x25519",
-		powPminus2: (x) => {
-			const { pow_p_5_8, b2 } = ed25519_pow_2_252_3$1(x);
-			return mod(pow2(pow_p_5_8, _3n, P) * b2, P);
-		},
-		adjustScalarBytes: adjustScalarBytes$1
-	});
-})();
-//#endregion
-//#region ../../node_modules/@hpke/dhkem-x25519/esm/src/hkdfSha256.js
-var HkdfSha256 = class extends HkdfSha256Native {
-	async extract(salt, ikm) {
-		await this._setup();
-		const saltBuf = salt.byteLength === 0 ? new ArrayBuffer(this.hashSize) : toArrayBuffer(salt);
-		const ikmBuf = toArrayBuffer(ikm);
-		if (saltBuf.byteLength !== this.hashSize) return hmac(sha256$2, new Uint8Array(saltBuf), new Uint8Array(ikmBuf)).buffer;
-		const key = await this._api.importKey("raw", saltBuf, this.algHash, false, ["sign"]);
-		return await this._api.sign("HMAC", key, ikmBuf);
-	}
-};
-//#endregion
-//#region ../../node_modules/@hpke/dhkem-x25519/esm/src/dhkemX25519.js
-var X25519 = class extends XCurveDhkemPrimitives {
-	constructor(hkdf) {
-		super("X25519", 32, x25519, hkdf);
-	}
-	derive(sk, pk) {
-		try {
-			return Promise.resolve(this._curve.getSharedSecret(sk, pk));
-		} catch (e) {
-			return Promise.reject(new SerializeError(e));
-		}
-	}
-};
-/**
-* The DHKEM(X25519, HKDF-SHA256) for HPKE KEM implementing {@link KemInterface}.
-*
-* This class is implemented using
-* {@link https://github.com/paulmillr/noble-curves | @noble/curves}.
-*
-* The instance of this class can be specified to the
-* {@link https://jsr.io/@hpke/core/doc/~/CipherSuiteParams | CipherSuiteParams} as follows:
-*
-* @example Use with `@hpke/core`:
-*
-* ```ts
-* import {
-*   Aes128Gcm,
-*   CipherSuite,
-*   HkdfSha256,
-* } from "@hpke/core";
-* import { DhkemX25519HkdfSha256 } from "@hpke/dhkem-x25519";
-*
-* const suite = new CipherSuite({
-*   kem: new DhkemX25519HkdfSha256(),
-*   kdf: new HkdfSha256(),
-*   aead: new Aes128Gcm(),
-* });
-* ```
-*/
-var DhkemX25519HkdfSha256 = class extends Dhkem {
-	constructor() {
-		const kdf = new HkdfSha256();
-		super(KemId.DhkemX25519HkdfSha256, new X25519(kdf), kdf);
-		/** KemId.DhkemX25519HkdfSha256 (0x0020) */
-		Object.defineProperty(this, "id", {
-			enumerable: true,
-			configurable: true,
-			writable: true,
-			value: KemId.DhkemX25519HkdfSha256
-		});
-		/** 32 */
-		Object.defineProperty(this, "secretSize", {
-			enumerable: true,
-			configurable: true,
-			writable: true,
-			value: 32
-		});
-		/** 32 */
-		Object.defineProperty(this, "encSize", {
-			enumerable: true,
-			configurable: true,
-			writable: true,
-			value: 32
-		});
-		/** 32 */
-		Object.defineProperty(this, "publicKeySize", {
-			enumerable: true,
-			configurable: true,
-			writable: true,
-			value: 32
-		});
-		/** 32 */
-		Object.defineProperty(this, "privateKeySize", {
-			enumerable: true,
-			configurable: true,
-			writable: true,
-			value: 32
-		});
-	}
-};
 //#endregion
 //#region ../../node_modules/@noble/curves/node_modules/@noble/hashes/_md.js
 /**
@@ -14066,8 +14035,8 @@ var sha384 = /* @__PURE__ */ createHasher$2(() => new _SHA384(), /* @__PURE__ */
 */
 /*! noble-curves - MIT License (c) 2022 Paul Miller (paulmillr.com) */
 var _0n = BigInt(0);
-var _1n$1 = BigInt(1);
-var _2n$1 = BigInt(2);
+var _1n$2 = BigInt(1);
+var _2n$2 = BigInt(2);
 var _8n$1 = BigInt(8);
 function isEdValidXY(Fp, CURVE, x, y) {
 	const x2 = Fp.sqr(x);
@@ -14082,7 +14051,7 @@ function edwards(params, extraOpts = {}) {
 	let CURVE = validated.CURVE;
 	const { h: cofactor } = CURVE;
 	validateObject$1(extraOpts, {}, { uvRatio: "function" });
-	const MASK = _2n$1 << BigInt(Fn.BYTES * 8) - _1n$1;
+	const MASK = _2n$2 << BigInt(Fn.BYTES * 8) - _1n$2;
 	const modP = (n) => Fp.create(n);
 	const uvRatio = extraOpts.uvRatio || ((u, v) => {
 		try {
@@ -14103,7 +14072,7 @@ function edwards(params, extraOpts = {}) {
 	* Coordinates >= Fp.ORDER are allowed for zip215.
 	*/
 	function acoord(title, n, banZero = false) {
-		const min = banZero ? _1n$1 : _0n;
+		const min = banZero ? _1n$2 : _0n;
 		aInRange$1("coordinate " + title, n, min, MASK);
 		return n;
 	}
@@ -14119,9 +14088,9 @@ function edwards(params, extraOpts = {}) {
 		const zz = Fp.mul(Z, iz);
 		if (is0) return {
 			x: _0n,
-			y: _1n$1
+			y: _1n$2
 		};
-		if (zz !== _1n$1) throw new Error("invZ was invalid");
+		if (zz !== _1n$2) throw new Error("invZ was invalid");
 		return {
 			x,
 			y
@@ -14141,8 +14110,8 @@ function edwards(params, extraOpts = {}) {
 		return true;
 	});
 	class Point {
-		static BASE = new Point(CURVE.Gx, CURVE.Gy, _1n$1, modP(CURVE.Gx * CURVE.Gy));
-		static ZERO = new Point(_0n, _1n$1, _1n$1, _0n);
+		static BASE = new Point(CURVE.Gx, CURVE.Gy, _1n$2, modP(CURVE.Gx * CURVE.Gy));
+		static ZERO = new Point(_0n, _1n$2, _1n$2, _0n);
 		static Fp = Fp;
 		static Fn = Fn;
 		X;
@@ -14164,7 +14133,7 @@ function edwards(params, extraOpts = {}) {
 			const { x, y } = p || {};
 			acoord("x", x);
 			acoord("y", y);
-			return new Point(x, y, _1n$1, modP(x * y));
+			return new Point(x, y, _1n$2, modP(x * y));
 		}
 		static fromBytes(bytes, zip215 = false) {
 			const len = Fp.BYTES;
@@ -14177,11 +14146,11 @@ function edwards(params, extraOpts = {}) {
 			const y = bytesToNumberLE$1(normed);
 			aInRange$1("point.y", y, _0n, zip215 ? MASK : Fp.ORDER);
 			const y2 = modP(y * y);
-			const u = modP(y2 - _1n$1);
+			const u = modP(y2 - _1n$2);
 			const v = modP(d * y2 - a);
 			let { isValid, value: x } = uvRatio(u, v);
 			if (!isValid) throw new Error("bad point: invalid y coordinate");
-			const isXOdd = (x & _1n$1) === _1n$1;
+			const isXOdd = (x & _1n$2) === _1n$2;
 			const isLastByteOdd = (lastByte & 128) !== 0;
 			if (!zip215 && x === _0n && isLastByteOdd) throw new Error("bad point: x=0 and x_0=1");
 			if (isLastByteOdd !== isXOdd) x = modP(-x);
@@ -14201,7 +14170,7 @@ function edwards(params, extraOpts = {}) {
 		}
 		precompute(windowSize = 8, isLazy = true) {
 			wnaf.createCache(this, windowSize);
-			if (!isLazy) this.multiply(_2n$1);
+			if (!isLazy) this.multiply(_2n$2);
 			return this;
 		}
 		assertValidity() {
@@ -14228,7 +14197,7 @@ function edwards(params, extraOpts = {}) {
 			const { X: X1, Y: Y1, Z: Z1 } = this;
 			const A = modP(X1 * X1);
 			const B = modP(Y1 * Y1);
-			const C = modP(_2n$1 * modP(Z1 * Z1));
+			const C = modP(_2n$2 * modP(Z1 * Z1));
 			const D = modP(a * A);
 			const x1y1 = X1 + Y1;
 			const E = modP(modP(x1y1 * x1y1) - A - B);
@@ -14271,7 +14240,7 @@ function edwards(params, extraOpts = {}) {
 		multiplyUnsafe(scalar, acc = Point.ZERO) {
 			if (!Fn.isValid(scalar)) throw new Error("invalid scalar: expected 0 <= sc < curve.n");
 			if (scalar === _0n) return Point.ZERO;
-			if (this.is0() || scalar === _1n$1) return this;
+			if (this.is0() || scalar === _1n$2) return this;
 			return wnaf.unsafe(this, scalar, (p) => normalizeZ(Point, p), acc);
 		}
 		isSmallOrder() {
@@ -14284,13 +14253,13 @@ function edwards(params, extraOpts = {}) {
 			return toAffineMemo(this, invertedZ);
 		}
 		clearCofactor() {
-			if (cofactor === _1n$1) return this;
+			if (cofactor === _1n$2) return this;
 			return this.multiplyUnsafe(cofactor);
 		}
 		toBytes() {
 			const { x, y } = this.toAffine();
 			const bytes = Fp.toBytes(y);
-			bytes[bytes.length - 1] |= x & _1n$1 ? 128 : 0;
+			bytes[bytes.length - 1] |= x & _1n$2 ? 128 : 0;
 			return bytes;
 		}
 		toHex() {
@@ -14438,7 +14407,7 @@ function eddsa(Point, cHash, eddsaOpts = {}) {
 			const size = lengths.publicKey;
 			const is25519 = size === 32;
 			if (!is25519 && size !== 57) throw new Error("only defined for 25519 and 448");
-			const u = is25519 ? Fp.div(_1n$1 + y, _1n$1 - y) : Fp.div(y - _1n$1, y + _1n$1);
+			const u = is25519 ? Fp.div(_1n$2 + y, _1n$2 - y) : Fp.div(y - _1n$2, y + _1n$2);
 			return Fp.toBytes(u);
 		},
 		toMontgomerySecret(secretKey) {
@@ -14469,13 +14438,13 @@ function eddsa(Point, cHash, eddsaOpts = {}) {
 */
 /*! noble-curves - MIT License (c) 2022 Paul Miller (paulmillr.com) */
 var ed25519_exports = /* @__PURE__ */ __exportAll({ ed25519: () => ed25519 });
-var _1n = BigInt(1);
-var _2n = BigInt(2);
-var _5n = BigInt(5);
+var _1n$1 = BigInt(1);
+var _2n$1 = BigInt(2);
+var _5n$1 = BigInt(5);
 var _8n = BigInt(8);
-var ed25519_CURVE_p = BigInt("0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffed");
+var ed25519_CURVE_p$1 = BigInt("0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffed");
 var ed25519_CURVE = /* @__PURE__ */ (() => ({
-	p: ed25519_CURVE_p,
+	p: ed25519_CURVE_p$1,
 	n: BigInt("0x1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ed"),
 	h: _8n,
 	a: BigInt("0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffec"),
@@ -14483,21 +14452,21 @@ var ed25519_CURVE = /* @__PURE__ */ (() => ({
 	Gx: BigInt("0x216936d3cd6e53fec0a4e231fdd6dc5c692cc7609525a7b2c9562d608f25d51a"),
 	Gy: BigInt("0x6666666666666666666666666666666666666666666666666666666666666658")
 }))();
-function ed25519_pow_2_252_3(x) {
+function ed25519_pow_2_252_3$1(x) {
 	const _10n = BigInt(10), _20n = BigInt(20), _40n = BigInt(40), _80n = BigInt(80);
-	const P = ed25519_CURVE_p;
+	const P = ed25519_CURVE_p$1;
 	const b2 = x * x % P * x % P;
-	const b5 = pow2$1(pow2$1(b2, _2n, P) * b2 % P, _1n, P) * x % P;
-	const b10 = pow2$1(b5, _5n, P) * b5 % P;
+	const b5 = pow2$1(pow2$1(b2, _2n$1, P) * b2 % P, _1n$1, P) * x % P;
+	const b10 = pow2$1(b5, _5n$1, P) * b5 % P;
 	const b20 = pow2$1(b10, _10n, P) * b10 % P;
 	const b40 = pow2$1(b20, _20n, P) * b20 % P;
 	const b80 = pow2$1(b40, _40n, P) * b40 % P;
 	return {
-		pow_p_5_8: pow2$1(pow2$1(pow2$1(pow2$1(b80, _80n, P) * b80 % P, _80n, P) * b80 % P, _10n, P) * b10 % P, _2n, P) * x % P,
+		pow_p_5_8: pow2$1(pow2$1(pow2$1(pow2$1(b80, _80n, P) * b80 % P, _80n, P) * b80 % P, _10n, P) * b10 % P, _2n$1, P) * x % P,
 		b2
 	};
 }
-function adjustScalarBytes(bytes) {
+function adjustScalarBytes$1(bytes) {
 	bytes[0] &= 248;
 	bytes[31] &= 127;
 	bytes[31] |= 64;
@@ -14505,9 +14474,9 @@ function adjustScalarBytes(bytes) {
 }
 var ED25519_SQRT_M1 = /* @__PURE__ */ BigInt("19681161376707505956807079304988542015446066515923890162744021073123829784752");
 function uvRatio(u, v) {
-	const P = ed25519_CURVE_p;
+	const P = ed25519_CURVE_p$1;
 	const v3 = mod$2(v * v * v, P);
-	const pow = ed25519_pow_2_252_3(u * mod$2(v3 * v3 * v, P)).pow_p_5_8;
+	const pow = ed25519_pow_2_252_3$1(u * mod$2(v3 * v3 * v, P)).pow_p_5_8;
 	let x = mod$2(u * v3 * pow, P);
 	const vx2 = mod$2(v * x * x, P);
 	const root1 = x;
@@ -14525,7 +14494,7 @@ function uvRatio(u, v) {
 }
 var ed25519_Point = /* @__PURE__ */ edwards(ed25519_CURVE, { uvRatio });
 function ed(opts) {
-	return eddsa(ed25519_Point, sha512, Object.assign({ adjustScalarBytes }, opts));
+	return eddsa(ed25519_Point, sha512, Object.assign({ adjustScalarBytes: adjustScalarBytes$1 }, opts));
 }
 /**
 * ed25519 curve with EdDSA signatures.
@@ -14542,6 +14511,303 @@ function ed(opts) {
 * ```
 */
 var ed25519 = /* @__PURE__ */ ed({});
+//#endregion
+//#region ../core/src/crypto/backup.ts
+/**
+* Verschlüsseltes Client-Backup (PLAN.md §3.2): 256-Bit-Schlüssel als
+* Recovery-Code, AES-256-GCM via WebCrypto. Der Server sieht nur einen
+* opaken Blob: Code verloren = Backup verloren, by design.
+*/
+var CODE_GROUP = 8;
+var KEY_BYTES = 32;
+var IV_BYTES$2 = 12;
+/** Erzeugt einen neuen Backup-Schlüssel als menschenlesbaren Recovery-Code. */
+function generateRecoveryCode() {
+	return [...crypto.getRandomValues(new Uint8Array(KEY_BYTES))].map((b) => b.toString(16).padStart(2, "0")).join("").toUpperCase().replace(new RegExp(`(.{${CODE_GROUP}})`, "g"), "$1-").replace(/-$/, "");
+}
+function keyBytesFromCode(recoveryCode) {
+	const hex = recoveryCode.replace(/[^0-9a-fA-F]/g, "").toLowerCase();
+	if (hex.length !== KEY_BYTES * 2) throw new Error(t("Ungültiger Recovery-Code (erwartet 64 Hex-Zeichen)"));
+	const bytes = new Uint8Array(KEY_BYTES);
+	for (let i = 0; i < KEY_BYTES; i++) bytes[i] = parseInt(hex.slice(i * 2, i * 2 + 2), 16);
+	return bytes;
+}
+async function importKey(recoveryCode) {
+	return crypto.subtle.importKey("raw", keyBytesFromCode(recoveryCode).slice().buffer, { name: "AES-GCM" }, false, ["encrypt", "decrypt"]);
+}
+/** Verschlüsselt Backup-Daten → iv || ciphertext (ein opaker Blob). */
+async function encryptBackup(recoveryCode, plaintext) {
+	const key = await importKey(recoveryCode);
+	const iv = crypto.getRandomValues(new Uint8Array(IV_BYTES$2));
+	const ciphertext = new Uint8Array(await crypto.subtle.encrypt({
+		name: "AES-GCM",
+		iv
+	}, key, plaintext.slice().buffer));
+	const blob = new Uint8Array(IV_BYTES$2 + ciphertext.length);
+	blob.set(iv, 0);
+	blob.set(ciphertext, IV_BYTES$2);
+	return blob;
+}
+/** Entschlüsselt einen Backup-Blob; wirft bei falschem Code (GCM-Tag). */
+async function decryptBackup(recoveryCode, blob) {
+	if (blob.length <= IV_BYTES$2) throw new Error("Backup-Blob zu kurz");
+	const key = await importKey(recoveryCode);
+	const iv = blob.slice(0, IV_BYTES$2);
+	const ciphertext = blob.slice(IV_BYTES$2);
+	const plaintext = await crypto.subtle.decrypt({
+		name: "AES-GCM",
+		iv
+	}, key, ciphertext.slice().buffer);
+	return new Uint8Array(plaintext);
+}
+//#endregion
+//#region ../core/src/crypto/deviceCert.ts
+/**
+* Account-bound devices: an Ed25519 account key signs each device's MLS
+* signature key. The cert travels as an MLS leaf-node extension. Pure crypto,
+* no ts-mls types, so it stays importable from anywhere.
+*/
+/** Private-use MLS extension type carrying the encoded DeviceCert. */
+var DEVICE_CERT_EXTENSION = 61665;
+var encoder$1 = new TextEncoder();
+var decoder$1 = new TextDecoder("utf-8", { fatal: true });
+function generateAccountKey() {
+	const secret = ed25519.utils.randomSecretKey();
+	return {
+		publicKeyB64: toBase64(ed25519.getPublicKey(secret)),
+		secretKeyB64: toBase64(secret)
+	};
+}
+function certMessage(userId, deviceId, devicePublicKeyB64) {
+	return encoder$1.encode(`eliza-chat/device-cert/v1\n${userId}\n${deviceId}\n${devicePublicKeyB64}`);
+}
+function hasNewline(...parts) {
+	return parts.some((p) => p.includes("\n"));
+}
+function signDeviceCert(account, userId, deviceId, devicePublicKeyB64) {
+	if (hasNewline(userId, deviceId)) throw new Error("userId and deviceId must not contain a newline");
+	return {
+		v: 1,
+		userId,
+		deviceId,
+		sigB64: toBase64(ed25519.sign(certMessage(userId, deviceId, devicePublicKeyB64), fromBase64(account.secretKeyB64)))
+	};
+}
+/** Callers must also compare cert.userId to the expected account owner; this only checks the signature. */
+function verifyDeviceCert(cert, accountPublicKeyB64, deviceId, devicePublicKeyB64) {
+	if (cert.deviceId !== deviceId || hasNewline(cert.userId, cert.deviceId)) return false;
+	try {
+		return ed25519.verify(fromBase64(cert.sigB64), certMessage(cert.userId, cert.deviceId, devicePublicKeyB64), fromBase64(accountPublicKeyB64));
+	} catch {
+		return false;
+	}
+}
+function encodeDeviceCert(cert) {
+	return encoder$1.encode(JSON.stringify({
+		v: cert.v,
+		user_id: cert.userId,
+		device_id: cert.deviceId,
+		sig: cert.sigB64
+	}));
+}
+function decodeDeviceCert(data) {
+	try {
+		const o = JSON.parse(decoder$1.decode(data));
+		if (typeof o !== "object" || o === null) return void 0;
+		const c = o;
+		if (c.v !== 1) return void 0;
+		if (typeof c.user_id !== "string" || typeof c.device_id !== "string" || typeof c.sig !== "string") return void 0;
+		return {
+			v: 1,
+			userId: c.user_id,
+			deviceId: c.device_id,
+			sigB64: c.sig
+		};
+	} catch {
+		return;
+	}
+}
+/** Encrypts the account key pair under the backup key; result is Base64 for the server escrow. */
+async function sealAccountKey(backupKey, account) {
+	const json = JSON.stringify({
+		v: 1,
+		public_key: account.publicKeyB64,
+		secret_key: account.secretKeyB64
+	});
+	return toBase64(await encryptBackup(backupKey, encoder$1.encode(json)));
+}
+/** The escrow does not decrypt with this backup key. Other errors of openAccountKey mean it decrypted. */
+var EscrowClosedError = class extends Error {};
+/**
+* Throws EscrowClosedError on a wrong key or a blob that is no escrow; any other error on content
+* that decrypted but is unreadable, has an unknown version or a public key that does not match.
+*/
+async function openAccountKey(backupKey, escrowB64) {
+	let plain;
+	try {
+		plain = await decryptBackup(backupKey, fromBase64(escrowB64));
+	} catch (cause) {
+		throw new EscrowClosedError("Account key escrow does not open with this backup key", { cause });
+	}
+	const o = JSON.parse(decoder$1.decode(plain));
+	if (o.v !== 1 || typeof o.public_key !== "string" || typeof o.secret_key !== "string") throw new Error("Unreadable account key escrow");
+	if (toBase64(ed25519.getPublicKey(fromBase64(o.secret_key))) !== o.public_key) throw new Error("Account key escrow is inconsistent");
+	return {
+		publicKeyB64: o.public_key,
+		secretKeyB64: o.secret_key
+	};
+}
+//#endregion
+//#region ../../node_modules/@hpke/dhkem-x25519/esm/src/primitives/x25519.js
+/**
+* This file is based on noble-curves (https://github.com/paulmillr/noble-curves).
+*
+* noble-curves - MIT License (c) 2022 Paul Miller (paulmillr.com)
+*
+* The original file is located at:
+* https://github.com/paulmillr/noble-curves/blob/b9d49d2b41d550571a0c5be443ecb62109fa3373/src/ed25519.ts
+*/
+/**
+* ed25519 Twisted Edwards curve with following addons:
+* - X25519 ECDH
+* - Ristretto cofactor elimination
+* - Elligator hash-to-group / point indistinguishability
+* @module
+*/
+/*! noble-curves - MIT License (c) 2022 Paul Miller (paulmillr.com) */
+var _1n = 1n;
+var _2n = 2n;
+var _3n = 3n;
+var _5n = 5n;
+var ed25519_CURVE_p = 57896044618658097711785492504343953926634992332820282019728792003956564819949n;
+function ed25519_pow_2_252_3(x) {
+	const _10n = 10n;
+	const _20n = 20n;
+	const _40n = 40n;
+	const _80n = 80n;
+	const P = ed25519_CURVE_p;
+	const b2 = x * x % P * x % P;
+	const b5 = pow2(pow2(b2, _2n, P) * b2 % P, _1n, P) * x % P;
+	const b10 = pow2(b5, _5n, P) * b5 % P;
+	const b20 = pow2(b10, _10n, P) * b10 % P;
+	const b40 = pow2(b20, _20n, P) * b20 % P;
+	const b80 = pow2(b40, _40n, P) * b40 % P;
+	return {
+		pow_p_5_8: pow2(pow2(pow2(pow2(b80, _80n, P) * b80 % P, _80n, P) * b80 % P, _10n, P) * b10 % P, _2n, P) * x % P,
+		b2
+	};
+}
+function adjustScalarBytes(bytes) {
+	bytes[0] &= 248;
+	bytes[31] &= 127;
+	bytes[31] |= 64;
+	return bytes;
+}
+var x25519 = /* @__PURE__ */ (() => {
+	const P = ed25519_CURVE_p;
+	return montgomery({
+		P,
+		type: "x25519",
+		powPminus2: (x) => {
+			const { pow_p_5_8, b2 } = ed25519_pow_2_252_3(x);
+			return mod(pow2(pow_p_5_8, _3n, P) * b2, P);
+		},
+		adjustScalarBytes
+	});
+})();
+//#endregion
+//#region ../../node_modules/@hpke/dhkem-x25519/esm/src/hkdfSha256.js
+var HkdfSha256 = class extends HkdfSha256Native {
+	async extract(salt, ikm) {
+		await this._setup();
+		const saltBuf = salt.byteLength === 0 ? new ArrayBuffer(this.hashSize) : toArrayBuffer(salt);
+		const ikmBuf = toArrayBuffer(ikm);
+		if (saltBuf.byteLength !== this.hashSize) return hmac(sha256$2, new Uint8Array(saltBuf), new Uint8Array(ikmBuf)).buffer;
+		const key = await this._api.importKey("raw", saltBuf, this.algHash, false, ["sign"]);
+		return await this._api.sign("HMAC", key, ikmBuf);
+	}
+};
+//#endregion
+//#region ../../node_modules/@hpke/dhkem-x25519/esm/src/dhkemX25519.js
+var X25519 = class extends XCurveDhkemPrimitives {
+	constructor(hkdf) {
+		super("X25519", 32, x25519, hkdf);
+	}
+	derive(sk, pk) {
+		try {
+			return Promise.resolve(this._curve.getSharedSecret(sk, pk));
+		} catch (e) {
+			return Promise.reject(new SerializeError(e));
+		}
+	}
+};
+/**
+* The DHKEM(X25519, HKDF-SHA256) for HPKE KEM implementing {@link KemInterface}.
+*
+* This class is implemented using
+* {@link https://github.com/paulmillr/noble-curves | @noble/curves}.
+*
+* The instance of this class can be specified to the
+* {@link https://jsr.io/@hpke/core/doc/~/CipherSuiteParams | CipherSuiteParams} as follows:
+*
+* @example Use with `@hpke/core`:
+*
+* ```ts
+* import {
+*   Aes128Gcm,
+*   CipherSuite,
+*   HkdfSha256,
+* } from "@hpke/core";
+* import { DhkemX25519HkdfSha256 } from "@hpke/dhkem-x25519";
+*
+* const suite = new CipherSuite({
+*   kem: new DhkemX25519HkdfSha256(),
+*   kdf: new HkdfSha256(),
+*   aead: new Aes128Gcm(),
+* });
+* ```
+*/
+var DhkemX25519HkdfSha256 = class extends Dhkem {
+	constructor() {
+		const kdf = new HkdfSha256();
+		super(KemId.DhkemX25519HkdfSha256, new X25519(kdf), kdf);
+		/** KemId.DhkemX25519HkdfSha256 (0x0020) */
+		Object.defineProperty(this, "id", {
+			enumerable: true,
+			configurable: true,
+			writable: true,
+			value: KemId.DhkemX25519HkdfSha256
+		});
+		/** 32 */
+		Object.defineProperty(this, "secretSize", {
+			enumerable: true,
+			configurable: true,
+			writable: true,
+			value: 32
+		});
+		/** 32 */
+		Object.defineProperty(this, "encSize", {
+			enumerable: true,
+			configurable: true,
+			writable: true,
+			value: 32
+		});
+		/** 32 */
+		Object.defineProperty(this, "publicKeySize", {
+			enumerable: true,
+			configurable: true,
+			writable: true,
+			value: 32
+		});
+		/** 32 */
+		Object.defineProperty(this, "privateKeySize", {
+			enumerable: true,
+			configurable: true,
+			writable: true,
+			value: 32
+		});
+	}
+};
 //#endregion
 //#region ../core/src/crypto/session.ts
 /**
@@ -14627,27 +14893,34 @@ function mlsCryptoProvider(supports = (algorithm) => webCryptoSupports(algorithm
 }
 /** MLS exporter label for the push preview key; shared with lib/pushPreview.ts (defined here to avoid a circular import). */
 var PREVIEW_EXPORTER_LABEL = "eliza-chat push preview v1";
-function toBase64(bytes) {
-	let binary = "";
-	for (const b of bytes) binary += String.fromCharCode(b);
-	return btoa(binary);
+async function generateDeviceSigningKey() {
+	const { signKey, publicKey } = await (await impl()).signature.keygen();
+	return {
+		signKeyB64: toBase64(signKey),
+		publicKeyB64: toBase64(publicKey)
+	};
 }
-function fromBase64(b64) {
-	const binary = atob(b64);
-	const bytes = new Uint8Array(binary.length);
-	for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
-	return bytes;
-}
-/** Erzeugt n KeyPackages für dieses Gerät (eines pro künftigem Gruppen-Join). */
-async function generateKeyPackages(deviceIdentity, n) {
+/**
+* Erzeugt n KeyPackages für dieses Gerät (eines pro künftigem Gruppen-Join).
+* Mit `device` tragen alle den festen Signaturschlüssel und das Zertifikat.
+*/
+async function generateKeyPackages(deviceIdentity, n, device) {
 	const cs = await impl();
 	const credential = {
 		credentialType: "basic",
 		identity: new TextEncoder().encode(deviceIdentity)
 	};
+	const capabilities = defaultCapabilities();
+	capabilities.extensions = [...capabilities.extensions, DEVICE_CERT_EXTENSION];
 	const packages = [];
 	for (let i = 0; i < n; i++) {
-		const kp = await generateKeyPackage(credential, defaultCapabilities(), defaultLifetime, [], cs);
+		const kp = device ? await generateKeyPackageWithKey(credential, capabilities, defaultLifetime, [], {
+			signKey: fromBase64(device.key.signKeyB64),
+			publicKey: fromBase64(device.key.publicKeyB64)
+		}, cs, [{
+			extensionType: DEVICE_CERT_EXTENSION,
+			extensionData: encodeDeviceCert(device.cert)
+		}]) : await generateKeyPackage(credential, defaultCapabilities(), defaultLifetime, [], cs);
 		packages.push({
 			publicB64: toBase64(encodeMlsMessage({
 				keyPackage: kp.publicPackage,
@@ -14803,13 +15076,29 @@ function groupMembers(session) {
 	});
 	return members;
 }
+function leafInfo(leaf) {
+	const ext = leaf.extensions.find((e) => e.extensionType === DEVICE_CERT_EXTENSION);
+	return {
+		identity: leaf.credential.credentialType === "basic" ? new TextDecoder().decode(leaf.credential.identity) : "",
+		signaturePublicKeyB64: toBase64(leaf.signaturePublicKey),
+		cert: ext ? decodeDeviceCert(ext.extensionData) : void 0
+	};
+}
 /**
-* Credential-Identity (Geräte-UUID) eines rohen KeyPackage aus seiner Base64-
-* Form. Damit lässt sich prüfen, ob ein server-geliefertes KeyPackage wirklich
-* zu der Geräte-ID gehört, die der Server behauptet. undefined, wenn das
-* Package nicht dekodierbar ist oder kein Basic-Credential trägt.
+* Alle Leaves der Gruppe mit Signaturschlüssel und Zertifikat. Leaves ohne
+* Basic-Credential (z.B. x509, von den Default-Capabilities erlaubt) bleiben
+* mit identity "" erhalten: Sonst wären sie für die Vertrauensprüfung
+* unsichtbar, und ein Mitglied könnte unbemerkt mitlesen.
 */
-function keyPackageIdentity(keyPackageB64) {
+function groupLeaves(session) {
+	return getGroupMembers(session.state).map(leafInfo);
+}
+/** Signature public key (Base64) of this device's own leaf in the group. */
+function ownLeafSignatureKey(session) {
+	return toBase64(getOwnLeafNode(session.state).signaturePublicKey);
+}
+/** Leaf eines rohen KeyPackage (Base64); undefined, wenn nicht dekodierbar oder kein Basic-Credential. */
+function keyPackageLeaf(keyPackageB64) {
 	let decoded;
 	try {
 		decoded = decodeMlsMessage(fromBase64(keyPackageB64), 0)?.[0];
@@ -14817,9 +15106,12 @@ function keyPackageIdentity(keyPackageB64) {
 		return;
 	}
 	if (!decoded || decoded.wireformat !== "mls_key_package") return void 0;
-	const credential = decoded.keyPackage.leafNode.credential;
-	if (credential.credentialType !== "basic") return void 0;
-	return new TextDecoder().decode(credential.identity);
+	if (decoded.keyPackage.leafNode.credential.credentialType !== "basic") return void 0;
+	return leafInfo(decoded.keyPackage.leafNode);
+}
+/** Sortierte Signaturschlüssel aller Leaves, nur zum Erkennen von Änderungen am Geräteset. */
+function leafSetFingerprint(session) {
+	return getGroupMembers(session.state).map((leaf) => toBase64(leaf.signaturePublicKey)).sort().join("|");
 }
 /**
 * Fügt Geräte per Add-Commit hinzu: der Commit geht an die bestehenden
@@ -14871,15 +15163,9 @@ async function removeFromGroup(session, leafIndex) {
 		commitB64: toBase64(encodeMlsMessage(result.commit))
 	};
 }
-/**
-* Safety Number der Konversation (Signal-Vorbild): SHA-256 über die
-* sortierten Signatur-Public-Keys aller Gruppenmitglieder, dargestellt als
-* 12 Gruppen à 5 Ziffern. Ändert sich das Set (neues/getauschtes Gerät),
-* ändert sich die Nummer, Grundlage der Key-Change-Warnung.
-*/
-async function sessionSafetyNumber(session) {
-	const keys = getGroupMembers(session.state).map((leaf) => toBase64(leaf.signaturePublicKey)).sort();
-	const material = new TextEncoder().encode(keys.join("|"));
+/** Die Ziffernformel der Safety Number über beliebige Teile (Reihenfolge egal). */
+async function safetyNumberFromParts(parts) {
+	const material = new TextEncoder().encode([...parts].sort().join("|"));
 	const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", material));
 	const groups = [];
 	for (let i = 0; i < 12; i++) {
@@ -14908,6 +15194,224 @@ function deserializeSession(b64) {
 */
 async function previewKey(session) {
 	return mlsExporter(session.state.keySchedule.exporterSecret, PREVIEW_EXPORTER_LABEL, /* @__PURE__ */ new Uint8Array(0), 32, await impl());
+}
+//#endregion
+//#region ../core/src/chat/accountKey.ts
+/** The escrow decrypts with this backup key but holds nothing this version can use. */
+var EscrowUnreadableError = class extends Error {};
+/** The escrow must decrypt and belong to the public key the server announces. */
+async function tryOpen(backupKey, accountKey, escrow) {
+	if (!escrow) return null;
+	try {
+		const pair = await openAccountKey(backupKey, escrow);
+		return pair.publicKeyB64 === accountKey ? pair : null;
+	} catch (error) {
+		if (!(error instanceof EscrowClosedError)) throw new EscrowUnreadableError("Account key escrow opens but cannot be read", { cause: error });
+		console.warn("Account key escrow does not open with this backup key:", error.cause);
+		return null;
+	}
+}
+/**
+* Returns the account key of the logged-in user: creates it if the account has none,
+* otherwise adopts the stored one. If the stored escrow cannot be opened, the key is
+* only replaced when `mayReplace` is set; otherwise the result is null.
+*/
+async function ensureAccountKey(port, backupKey, options) {
+	const stored = await port.get();
+	if (stored.account_key) {
+		const opened = await tryOpen(backupKey, stored.account_key, stored.escrow);
+		if (opened) return opened;
+	} else {
+		const fresh = generateAccountKey();
+		const result = await port.put({
+			account_key: fresh.publicKeyB64,
+			escrow: await sealAccountKey(backupKey, fresh)
+		});
+		if (result.status !== "conflict") return fresh;
+		const winner = await tryOpen(backupKey, result.account_key, result.escrow);
+		if (winner) return winner;
+	}
+	if (!options.mayReplace) return null;
+	const replacement = generateAccountKey();
+	await port.put({
+		account_key: replacement.publicKeyB64,
+		escrow: await sealAccountKey(backupKey, replacement),
+		replace: true
+	});
+	return replacement;
+}
+//#endregion
+//#region ../core/src/chat/deviceTrust.ts
+/**
+* Receiver-side review of MLS leaves against the members' account keys.
+* Pure logic: no I/O, no MLS types, no ChatClient.
+*/
+var UNKNOWN_OWNER = "\0unknown";
+function reviewLeaves(input) {
+	const pinned = new Map(input.pinned);
+	const acknowledged = new Map(input.acknowledged);
+	const notices = [];
+	const keys = /* @__PURE__ */ new Map();
+	const allowed = input.allowedUserIds;
+	const members = allowed ? input.members.filter((m) => allowed.has(m.userId)) : input.members;
+	const byUser = new Map(members.map((m) => [m.userId, m]));
+	for (const m of members) {
+		const remembered = acknowledged.get(m.userId) ?? pinned.get(m.userId);
+		if (m.accountKeyB64 === null) {
+			if (remembered !== void 0) keys.set(m.userId, remembered);
+			continue;
+		}
+		if (remembered !== void 0 && remembered !== m.accountKeyB64) notices.push({
+			kind: "account_key_changed",
+			userId: m.userId,
+			own: m.userId === input.ownUserId,
+			name: m.name
+		});
+		acknowledged.set(m.userId, m.accountKeyB64);
+		pinned.set(m.userId, m.accountKeyB64);
+		keys.set(m.userId, m.accountKeyB64);
+	}
+	const reviewed = [];
+	const flagged = /* @__PURE__ */ new Set();
+	for (const leaf of input.leaves) {
+		const sigKey = leaf.signaturePublicKeyB64;
+		if (leaf.identity === input.ownDeviceId && sigKey === input.ownLeafKeyB64) continue;
+		if (input.reviewed.has(sigKey)) continue;
+		reviewed.push(sigKey);
+		const cert = leaf.cert;
+		const certOwner = cert ? byUser.get(cert.userId) : void 0;
+		const key = certOwner ? keys.get(certOwner.userId) : void 0;
+		if (cert && key && leaf.identity !== "" && verifyDeviceCert(cert, key, leaf.identity, sigKey)) continue;
+		const owner = leaf.identity === "" ? void 0 : members.find((m) => m.deviceIds.includes(leaf.identity));
+		const dedupeKey = owner?.userId ?? UNKNOWN_OWNER;
+		if (flagged.has(dedupeKey)) continue;
+		flagged.add(dedupeKey);
+		notices.push(owner ? {
+			kind: "unverified_device",
+			userId: owner.userId,
+			own: owner.userId === input.ownUserId,
+			name: owner.name
+		} : {
+			kind: "unverified_device",
+			userId: null,
+			own: false,
+			name: null
+		});
+	}
+	return {
+		reviewed,
+		notices,
+		pinned,
+		acknowledged
+	};
+}
+/**
+* Review while the member list is unavailable: a cert that verifies against the key its owner
+* has in this chat (`acknowledged`) settles the leaf; everything else waits. Global pins do not
+* count: without the list, nothing shows that their owner is a member of this chat. A server
+* cannot be stopped from hiding notices by failing the list, so this narrows what it can hide.
+*/
+function reviewLeavesOffline(input) {
+	const verified = [];
+	const unverified = [];
+	for (const leaf of input.leaves) {
+		const sigKey = leaf.signaturePublicKeyB64;
+		if (leaf.identity === input.ownDeviceId && sigKey === input.ownLeafKeyB64) continue;
+		if (input.reviewed.has(sigKey)) continue;
+		const userId = leaf.cert?.userId;
+		const key = userId && (input.allowedUserIds?.has(userId) ?? true) ? input.acknowledged.get(userId) : void 0;
+		(!!leaf.cert && !!key && leaf.identity !== "" && verifyDeviceCert(leaf.cert, key, leaf.identity, sigKey) ? verified : unverified).push(sigKey);
+	}
+	return {
+		verified,
+		unverified
+	};
+}
+/** For claimAndAddDevices: may this claimed KeyPackage be added for `member`? */
+function acceptKeyPackage(leaf, member, pinnedKeyB64) {
+	const key = member?.accountKeyB64 ?? pinnedKeyB64;
+	if (key === void 0 || key === null) return true;
+	const cert = leaf.cert;
+	if (!cert) return false;
+	if (member && cert.userId !== member.userId) return false;
+	if (leaf.identity !== cert.deviceId) return false;
+	return verifyDeviceCert(cert, key, leaf.identity, leaf.signaturePublicKeyB64);
+}
+/**
+* Whether a notice is about a bot. A personal bot is a member of the direct chat with its owner
+* only, a service bot of channels only (server rules, A9): the chat type tells who reads it.
+* The bot flag comes from the server, the attacker this review guards against: an unconfirmed
+* device gets the bot text only from a member without any key, whom nothing verifies anyway.
+* `remembered` holds the users with a pinned or acknowledged key.
+*/
+function noticeBot(notice, members, type, remembered) {
+	if (notice.own || notice.userId === null) return void 0;
+	const member = members.find((m) => m.userId === notice.userId);
+	if (!member?.bot) return void 0;
+	if (notice.kind === "unverified_device" && (member.accountKeyB64 !== null || remembered.has(member.userId))) return;
+	return type === "dm" ? "own" : "service";
+}
+function trustNoticeText(notice, bot) {
+	if (bot && notice.kind === "unverified_device" && notice.name !== null) return botUnverifiedText(notice.name, bot);
+	if (notice.kind === "account_key_changed") {
+		if (notice.own) return {
+			text: t("Die Sicherheitsnummer deines Kontos hat sich geändert."),
+			details: t("Dein ELIZA-Konto hat eine neue Sicherheitsnummer. Das passiert, wenn dein Konto neu eingerichtet wurde. Hast du nichts neu eingerichtet, wende dich an deine ELIZA-Administration.")
+		};
+		const name = notice.name;
+		const details = t("{name} hat eine neue Sicherheitsnummer. Das passiert, wenn {name} das ELIZA-Konto neu eingerichtet hat oder wenn jemand mitlesen will. Vergleicht die Sicherheitsnummer auf einem anderen Weg, etwa persönlich oder am Telefon.", { name });
+		return {
+			text: t("Die Sicherheitsnummer von {name} hat sich geändert.", { name }),
+			details: bot === "own" ? `${details} ${t("Hast du den Bot {name} gerade selbst neu gekoppelt, ist das erwartet.", { name })}` : details
+		};
+	}
+	if (notice.own) return {
+		text: t("Ein Gerät deines Kontos ist nicht bestätigt."),
+		details: t("In diesem Chat ist ein Gerät deines Kontos, das nicht mit deinem ELIZA-Konto bestätigt ist. Meist ist es ein Gerät, das du vor dem Update angemeldet hast: Melde dich dort ab und mit ELIZA wieder an. Kennst du das Gerät nicht, widerrufe es in den Einstellungen und wende dich an deine ELIZA-Administration.")
+	};
+	if (notice.name === null) return {
+		text: t("Ein unbekanntes Gerät ist in diesem Chat."),
+		details: t("In diesem Chat ist ein Gerät, das sich keiner Person im Chat zuordnen lässt. Wer es eingerichtet hat, kann mitlesen. Schreib hier nichts Vertrauliches und wende dich an deine ELIZA-Administration.")
+	};
+	const name = notice.name;
+	return {
+		text: t("Ein Gerät von {name} ist nicht bestätigt.", { name }),
+		details: t("In diesem Chat ist ein Gerät von {name}, das nicht mit dem ELIZA-Konto bestätigt ist. Meist ist es ein älteres Gerät oder eine alte App-Version. Es kann aber auch ein fremdes Gerät sein, das mitlesen will. Frag {name} auf einem anderen Weg, etwa persönlich oder am Telefon, ob das Gerät dazugehört.", { name })
+	};
+}
+function botUnverifiedText(name, bot) {
+	return {
+		text: t("Der Bot {name} ist nicht bestätigt.", { name }),
+		details: bot === "own" ? t("Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Aktualisiere den Bot und wähle in den Einstellungen unter Bots «Neu koppeln». Der Chat und sein Verlauf bleiben.", { name }) : t("Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.", { name })
+	};
+}
+/** Notice for leaves that stayed unreviewable for 24 h because the member list failed. */
+function unverifiableDevicesNoticeText() {
+	return {
+		text: t("In diesem Chat sind Geräte, die sich nicht prüfen lassen."),
+		details: t("Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.")
+	};
+}
+/**
+* Inputs of the safety number. Members with an account key contribute only that key, so
+* certified devices do not change it; everyone else contributes leaf signature keys. Leaves
+* that match no member (including non-basic credentials) count too, so a hidden leaf always
+* changes the number.
+*/
+function safetyNumberParts(members, leaves) {
+	const parts = /* @__PURE__ */ new Set();
+	const keyed = /* @__PURE__ */ new Map();
+	for (const m of members) if (m.accountKeyB64 !== null) {
+		parts.add(`acct:${m.userId}:${m.accountKeyB64}`);
+		keyed.set(m.userId, m.accountKeyB64);
+	}
+	for (const leaf of leaves) {
+		const cert = leaf.cert;
+		const key = cert ? keyed.get(cert.userId) : void 0;
+		if (cert && key && leaf.identity !== "" && verifyDeviceCert(cert, key, leaf.identity, leaf.signaturePublicKeyB64)) continue;
+		parts.add(leaf.signaturePublicKeyB64);
+	}
+	return [...parts].sort();
 }
 //#endregion
 //#region ../../node_modules/minisearch/dist/es/index.js
@@ -16680,55 +17184,6 @@ var objectToNumericMapAsync = async (object) => {
 };
 var wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 var SPACE_OR_PUNCTUATION = /[\n\r\p{Z}\p{P}]+/u;
-//#endregion
-//#region ../core/src/crypto/backup.ts
-/**
-* Verschlüsseltes Client-Backup (PLAN.md §3.2): 256-Bit-Schlüssel als
-* Recovery-Code, AES-256-GCM via WebCrypto. Der Server sieht nur einen
-* opaken Blob: Code verloren = Backup verloren, by design.
-*/
-var CODE_GROUP = 8;
-var KEY_BYTES = 32;
-var IV_BYTES$2 = 12;
-/** Erzeugt einen neuen Backup-Schlüssel als menschenlesbaren Recovery-Code. */
-function generateRecoveryCode() {
-	return [...crypto.getRandomValues(new Uint8Array(KEY_BYTES))].map((b) => b.toString(16).padStart(2, "0")).join("").toUpperCase().replace(new RegExp(`(.{${CODE_GROUP}})`, "g"), "$1-").replace(/-$/, "");
-}
-function keyBytesFromCode(recoveryCode) {
-	const hex = recoveryCode.replace(/[^0-9a-fA-F]/g, "").toLowerCase();
-	if (hex.length !== KEY_BYTES * 2) throw new Error(t("Ungültiger Recovery-Code (erwartet 64 Hex-Zeichen)"));
-	const bytes = new Uint8Array(KEY_BYTES);
-	for (let i = 0; i < KEY_BYTES; i++) bytes[i] = parseInt(hex.slice(i * 2, i * 2 + 2), 16);
-	return bytes;
-}
-async function importKey(recoveryCode) {
-	return crypto.subtle.importKey("raw", keyBytesFromCode(recoveryCode).slice().buffer, { name: "AES-GCM" }, false, ["encrypt", "decrypt"]);
-}
-/** Verschlüsselt Backup-Daten → iv || ciphertext (ein opaker Blob). */
-async function encryptBackup(recoveryCode, plaintext) {
-	const key = await importKey(recoveryCode);
-	const iv = crypto.getRandomValues(new Uint8Array(IV_BYTES$2));
-	const ciphertext = new Uint8Array(await crypto.subtle.encrypt({
-		name: "AES-GCM",
-		iv
-	}, key, plaintext.slice().buffer));
-	const blob = new Uint8Array(IV_BYTES$2 + ciphertext.length);
-	blob.set(iv, 0);
-	blob.set(ciphertext, IV_BYTES$2);
-	return blob;
-}
-/** Entschlüsselt einen Backup-Blob; wirft bei falschem Code (GCM-Tag). */
-async function decryptBackup(recoveryCode, blob) {
-	if (blob.length <= IV_BYTES$2) throw new Error("Backup-Blob zu kurz");
-	const key = await importKey(recoveryCode);
-	const iv = blob.slice(0, IV_BYTES$2);
-	const ciphertext = blob.slice(IV_BYTES$2);
-	const plaintext = await crypto.subtle.decrypt({
-		name: "AES-GCM",
-		iv
-	}, key, ciphertext.slice().buffer);
-	return new Uint8Array(plaintext);
-}
 /**
 * Wählt Medien fürs Bundle: neueste Nachrichten zuerst, Einzelstücke über
 * MEDIA_ITEM_MAX_BYTES ausgelassen, Gesamtbudget hart gedeckelt.
@@ -16798,6 +17253,10 @@ function parseHistoryBundle(json) {
 * unbekannte (conversationId, seq)-Paare, im Batch entdoppelt und hart
 * gedeckelt. Idempotent: ein zweiter Import desselben Bundles ist ein No-op.
 */
+/** Die Oberfläche zeigt nur eine Liste von Texten; alles andere aus einem Bundle fällt weg. */
+function textList(value) {
+	return Array.isArray(value) && value.every((item) => typeof item === "string") ? value : void 0;
+}
 function planHistoryImport(messages, known) {
 	const out = [];
 	const seen = /* @__PURE__ */ new Set();
@@ -16813,7 +17272,8 @@ function planHistoryImport(messages, known) {
 			...record,
 			senderDeviceId: typeof record.senderDeviceId === "string" ? record.senderDeviceId : "",
 			own: record.own === true,
-			topic: normalizeTopic(record.topic)
+			topic: normalizeTopic(record.topic),
+			noticeDetails: textList(record.noticeDetails)
 		});
 		if (out.length >= 1e5) break;
 	}
@@ -17192,6 +17652,58 @@ async function mayReplaceUnreadableBackup(storage, now = Date.now()) {
 	const since = Number(await storage.getSetting(UNREADABLE_SINCE_KEY) || 0);
 	if (!since) await storage.setSetting(UNREADABLE_SINCE_KEY, String(now));
 	return since > 0 && now - since > UNREADABLE_WAIT_MS;
+}
+//#endregion
+//#region ../core/src/chat/pairingSecret.ts
+/**
+* Pairing code with a secret part: the first 8 characters are the code the server knows, the
+* 16 after it (80 bits) only travel from screen to screen. The creating device seals its SSO
+* backup key with the secret, so the new device can certify itself with the account key while
+* the server, which stores the sealed key, can never open it.
+*/
+var ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
+var SERVER_CODE_LENGTH = 8;
+var SECRET_LENGTH = 16;
+var KEY_CONTEXT = "eliza-chat/pairing/v1\n";
+var encoder = new TextEncoder();
+var decoder = new TextDecoder();
+function generatePairingSecret() {
+	const bytes = crypto.getRandomValues(new Uint8Array(SECRET_LENGTH));
+	return Array.from(bytes, (b) => ALPHABET[b & 31]).join("");
+}
+/** The code as shown on the creating device: groups of four, `XXXX-XXXX-` + secret. */
+function formatPairingCode(serverCode, secret) {
+	return (serverCode + secret).match(/.{1,4}/g).join("-");
+}
+var LOOKALIKES = {
+	"0": "O",
+	"1": "I",
+	"8": "B"
+};
+/**
+* Reads a typed or pasted code; spaces, hyphens and case do not matter, 0, 1 and 8 count as O, I
+* and B. Throws on other characters and on any other length: a cut-off secret would otherwise
+* use up the code and pair without the key.
+*/
+function splitPairingCode(input) {
+	const code = input.replace(/[\s-]/g, "").toUpperCase().replace(/[018]/g, (digit) => LOOKALIKES[digit]);
+	if (!new RegExp(`^[${ALPHABET}]*$`).test(code)) throw new Error(t("Ungültiger Kopplungscode (erlaubt sind A bis Z und 2 bis 7)"));
+	if (code.length !== SERVER_CODE_LENGTH && code.length !== 24) throw new Error(t("Ungültiger Kopplungscode (erwartet 8 oder 24 Zeichen)"));
+	return {
+		serverCode: code.slice(0, SERVER_CODE_LENGTH),
+		secret: code.slice(SERVER_CODE_LENGTH) || null
+	};
+}
+/** Backup-format key (64 hex characters) derived from the secret. */
+function sealingKey(secret) {
+	return bytesToHex$1(sha256$3(encoder.encode(KEY_CONTEXT + secret)));
+}
+async function sealForPairing(secret, backupKey) {
+	return toBase64(await encryptBackup(sealingKey(secret), encoder.encode(backupKey)));
+}
+/** Throws if the secret does not match (GCM tag). */
+async function openFromPairing(secret, sealedB64) {
+	return decoder.decode(await decryptBackup(sealingKey(secret), fromBase64(sealedB64)));
 }
 //#endregion
 //#region ../core/src/chat/gapSync.ts
@@ -20420,6 +20932,43 @@ function browserGeolocation() {
 	};
 }
 var KEY_PACKAGE_STOCK = 10;
+/** Setting holding this device's fixed identity (DeviceIdentity as JSON). */
+var DEVICE_IDENTITY_SETTING = "device_identity";
+var REVIEWED_LEAVES_SETTING = "reviewed_leaves";
+var PINNED_ACCOUNT_KEYS_SETTING = "pinned_account_keys";
+var ACKNOWLEDGED_ACCOUNT_KEYS_SETTING = "acknowledged_account_keys";
+var TRUST_BASELINE_SETTING = "trust_baseline";
+var PENDING_TRUST_REVIEWS_SETTING = "pending_trust_reviews";
+var KNOWN_USER_IDS_SETTING = "known_user_ids";
+var DM_PEER_USER_IDS_SETTING = "dm_peer_user_ids";
+var SELF_CONVERSATION_ANCHOR_SETTING = "self_conversation_anchor";
+var REVIEW_MEMBER_LIST_TIMEOUT_MS = 15e3;
+var ESCROW_CLOSED_WARNING = "Device not certified: the account key escrow does not open with this SSO key, and it may not replace the key";
+/**
+* A server could hide every notice by failing the member list; after this long without it,
+* the leaves the offline review cannot settle get one generic notice.
+*/
+var OFFLINE_REVIEW_LIMIT_MS = 1440 * 6e4;
+/** Leaf signature keys of claimed packages, for acceptOwnAdditions. */
+function leafKeys(packages) {
+	return packages.flatMap((kp) => keyPackageLeaf(kp.key_package)?.signaturePublicKeyB64 ?? []);
+}
+/** Members as the review needs them; members without user_id (older servers) cannot be matched. */
+function trustMembers(members) {
+	return members.flatMap((m) => m.user_id === void 0 ? [] : [{
+		userId: m.user_id,
+		name: (typeof m.display_name === "string" ? m.display_name.trim() : "") || m.handle,
+		accountKeyB64: m.account_key ?? null,
+		deviceIds: m.device_ids ?? [],
+		bot: m.bot === true
+	}]);
+}
+/** Earlier of two trigger seqs. Seq 0 (a group founded without a Welcome) has no place in the timeline. */
+function earlierTrigger(a, b) {
+	if (a <= 0) return b;
+	if (b <= 0) return a;
+	return Math.min(a, b);
+}
 var GAP_SYNC_SETTING = "gap_sync_at_2";
 var GAP_SYNC_INTERVAL_MS = 1440 * 6e4;
 var GAP_REQUEST_DELAY_MS = 2e3;
@@ -20647,6 +21196,7 @@ var ChatClient = class ChatClient {
 	/** Letzter Versuch je Unterhaltung, fehlende Geräte aufzunehmen (Drosselung). */
 	deviceHealAttempts = /* @__PURE__ */ new Map();
 	replenishing;
+	deviceIdentityRun;
 	channelJoins = /* @__PURE__ */ new Map();
 	sessionlessSeen = /* @__PURE__ */ new Map();
 	connectionAuthFailed = false;
@@ -20657,7 +21207,23 @@ var ChatClient = class ChatClient {
 	safetyNumbers = /* @__PURE__ */ new Map();
 	messageListeners = [];
 	receiptListeners = [];
-	keyChangeListeners = [];
+	leavesChangeListeners = [];
+	reviewedLeaves = /* @__PURE__ */ new Map();
+	pinnedAccountKeys = /* @__PURE__ */ new Map();
+	acknowledgedAccountKeys = /* @__PURE__ */ new Map();
+	pendingTrustReviews = /* @__PURE__ */ new Map();
+	knownUserIds = /* @__PURE__ */ new Map();
+	/** Peer of each direct chat by user id, set once (dmPeerUserId): renames do not move it. */
+	dmPeerUserIds = /* @__PURE__ */ new Map();
+	/**
+	* The self conversation as this device asked the server for it (ensureSelfConversation), set
+	* once: the device review applies the self rule to this id only (allowedChatUserIds).
+	*/
+	selfConversationAnchor;
+	/** Reviews queued but not started: one covers all changes until it runs. */
+	trustReviewsDue = /* @__PURE__ */ new Map();
+	trustReviewsRunning = /* @__PURE__ */ new Set();
+	trustReviewListeners = [];
 	handleChangeListeners = [];
 	memberNames = /* @__PURE__ */ new Map();
 	botHandles = /* @__PURE__ */ new Set();
@@ -20733,6 +21299,16 @@ var ChatClient = class ChatClient {
 	uploads = new OutgoingUploads();
 	/** Nur Bot-Geräte: Besitzer aus der Kopplung (Setting `bot_owner`), sonst null. */
 	botOwner = null;
+	/** Account key of this device's stored identity (device_identity), kept in memory for claims. */
+	certifiedAccountKey;
+	/**
+	* The device runs unconfirmed: the pairing code could not open the sealed key, or on start the
+	* account has a key this device is not certified for. Shown through onPairingWarning.
+	*/
+	pairingWarning = null;
+	pairingWarningListeners = [];
+	/** pairingWarning holds the start check's warning, which a later certification lifts. */
+	unconfirmedOnStart = false;
 	botSigningKeyB64;
 	botActive = false;
 	botFatalReason;
@@ -21038,7 +21614,7 @@ var ChatClient = class ChatClient {
 		};
 		const resumed = new ChatClient(accountOptions, base);
 		if (await resumed.resumeWithUserToken(params.tenant, params.user.id, params.token)) {
-			await adoptSsoBackupKey(resumed.storage, params.backupKey);
+			await resumed.adoptLoginBackupKey(params.backupKey);
 			await ChatClient.rememberActiveProfile(options, profile, ChatClient.knownAccountMeta(params.tenant, params.user));
 			return resumed;
 		}
@@ -21049,7 +21625,7 @@ var ChatClient = class ChatClient {
 				profile: legacy
 			}, base);
 			if (await legacyClient.resumeWithUserToken(params.tenant, params.user.id, params.token)) {
-				await adoptSsoBackupKey(legacyClient.storage, params.backupKey);
+				await legacyClient.adoptLoginBackupKey(params.backupKey);
 				await ChatClient.rememberActiveProfile(options, legacy, ChatClient.knownAccountMeta(params.tenant, params.user));
 				return legacyClient;
 			}
@@ -21061,7 +21637,7 @@ var ChatClient = class ChatClient {
 				profile: prior.profile
 			}, base);
 			if (await priorClient.resumeWithUserToken(params.tenant, params.user.id, params.token)) {
-				await adoptSsoBackupKey(priorClient.storage, params.backupKey);
+				await priorClient.adoptLoginBackupKey(params.backupKey);
 				await priorClient.reconcileIdentity(params.user);
 				await ChatClient.rememberActiveProfile(options, prior.profile, ChatClient.knownAccountMeta(params.tenant, params.user));
 				return priorClient;
@@ -21072,10 +21648,15 @@ var ChatClient = class ChatClient {
 		await ChatClient.rememberActiveProfile(options, profile, ChatClient.knownAccountMeta(params.tenant, params.user));
 		return client;
 	}
-	/** Neues Gerät per Kopplungscode koppeln (ohne Passwort): immer frisch. */
+	/**
+	* Pairs a new device with a pairing code (no password), always as a fresh device. A code with a
+	* secret carries the creating device's SSO key; with it the device certifies itself and
+	* continues like an ELIZA login, without it in legacy mode.
+	*/
 	static async bootstrapPaired(options, params) {
+		const { serverCode, secret } = splitPairingCode(params.code);
 		const identityKey = toBase64(crypto.getRandomValues(/* @__PURE__ */ new Uint8Array(32)));
-		const paired = await pairDevice({ baseUrl: options.apiBaseUrl }, params.tenant, params.code, params.deviceName, identityKey);
+		const paired = await pairDevice({ baseUrl: options.apiBaseUrl }, params.tenant, serverCode, params.deviceName, identityKey);
 		const base = options.profile ?? "default";
 		const profile = accountProfile(base, params.tenant, paired.user.handle);
 		const client = new ChatClient({
@@ -21085,7 +21666,9 @@ var ChatClient = class ChatClient {
 		client.user = paired.user;
 		client.deviceId = paired.device.id;
 		client.deviceToken = paired.device_token;
-		await client.finishFreshDevice(params.tenant);
+		const backupKey = await client.openPairedBackupKey(secret, paired.sealed_backup_key);
+		await client.finishFreshDevice(params.tenant, await client.freshLoginIdentity(backupKey, false));
+		await adoptSsoBackupKey(client.storage, backupKey);
 		await client.storage.setSetting("history_sync_pending", "1");
 		if (paired.paired_by_device_id) await client.storage.setSetting("history_sync_from", paired.paired_by_device_id);
 		client.startHistorySync();
@@ -21103,7 +21686,8 @@ var ChatClient = class ChatClient {
 	*/
 	static async bootstrapBot(options, params) {
 		const signingKey = generateBotSigningKey();
-		const paired = await botPair({ baseUrl: options.apiBaseUrl }, params.tenant, params.code, params.deviceName, signingKey.publicKeyB64);
+		const account = generateAccountKey();
+		const paired = await botPair({ baseUrl: options.apiBaseUrl }, params.tenant, params.code, params.deviceName, signingKey.publicKeyB64, account.publicKeyB64);
 		const base = options.profile ?? "default";
 		const profile = accountProfile(base, params.tenant, paired.user.handle);
 		const client = new ChatClient({
@@ -21120,7 +21704,7 @@ var ChatClient = class ChatClient {
 			handle: paired.owner.handle,
 			displayName: paired.owner.display_name
 		};
-		await client.finishFreshDevice(params.tenant);
+		await client.finishFreshDevice(params.tenant, await client.certifyDevice(account));
 		await client.storage.setSetting("bot_owner", JSON.stringify(client.botOwner));
 		await client.resync().catch((error) => console.warn("Abgleich nach der Kopplung fehlgeschlagen:", error));
 		await ChatClient.rememberActiveProfile(options, profile, ChatClient.knownAccountMeta(params.tenant, paired.user));
@@ -21374,10 +21958,18 @@ var ChatClient = class ChatClient {
 		});
 		this.user = user;
 	}
-	/** Kopplungscode für ein neues Gerät erzeugen (5 min gültig, einmalig). */
+	/**
+	* Creates a pairing code for a new device (valid for 5 minutes, single use). A device with the
+	* SSO key seals it with a secret that only the shown code carries; others create the old 8-char
+	* code.
+	*/
 	async createPairingCode() {
-		const { code } = await createPairingCode(this.config, this.deviceToken);
-		return code;
+		const backupKey = await this.storedSsoBackupKey();
+		if (!backupKey) return (await createPairingCode(this.config, this.deviceToken)).code;
+		const secret = generatePairingSecret();
+		const sealed = await sealForPairing(secret, backupKey);
+		const { code } = await createPairingCode(this.config, this.deviceToken, sealed);
+		return formatPairingCode(code, secret);
 	}
 	/** Tenant dieses Kontos (für die Hermes-Einrichtungsanleitung). */
 	async tenant() {
@@ -21566,8 +22158,9 @@ var ChatClient = class ChatClient {
 		return null;
 	}
 	/**
-	* Preview keys and names for the notification code of ELIZA Mobile (without the note-to-self), within the limits
-	* ELIZA Mobile accepts: titles and names shortened, the first 1000 conversations and 5000 names.
+	* Preview keys and names for the notification code of ELIZA Mobile (without the note-to-self and without chats
+	* whose device review is open, see onTrustReviewChange), within the limits ELIZA Mobile accepts: titles and names
+	* shortened, the first 1000 conversations and 5000 names.
 	*/
 	async pushPreviewSnapshot() {
 		const pushKey = await this.pushHandleKey();
@@ -21576,6 +22169,7 @@ var ChatClient = class ChatClient {
 			if (conversations.length >= 1e3) break;
 			const type = this.convTypes.get(id);
 			if (type === "self") continue;
+			if (this.trustReviewOpen(id)) continue;
 			const peer = type === "dm" ? this.dmPeers.get(id) : void 0;
 			const title = type === "dm" ? peer ? this.memberNames.get(peer) ?? `@${peer}` : null : this.conversationTitles.get(id) ?? null;
 			conversations.push({
@@ -21871,8 +22465,24 @@ var ChatClient = class ChatClient {
 	onReceipt(listener) {
 		this.receiptListeners.push(listener);
 	}
-	onKeyChange(listener) {
-		this.keyChangeListeners.push(listener);
+	/** Devices were added to or removed from the chat (the member list may have changed too). */
+	onLeavesChange(listener) {
+		this.leavesChangeListeners.push(listener);
+	}
+	/** A device review in the chat opened or closed: pushPreviewSnapshot leaves the chat out while it is open. */
+	onTrustReviewChange(listener) {
+		this.trustReviewListeners.push(listener);
+	}
+	/** The current pairingWarning right away, if any, then every later one (the start sets it in the background). */
+	onPairingWarning(listener) {
+		this.pairingWarningListeners.push(listener);
+		if (this.pairingWarning) listener(this.pairingWarning);
+	}
+	/** `liftedByCertification`: only the start check's warning, a later certification clears it. */
+	warnUnconfirmed(warning, liftedByCertification = false) {
+		this.pairingWarning = warning;
+		this.unconfirmedOnStart = liftedByCertification;
+		for (const listener of this.pairingWarningListeners) listener(warning);
 	}
 	/** Ein Kontakt hat seinen @-Handle geändert (server-authentisch, realtime). */
 	onHandleChange(listener) {
@@ -21913,7 +22523,10 @@ var ChatClient = class ChatClient {
 		});
 		await this.applyReaction(conversationId, targetSeq, emoji, this.deviceId);
 	}
-	/** Aktuelle Safety Number einer Konversation (zur Verifikation zu zweit). */
+	/**
+	* Safety number of a chat for comparing in person: over the members' account keys, so
+	* certified devices leave it alone. Updated after each device review and member list.
+	*/
 	safetyNumber(conversationId) {
 		return this.safetyNumbers.get(conversationId);
 	}
@@ -22368,6 +22981,7 @@ var ChatClient = class ChatClient {
 			deleted: r.deleted,
 			forwarded: r.forwarded,
 			system: r.system,
+			noticeDetails: r.noticeDetails,
 			poll: r.poll,
 			pollVotes: r.pollVotes,
 			contact: r.contact,
@@ -22387,7 +23001,7 @@ var ChatClient = class ChatClient {
 		this.convTypes.set(conversation.id, "dm");
 		this.persistConvTypes();
 		this.learnDmPeer(conversation.id, peerHandle);
-		return this.foundMlsGroup(conversation.id, [peerHandle], conversation.mls_epoch);
+		return this.foundMlsGroup(conversation.id, [peerHandle], conversation.mls_epoch, "user");
 	}
 	/**
 	* Fügt einer Gruppe Mitglieder hinzu (nur Admin): REST-Mitgliedschaft,
@@ -22397,7 +23011,7 @@ var ChatClient = class ChatClient {
 	async addMembers(conversationId, memberHandles) {
 		if (!this.sessions.has(conversationId)) throw new Error("Konversation nicht initialisiert");
 		await addGroupMembers(this.config, this.deviceToken, conversationId, memberHandles);
-		await this.commitAdd(conversationId, memberHandles);
+		await this.commitAdd(conversationId, memberHandles, "user");
 	}
 	/**
 	* Nimmt einen eigenen Dienst-Bot als Publisher in einen Kanal auf (nur
@@ -22408,7 +23022,7 @@ var ChatClient = class ChatClient {
 	async addChannelBot(conversationId, botId) {
 		if (!this.sessions.has(conversationId)) throw new Error("Konversation nicht initialisiert");
 		const { status, bot } = await addChannelBot(this.config, this.deviceToken, conversationId, botId);
-		await this.commitAdd(conversationId, [bot.handle], true);
+		await this.commitAdd(conversationId, [bot.handle], "server", true);
 		return status;
 	}
 	/**
@@ -22416,13 +23030,16 @@ var ChatClient = class ChatClient {
 	* Mitgliedschaft auf dem Server steht schon. `skipPresent` lässt Geräte aus,
 	* die bereits in der Gruppe sind (ihr Paket ginge sonst verloren).
 	*/
-	async commitAdd(conversationId, handles, skipPresent = false) {
+	async commitAdd(conversationId, handles, addedBy, skipPresent = false) {
 		const session = this.sessions.get(conversationId);
 		const present = skipPresent && session ? groupMembers(session).map((m) => m.identity) : void 0;
 		const claims = [];
+		const chosen = /* @__PURE__ */ new Set();
 		for (const handle of handles) {
 			const claim = await claimKeyPackages(this.config, this.deviceToken, handle, present);
-			claims.push(...this.bindClaimedPackages(claim.key_packages).map((kp) => kp.key_package));
+			const verified = this.bindClaimedPackages(handle, claim);
+			claims.push(...verified.map((kp) => kp.key_package));
+			if (addedBy === "user") for (const key of leafKeys(verified)) chosen.add(key);
 		}
 		if (claims.length > 0) {
 			if (await this.enqueue(conversationId, () => this.sendCommitWithRebase(conversationId, async (current) => {
@@ -22432,7 +23049,7 @@ var ChatClient = class ChatClient {
 					commitB64,
 					welcomeB64
 				};
-			}))) this.shareGroupState(conversationId);
+			}, chosen))) this.shareGroupState(conversationId);
 		}
 		this.announceAvatar(conversationId, true);
 		this.reshareGroupAvatar(conversationId);
@@ -22569,10 +23186,45 @@ var ChatClient = class ChatClient {
 		});
 	}
 	/** Konversationstyp + Mitglieder (Handle, Anzeigename, Rolle) vom Server. */
-	async listMembers(conversationId) {
-		const result = await listMembers(this.config, this.deviceToken, conversationId);
+	async listMembers(conversationId, options) {
+		const result = await listMembers(this.config, this.deviceToken, conversationId, options);
 		await this.learnMemberNames(result.members);
+		for (const { handle, user_id: userId } of result.members) if (userId !== void 0) this.learnUserId(handle, userId);
+		await this.updateSafetyNumber(conversationId, trustMembers(result.members));
 		return result;
+	}
+	/** First sight wins: a later list or claim naming another user for the handle is not believed. */
+	learnUserId(handle, userId) {
+		const known = this.knownUserIds.get(handle);
+		if (known === userId) return;
+		if (known !== void 0) {
+			console.warn(`Handle ${handle} is known as user ${known}, the server now names ${userId}`);
+			return;
+		}
+		this.knownUserIds.set(handle, userId);
+		this.persistKnownUserIds();
+	}
+	persistKnownUserIds() {
+		this.storage.setSetting(KNOWN_USER_IDS_SETTING, JSON.stringify(Object.fromEntries(this.knownUserIds))).catch((error) => console.warn("Known user ids not saved:", error));
+	}
+	async updateSafetyNumber(conversationId, members) {
+		const session = this.sessions.get(conversationId);
+		if (!session) return;
+		const safetyNumber = await safetyNumberFromParts(safetyNumberParts(members, groupLeaves(session)));
+		if (this.safetyNumbers.get(conversationId) === safetyNumber || !this.sessions.has(conversationId)) return;
+		this.safetyNumbers.set(conversationId, safetyNumber);
+		this.enqueue(conversationId, () => this.persistSafetyNumber(conversationId)).catch((error) => console.warn("Safety number not saved:", error));
+	}
+	/** Only from the conversation queue. */
+	async persistSafetyNumber(conversationId) {
+		const session = this.sessions.get(conversationId);
+		if (!session) return;
+		await this.storage.saveSession({
+			conversationId,
+			stateB64: serializeSession(session),
+			lastSeq: this.lastSeq.get(conversationId),
+			safetyNumber: this.safetyNumbers.get(conversationId)
+		});
 	}
 	/** Anzeigename aus der Mitgliederliste, nur der Name (die Oberfläche setzt den Ersatz). */
 	memberName(handle) {
@@ -22731,7 +23383,7 @@ var ChatClient = class ChatClient {
 		const { conversation } = await createGroup$1(this.config, this.deviceToken, memberHandles);
 		this.convTypes.set(conversation.id, "group");
 		this.persistConvTypes();
-		return this.foundMlsGroup(conversation.id, memberHandles, conversation.mls_epoch);
+		return this.foundMlsGroup(conversation.id, memberHandles, conversation.mls_epoch, "user");
 	}
 	/** Startet einen Broadcast-Kanal (Ersteller = publisher, Rest = subscriber). */
 	async openChannel(subscriberHandles) {
@@ -22739,14 +23391,14 @@ var ChatClient = class ChatClient {
 		this.channelRoles.set(conversation.id, "publisher");
 		this.convTypes.set(conversation.id, "channel");
 		this.persistConvTypes();
-		return this.foundMlsGroup(conversation.id, subscriberHandles, conversation.mls_epoch);
+		return this.foundMlsGroup(conversation.id, subscriberHandles, conversation.mls_epoch, "user");
 	}
 	/** Bekannte Rolle in einer Konversation (nur für Kanäle relevant). */
 	channelRole(conversationId) {
 		return this.channelRoles.get(conversationId);
 	}
 	/** Gründet die MLS-Gruppe einer Konversation und lädt alle Geräte ein. */
-	async foundMlsGroup(conversationId, memberHandles, serverEpoch) {
+	async foundMlsGroup(conversationId, memberHandles, serverEpoch, addedBy = "server") {
 		if (this.sessions.has(conversationId)) return conversationId;
 		if (!shouldFoundGroup({
 			hasSession: false,
@@ -22756,12 +23408,15 @@ var ChatClient = class ChatClient {
 			return conversationId;
 		}
 		const claims = [];
+		const chosen = /* @__PURE__ */ new Set();
 		for (const handle of memberHandles) {
 			const claim = await claimKeyPackages(this.config, this.deviceToken, handle);
-			claims.push(...this.bindClaimedPackages(claim.key_packages).map((kp) => kp.key_package));
+			const verified = this.bindClaimedPackages(handle, claim);
+			claims.push(...verified.map((kp) => kp.key_package));
+			if (addedBy === "user") for (const key of leafKeys(verified)) chosen.add(key);
 		}
 		const ownClaim = await claimKeyPackages(this.config, this.deviceToken, this.user.handle);
-		claims.push(...this.bindClaimedPackages(ownClaim.key_packages).map((kp) => kp.key_package));
+		claims.push(...this.bindClaimedPackages(this.user.handle, ownClaim).map((kp) => kp.key_package));
 		const { session, welcomeB64 } = await createConversationGroup(conversationId, this.founderPackage, claims);
 		const channel = await this.joinConversationChannel(conversationId);
 		let lastSeq = 0;
@@ -22775,6 +23430,7 @@ var ChatClient = class ChatClient {
 			lastSeq = ack.seq;
 			this.foundedSeq.set(conversationId, ack.seq);
 		}
+		this.acceptOwnAdditions(conversationId, session, chosen);
 		await this.storeSession(conversationId, session, lastSeq);
 		this.announceAvatar(conversationId);
 		this.shareStatusesInto(conversationId);
@@ -23770,6 +24426,12 @@ var ChatClient = class ChatClient {
 	async ensureSelfConversation() {
 		if (this.botSigningKeyB64) return;
 		const { conversation } = await createSelfConversation(this.config, this.deviceToken);
+		if (this.selfConversationAnchor === void 0) {
+			this.selfConversationAnchor = conversation.id;
+			await this.storage.setSetting(SELF_CONVERSATION_ANCHOR_SETTING, conversation.id);
+			const deferred = this.pendingTrustReviews.get(conversation.id);
+			if (deferred) this.scheduleTrustReview(conversation.id, deferred.seq, Date.now());
+		}
 		this.selfConversationId = conversation.id;
 		this.convTypes.set(conversation.id, "self");
 		this.persistConvTypes();
@@ -24633,7 +25295,7 @@ var ChatClient = class ChatClient {
 			entry.tries++;
 		}
 		if (this.disposed || this.pendingAvatars.get(key) !== entry) return;
-		if (entry.reshare && this.groupAvatars.has(entry.conversationId)) {} else if (image || !entry.ref) if (key.startsWith("user:")) await this.applyUserAvatar(entry.conversationId, key.slice(5), image, !entry.ref);
+		if (entry.reshare && this.groupAvatars.has(entry.conversationId)) {} else if (image || !entry.ref) if (key.startsWith("user:")) await this.applyUserAvatar(key.slice(5), image, !entry.ref);
 		else await this.applyGroupAvatar(entry.conversationId, entry.seq ?? 0, image, entry.sender, entry.senderDeviceId ?? "", false, entry.at, entry.reshare);
 		else if (entry.tries < AVATAR_LOAD_TRIES) {
 			await this.persistPendingAvatars();
@@ -24642,8 +25304,7 @@ var ChatClient = class ChatClient {
 		if (this.pendingAvatars.get(key) === entry) this.pendingAvatars.delete(key);
 		await this.persistPendingAvatars();
 	}
-	async applyUserAvatar(conversationId, sender, image, remove) {
-		this.learnDmPeer(conversationId, sender);
+	async applyUserAvatar(sender, image, remove) {
 		if (remove) {
 			if (!this.userAvatars.has(sender)) return;
 			this.userAvatars.delete(sender);
@@ -24677,7 +25338,13 @@ var ChatClient = class ChatClient {
 	learnDmPeer(conversationId, handle) {
 		if (!handle || handle === this.user.handle) return;
 		if (this.convTypes.get(conversationId) !== "dm") return;
-		if (this.dmPeers.get(conversationId) === handle) return;
+		const current = this.dmPeers.get(conversationId);
+		if (current === handle) return;
+		const peerId = current === void 0 ? void 0 : this.knownUserIds.get(current);
+		if (peerId !== void 0 && this.knownUserIds.get(handle) !== peerId) {
+			console.warn(`Direct chat ${conversationId} keeps its peer ${current}, ${handle} is another user`);
+			return;
+		}
 		this.dmPeers.set(conversationId, handle);
 		this.storage.setSetting("dm_peers", JSON.stringify(Object.fromEntries(this.dmPeers)));
 		this.notifyAvatars();
@@ -24949,7 +25616,7 @@ var ChatClient = class ChatClient {
 		const device = await registerDeviceWithinLimit(this.config, token, deviceName, identityKey);
 		this.deviceId = device.device.id;
 		this.deviceToken = device.device_token;
-		await this.finishFreshDevice(tenant);
+		await this.finishFreshDevice(tenant, await this.freshLoginIdentity(backupKey, true));
 		await adoptSsoBackupKey(this.storage, backupKey);
 		let restored = false;
 		if (backupKey) try {
@@ -24995,13 +25662,19 @@ var ChatClient = class ChatClient {
 		};
 		fetchAll().catch((error) => console.warn("Einladungen nicht abgeholt:", error));
 	}
-	/** Gemeinsamer Abschluss der Geräteeinrichtung (Packages, Persistenz, Connect). */
-	async finishFreshDevice(tenant) {
+	/**
+	* Gemeinsamer Abschluss der Geräteeinrichtung (Packages, Persistenz, Connect).
+	* With `identity`, all key packages carry the device key and the cert.
+	*/
+	async finishFreshDevice(tenant, identity) {
 		this.freshDevice = true;
 		const previous = await this.storage.loadAccount();
 		if (previous && previous.deviceId !== this.deviceId) await deleteDevice(this.config, previous.deviceToken, previous.deviceId).catch(() => {});
 		await this.storage.reset();
-		const packages = await generateKeyPackages(this.deviceId, 11);
+		await this.storage.setSetting(TRUST_BASELINE_SETTING, "1");
+		if (identity) await this.storage.setSetting(DEVICE_IDENTITY_SETTING, JSON.stringify(identity));
+		this.certifiedAccountKey = identity?.accountKeyB64;
+		const packages = await this.generateOwnKeyPackages(11, identity);
 		this.founderPackage = packages[0];
 		this.stockPackages = packages.slice(1);
 		await uploadKeyPackages(this.config, this.deviceToken, this.stockPackages.map((p) => p.publicB64));
@@ -25058,6 +25731,10 @@ var ChatClient = class ChatClient {
 			this.lastIncoming.set(record.conversationId, record.lastSeq);
 			if (record.safetyNumber) this.safetyNumbers.set(record.conversationId, record.safetyNumber);
 		}
+		await this.loadDeviceTrust();
+		this.certifiedAccountKey = (await this.loadDeviceIdentity().catch((error) => {
+			console.warn("Device identity unreadable, own devices are checked against the pinned key:", error);
+		}))?.accountKeyB64;
 		await this.restoreResumeCursors();
 		this.beginResumeHold();
 		await this.loadExpireTimers();
@@ -25084,6 +25761,7 @@ var ChatClient = class ChatClient {
 			throw new ConnectionUnavailableError();
 		}
 		this.refreshOwnBots();
+		this.ensureDeviceIdentity(await this.storedSsoBackupKey(), false).catch((error) => console.warn("Device not certified with the account key:", error));
 		await this.catchUpDuringStart();
 		return true;
 	}
@@ -25203,6 +25881,7 @@ var ChatClient = class ChatClient {
 		if (!onlyHeld) this.replenishKeyPackages().catch((error) => console.warn("KeyPackages nicht aufgefüllt:", error));
 		await this.healConversations(conversations, mayHeal);
 		if (onlyHeld) return failed;
+		for (const [id, { seq }] of this.pendingTrustReviews) this.scheduleTrustReview(id, seq, Date.now());
 		for (const id of this.sessions.keys()) if (!this.avatarIntros.has(id)) this.announceAvatar(id);
 		await this.ensureSelfConversation().catch((error) => console.warn("Self-Konversation nicht verfügbar:", error));
 		this.startHistorySync();
@@ -25359,7 +26038,7 @@ var ChatClient = class ChatClient {
 	* bauen und erneut senden. Muss innerhalb der Konversations-Queue laufen.
 	* `true`: der eigene Commit gilt, `false`: es war nichts (mehr) zu tun.
 	*/
-	async sendCommitWithRebase(conversationId, build, maxRetries = 3) {
+	async sendCommitWithRebase(conversationId, build, chosen = /* @__PURE__ */ new Set(), maxRetries = 3) {
 		const channel = await this.joinConversationChannel(conversationId);
 		let serverEpoch;
 		for (let attempt = 0; attempt <= maxRetries; attempt++) {
@@ -25385,6 +26064,7 @@ var ChatClient = class ChatClient {
 					});
 					lastSeq = Math.max(lastSeq, welcomeAck.seq);
 				}
+				this.acceptOwnAdditions(conversationId, built.session, chosen);
 				await this.storeSession(conversationId, built.session, lastSeq);
 				if (built.welcomeB64) this.introduceAvatar(conversationId);
 				return true;
@@ -25627,7 +26307,7 @@ var ChatClient = class ChatClient {
 		if (existing && !replacesSolo && !reinit) return;
 		const lastRead = reinit ? await this.lastReadSeq(envelope.conversation_id) : 0;
 		const { session, usedPublicB64 } = reinit ?? await joinFromWelcome(envelope.ciphertext, this.stockPackages);
-		await this.storeSession(envelope.conversation_id, session, envelope.seq);
+		await this.storeSession(envelope.conversation_id, session, envelope.seq, Date.parse(envelope.inserted_at) || Date.now());
 		this.markProcessed(envelope);
 		const wasSuperseded = await this.clearSuperseded(envelope.conversation_id);
 		this.clearDmRepair(envelope.conversation_id);
@@ -25678,6 +26358,7 @@ var ChatClient = class ChatClient {
 			const payload = this.parsePayload(text);
 			if ("topic" in payload && normalizeTopic(payload.topic)) this.scheduleTopicsRequest(envelope.conversation_id);
 			if (envelope.sender_handle) payload.sender = envelope.sender_handle;
+			this.learnDmPeer(envelope.conversation_id, envelope.sender_handle);
 			await this.emit(this.toChatMessage(envelope.conversation_id, envelope.seq, envelope.sender_device_id, envelopeOwn({
 				senderHandle: envelope.sender_handle,
 				senderDeviceId: envelope.sender_device_id,
@@ -25862,6 +26543,14 @@ var ChatClient = class ChatClient {
 			await this.persistMemberNames();
 			this.notifyMemberNames();
 		}
+		const handles = [...this.knownUserIds].filter(([, id]) => id === userId).map(([handle]) => handle);
+		const bound = this.knownUserIds.get(newHandle);
+		if (userId && handles.length > 0 && bound !== void 0 && bound !== userId) console.warn(`Handle ${newHandle} is known as user ${bound}, a rename now names ${userId}`);
+		else if (userId && handles.length > 0) {
+			for (const handle of handles) this.knownUserIds.delete(handle);
+			this.knownUserIds.set(newHandle, userId);
+			this.persistKnownUserIds();
+		}
 		for (const listener of this.handleChangeListeners) listener({
 			userId: userId ?? "",
 			oldHandle,
@@ -25880,12 +26569,33 @@ var ChatClient = class ChatClient {
 	* Verhindert, dass ein manipulierter Server ein fremdes oder eigenes
 	* KeyPackage unter fremder device_id in die MLS-Gruppe schmuggelt (der Add
 	* liefe sonst unbemerkt durch, das untergeschobene Gerät läse mit).
+	* Every claim site goes through here, so it also refuses packages the claimed
+	* person's account key has not certified (acceptKeyPackage), and claims that name
+	* another user than the one first seen behind the handle: a keyless stand-in would
+	* otherwise pass its certless packages off as a legacy member's.
 	*/
-	bindClaimedPackages(packages) {
-		return packages.filter((kp) => {
-			const identity = keyPackageIdentity(kp.key_package);
-			if (identity === kp.device_id) return true;
-			console.warn(`KeyPackage verworfen: Leaf-Identität (${identity ?? "unlesbar"}) passt nicht zur behaupteten Geräte-ID (${kp.device_id})`);
+	bindClaimedPackages(handle, claim) {
+		const known = handle === this.user.handle ? this.user.id : this.knownUserIds.get(handle);
+		if (known !== void 0 && known !== claim.user_id) {
+			console.warn(`KeyPackages for ${handle} refused: the claim names user ${claim.user_id}, known is ${known}`);
+			return [];
+		}
+		if (known === void 0) this.learnUserId(handle, claim.user_id);
+		const ownKey = handle === this.user.handle ? this.certifiedAccountKey ?? this.pinnedAccountKeys.get(this.user.id) : void 0;
+		const owner = {
+			userId: claim.user_id,
+			name: "",
+			accountKeyB64: ownKey ?? claim.account_key ?? null,
+			deviceIds: []
+		};
+		return claim.key_packages.filter((kp) => {
+			const leaf = keyPackageLeaf(kp.key_package);
+			if (!leaf || leaf.identity !== kp.device_id) {
+				console.warn(`KeyPackage verworfen: Leaf-Identität (${leaf?.identity ?? "unlesbar"}) passt nicht zur behaupteten Geräte-ID (${kp.device_id})`);
+				return false;
+			}
+			if (acceptKeyPackage(leaf, owner, this.pinnedAccountKeys.get(claim.user_id))) return true;
+			console.warn(`KeyPackage of device ${kp.device_id} refused: no valid account key certificate`);
 			return false;
 		});
 	}
@@ -25948,12 +26658,12 @@ var ChatClient = class ChatClient {
 	async foundDm(conversationId, peerHandle) {
 		const claims = [];
 		const peerClaim = await claimKeyPackages(this.config, this.deviceToken, peerHandle);
-		const peerPackages = this.bindClaimedPackages(peerClaim.key_packages);
+		const peerPackages = this.bindClaimedPackages(peerHandle, peerClaim);
 		if (peerPackages.length === 0 && peerClaim.devices_without_stock.length > 0) return false;
 		claims.push(...peerPackages.map((kp) => kp.key_package));
 		if (this.convTypes.get(conversationId) !== "self") {
 			const ownClaim = await claimKeyPackages(this.config, this.deviceToken, this.user.handle);
-			claims.push(...this.bindClaimedPackages(ownClaim.key_packages).map((kp) => kp.key_package));
+			claims.push(...this.bindClaimedPackages(this.user.handle, ownClaim).map((kp) => kp.key_package));
 		}
 		if (peerPackages.length === 0 && this.sessions.has(conversationId)) return false;
 		const { session, welcomeB64 } = await createConversationGroup(conversationId, this.founderPackage, claims);
@@ -25981,7 +26691,7 @@ var ChatClient = class ChatClient {
 		const existing = this.sessions.get(conversationId);
 		const present = existing ? groupMembers(existing).map((m) => m.identity) : [];
 		const claim = await claimKeyPackages(this.config, this.deviceToken, handle, present);
-		const verified = this.bindClaimedPackages(claim.key_packages);
+		const verified = this.bindClaimedPackages(handle, claim);
 		if (verified.length === 0) return;
 		const wantsBackfill = backfill || await this.dmPeerAbsent(conversationId, handle).catch(() => false);
 		this.enqueue(conversationId, async () => {
@@ -26140,7 +26850,7 @@ var ChatClient = class ChatClient {
 		if (this.alreadyProcessed(envelope)) return;
 		const membersBefore = groupMembers(session).length;
 		const { session: newSession } = await processEnvelope(session, envelope.ciphertext);
-		await this.storeSession(envelope.conversation_id, newSession, envelope.seq);
+		await this.storeSession(envelope.conversation_id, newSession, envelope.seq, Date.parse(envelope.inserted_at) || Date.now());
 		this.markProcessed(envelope);
 		if (groupMembers(newSession).length > membersBefore) this.introduceAvatar(envelope.conversation_id);
 	}
@@ -26213,7 +26923,7 @@ var ChatClient = class ChatClient {
 		}
 		if (payload.kind === "avatar") {
 			if (payload.sender && sender !== this.deviceId) {
-				this.learnDmPeer(conversationId, payload.sender);
+				this.learnDmPeer(conversationId, envelope.sender_handle);
 				const at = Date.parse(envelope.inserted_at) || Date.now();
 				if (payload.sender === this.user.handle) await this.noteOwnAvatarShared(conversationId, at);
 				const ref = payload.remove ? void 0 : completeAvatarRef(payload);
@@ -26282,7 +26992,7 @@ var ChatClient = class ChatClient {
 			return;
 		}
 		if (payload.kind === "status") {
-			this.learnDmPeer(conversationId, payload.sender);
+			this.learnDmPeer(conversationId, envelope.sender_handle);
 			await this.applyStatus(payload);
 			return;
 		}
@@ -26490,26 +27200,331 @@ var ChatClient = class ChatClient {
 		const current = this.lastIncoming.get(envelope.conversation_id) ?? 0;
 		this.lastIncoming.set(envelope.conversation_id, Math.max(current, envelope.seq));
 	}
-	async storeSession(conversationId, session, seq) {
-		const wasReady = this.sessions.has(conversationId);
+	/** `seq` and `ts`: the envelope that brought this state; a device review places its notices there. */
+	async storeSession(conversationId, session, seq, ts = Date.now()) {
+		const previous = this.sessions.get(conversationId);
+		const wasReady = previous !== void 0;
 		this.sessions.set(conversationId, session);
 		const current = this.lastSeq.get(conversationId) ?? 0;
 		this.lastSeq.set(conversationId, Math.max(current, seq));
-		const safetyNumber = await sessionSafetyNumber(session);
-		const previous = this.safetyNumbers.get(conversationId);
-		this.safetyNumbers.set(conversationId, safetyNumber);
-		if (previous && previous !== safetyNumber) for (const listener of this.keyChangeListeners) listener({
-			conversationId,
-			previousSafetyNumber: previous,
-			safetyNumber
-		});
+		if (!previous || leafSetFingerprint(previous) !== leafSetFingerprint(session)) {
+			this.scheduleTrustReview(conversationId, seq, ts);
+			if (previous) for (const listener of this.leavesChangeListeners) listener(conversationId);
+			const pending = this.pendingTrustReviews.get(conversationId);
+			this.pendingTrustReviews.set(conversationId, {
+				seq: pending ? earlierTrigger(pending.seq, seq) : seq,
+				since: pending?.since ?? Date.now()
+			});
+			await this.persistPendingTrustReviews();
+		}
 		await this.storage.saveSession({
 			conversationId,
 			stateB64: serializeSession(session),
 			lastSeq: this.lastSeq.get(conversationId),
-			safetyNumber
+			safetyNumber: this.safetyNumbers.get(conversationId)
 		});
 		if (!wasReady) for (const listener of this.readyListeners) listener(conversationId);
+	}
+	/**
+	* Leaves this device added in its own commit from packages claimed for handles the user chose
+	* (`chosen`, their leaf signature keys) passed its claim filter (acceptKeyPackage), so it is not
+	* warned about the legacy devices it chose to add: those without cert pass silently. Everything
+	* else gets the review, also certified leaves (a third person in a direct chat). Receivers,
+	* also those joining via Welcome, keep the full rule. Call right before storeSession: it compares
+	* with the session still stored, and the review storeSession queues must find the leaves
+	* settled. The commit is out already, so saving this must not stop it.
+	*/
+	acceptOwnAdditions(conversationId, session, chosen) {
+		if (chosen.size === 0) return;
+		const previous = this.sessions.get(conversationId);
+		const before = new Set(previous ? groupLeaves(previous).map((leaf) => leaf.signaturePublicKeyB64) : []);
+		const added = groupLeaves(session).filter((leaf) => !before.has(leaf.signaturePublicKeyB64) && chosen.has(leaf.signaturePublicKeyB64));
+		if (!this.acceptCertlessLeaves(conversationId, added)) return;
+		this.persistDeviceTrust().catch((error) => console.warn("Device review state not saved:", error));
+	}
+	/** In memory only; true if a leaf was added. */
+	acceptCertlessLeaves(conversationId, leaves) {
+		const reviewed = this.reviewedLeaves.get(conversationId) ?? /* @__PURE__ */ new Set();
+		const size = reviewed.size;
+		for (const leaf of leaves) if (!leaf.cert && leaf.identity !== "") reviewed.add(leaf.signaturePublicKeyB64);
+		this.reviewedLeaves.set(conversationId, reviewed);
+		return reviewed.size > size;
+	}
+	/** Queues a device review; changes before it starts share it and its earliest trigger. */
+	scheduleTrustReview(conversationId, seq, ts) {
+		const due = this.trustReviewsDue.get(conversationId);
+		if (due) {
+			if (earlierTrigger(due.seq, seq) !== due.seq) this.trustReviewsDue.set(conversationId, {
+				seq,
+				ts
+			});
+			return;
+		}
+		const opens = !this.trustReviewOpen(conversationId);
+		this.trustReviewsDue.set(conversationId, {
+			seq,
+			ts
+		});
+		if (opens) this.notifyTrustReview(conversationId);
+		this.enqueue(conversationId, () => this.reviewDevices(conversationId)).catch((error) => console.warn(`Device review in ${conversationId} failed:`, error));
+	}
+	/**
+	* Reviews the chat's unreviewed leaves against the members' account keys (deviceTrust.ts)
+	* and writes the notices into the timeline. Only from the conversation queue. Whatever fails
+	* leaves the review pending for the next catchUp; nothing is adopted before its notice is stored.
+	*/
+	async reviewDevices(conversationId) {
+		const trigger = this.trustReviewsDue.get(conversationId);
+		this.trustReviewsDue.delete(conversationId);
+		if (!trigger) return;
+		this.trustReviewsRunning.add(conversationId);
+		try {
+			await this.runTrustReview(conversationId, trigger);
+		} finally {
+			this.trustReviewsRunning.delete(conversationId);
+			if (!this.trustReviewOpen(conversationId)) this.notifyTrustReview(conversationId);
+		}
+	}
+	/** Queued, running, or pending until a later catchUp. */
+	trustReviewOpen(conversationId) {
+		return this.trustReviewsDue.has(conversationId) || this.trustReviewsRunning.has(conversationId) || this.pendingTrustReviews.has(conversationId);
+	}
+	/** A throwing listener must not keep the review from being queued: the chat would stay out of the preview. */
+	notifyTrustReview(conversationId) {
+		for (const listener of this.trustReviewListeners) try {
+			listener(conversationId);
+		} catch (error) {
+			console.warn(`Device review listener for ${conversationId} failed:`, error);
+		}
+	}
+	async runTrustReview(conversationId, trigger) {
+		if (!this.sessions.has(conversationId)) {
+			if (this.pendingTrustReviews.delete(conversationId)) await this.persistPendingTrustReviews();
+			return;
+		}
+		const pending = this.pendingTrustReviews.get(conversationId);
+		const seq = pending ? earlierTrigger(pending.seq, trigger.seq) : trigger.seq;
+		const since = pending?.since ?? Date.now();
+		let listed;
+		try {
+			const { type, members } = await this.listMembers(conversationId, { timeoutMs: REVIEW_MEMBER_LIST_TIMEOUT_MS });
+			listed = {
+				type,
+				members: trustMembers(members)
+			};
+		} catch (error) {
+			console.warn(`Device review in ${conversationId} without member list:`, error);
+		}
+		const selfUnknown = this.awaitsSelfAnchor(conversationId, listed?.type);
+		if (selfUnknown && Date.now() - since < OFFLINE_REVIEW_LIMIT_MS) {
+			this.pendingTrustReviews.set(conversationId, {
+				seq,
+				since
+			});
+			await this.persistPendingTrustReviews();
+			return;
+		}
+		try {
+			if (selfUnknown) await this.reviewWithoutMembers(conversationId, seq, trigger.ts, since, /* @__PURE__ */ new Map());
+			else if (listed) await this.reviewWithMembers(conversationId, seq, trigger.ts, listed.members, listed.type);
+			else await this.reviewWithoutMembers(conversationId, seq, trigger.ts, since);
+		} catch (error) {
+			console.warn(`Device review in ${conversationId} failed, retried after the next catchUp:`, error);
+			this.pendingTrustReviews.set(conversationId, {
+				seq,
+				since
+			});
+			await this.persistPendingTrustReviews();
+		}
+	}
+	async reviewWithMembers(conversationId, seq, ts, members, type) {
+		const session = this.sessions.get(conversationId);
+		if (!session) return;
+		const reviewed = this.reviewedLeaves.get(conversationId) ?? /* @__PURE__ */ new Set();
+		const pinned = new Map(this.pinnedAccountKeys);
+		const result = reviewLeaves({
+			leaves: groupLeaves(session),
+			reviewed,
+			ownDeviceId: this.deviceId,
+			ownLeafKeyB64: ownLeafSignatureKey(session),
+			ownUserId: this.user.id,
+			members,
+			pinned,
+			acknowledged: this.acknowledgedAccountKeys.get(conversationId) ?? /* @__PURE__ */ new Map(),
+			allowedUserIds: this.allowedChatUserIds(conversationId, type)
+		});
+		const remembered = /* @__PURE__ */ new Set([...pinned.keys(), ...this.acknowledgedAccountKeys.get(conversationId)?.keys() ?? []]);
+		const texts = result.notices.map((notice) => trustNoticeText(notice, noticeBot(notice, members, type, remembered)));
+		if (!await this.emitTrustNotices(conversationId, seq, ts, texts)) throw new Error("Security notice not stored, nothing adopted");
+		for (const [userId, key] of result.pinned) if (pinned.get(userId) !== key) this.pinnedAccountKeys.set(userId, key);
+		this.acknowledgedAccountKeys.set(conversationId, result.acknowledged);
+		this.reviewedLeaves.set(conversationId, /* @__PURE__ */ new Set([...reviewed, ...result.reviewed]));
+		this.pendingTrustReviews.delete(conversationId);
+		await this.persistDeviceTrust();
+	}
+	/**
+	* Without the member list only a cert that verifies against a key acknowledged in this chat
+	* settles a leaf. The rest stays pending, so a short outage shows nothing; a list missing for
+	* 24 h gets one notice.
+	*/
+	async reviewWithoutMembers(conversationId, seq, ts, since, acknowledged = this.acknowledgedAccountKeys.get(conversationId) ?? /* @__PURE__ */ new Map()) {
+		const session = this.sessions.get(conversationId);
+		if (!session) return;
+		const reviewed = this.reviewedLeaves.get(conversationId) ?? /* @__PURE__ */ new Set();
+		const { verified, unverified } = reviewLeavesOffline({
+			leaves: groupLeaves(session),
+			reviewed,
+			ownDeviceId: this.deviceId,
+			ownLeafKeyB64: ownLeafSignatureKey(session),
+			acknowledged,
+			allowedUserIds: this.allowedChatUserIds(conversationId)
+		});
+		const overdue = unverified.length > 0 && Date.now() - since >= OFFLINE_REVIEW_LIMIT_MS;
+		if (overdue && !await this.emitTrustNotices(conversationId, seq, ts, [unverifiableDevicesNoticeText()])) throw new Error("Security notice not stored, nothing adopted");
+		this.reviewedLeaves.set(conversationId, /* @__PURE__ */ new Set([
+			...reviewed,
+			...verified,
+			...overdue ? unverified : []
+		]));
+		if (overdue || unverified.length === 0) this.pendingTrustReviews.delete(conversationId);
+		else this.pendingTrustReviews.set(conversationId, {
+			seq,
+			since
+		});
+		await this.persistDeviceTrust();
+	}
+	/**
+	* Before ensureSelfConversation has anchored the self conversation, a chat that may be it (the
+	* server calls it «self», or it is the id last known as such) cannot be reviewed under the right
+	* rule. Its review stays pending until the anchor is set.
+	*/
+	awaitsSelfAnchor(conversationId, listedType) {
+		if (this.selfConversationAnchor !== void 0) return false;
+		return listedType === "self" || this.convTypes.get(conversationId) === "self" || this.selfConversationId === conversationId;
+	}
+	/**
+	* The people allowed in the self conversation (this user) or in a direct chat (this user and the
+	* peer). Types come from the server (member list, catchUp), so the self rule follows only the
+	* id the device asked for (selfConversationAnchor), never a reported type. A chat anchored as a
+	* DM with a known peer stays one whatever type the server reports later; before that either
+	* source naming it a DM counts. For a DM undefined only on first contact, while the peer is not
+	* known.
+	*/
+	allowedChatUserIds(conversationId, listedType) {
+		if (this.selfConversationAnchor === conversationId) return /* @__PURE__ */ new Set([this.user.id]);
+		const isDm = listedType === "dm" || this.convTypes.get(conversationId) === "dm";
+		if (!this.dmPeerUserIds.has(conversationId) && !isDm) return void 0;
+		const peer = this.dmPeerUserId(conversationId);
+		return peer === void 0 ? void 0 : /* @__PURE__ */ new Set([this.user.id, peer]);
+	}
+	/**
+	* The peer's user id, fixed the first time it is known: from the DM's peer handle and the user
+	* id this device bound to it, else the only other person whose key this chat acknowledged. With
+	* several, their order says nothing: it waits for the handle. A rename (handle_changed, also a
+	* forged one) moves handles, never this anchor. Persisted with the device trust.
+	*/
+	dmPeerUserId(conversationId) {
+		const anchored = this.dmPeerUserIds.get(conversationId);
+		if (anchored !== void 0) return anchored;
+		const handle = this.dmPeers.get(conversationId);
+		let peer = handle === void 0 ? void 0 : this.knownUserIds.get(handle);
+		if (peer === this.user.id) peer = void 0;
+		if (peer === void 0) {
+			const others = [...this.acknowledgedAccountKeys.get(conversationId)?.keys() ?? []].filter((userId) => userId !== this.user.id);
+			if (others.length === 1) peer = others[0];
+		}
+		if (peer !== void 0) this.dmPeerUserIds.set(conversationId, peer);
+		return peer;
+	}
+	/**
+	* All notices of one review as one system message at the envelope that brought the devices.
+	* False if no slot could hold them: then the review must adopt nothing. Messages are stored by
+	* seq, so a slot holding a message is never overwritten; the notice goes to seq 0 instead,
+	* which no server envelope uses (server seqs start at 1) and which already holds notices of a
+	* group founded without a Welcome.
+	*/
+	async emitTrustNotices(conversationId, seq, ts, notices) {
+		if (notices.length === 0) return true;
+		const text = notices.map((n) => n.text).join(" ");
+		const details = notices.map((n) => n.details);
+		const existing = (await this.storage.loadMessages(conversationId)).find((r) => r.seq === seq);
+		if (!existing) {
+			await this.emit({
+				conversationId,
+				seq,
+				text,
+				senderDeviceId: this.deviceId,
+				own: false,
+				ts,
+				system: true,
+				noticeDetails: details
+			});
+			return true;
+		}
+		if (!existing.system) {
+			if (seq !== 0) {
+				console.error(`Security notice moved to seq 0, seq ${seq} in ${conversationId} holds a message`);
+				return this.emitTrustNotices(conversationId, 0, ts, notices);
+			}
+			console.error(`Security notice not stored, seq 0 in ${conversationId} holds a message: ${text}`);
+			return false;
+		}
+		const separator = /[.!?]$/.test(existing.text) ? " " : ". ";
+		const updated = {
+			...existing,
+			text: `${existing.text}${separator}${text}`,
+			noticeDetails: [...existing.noticeDetails ?? [], ...details]
+		};
+		await this.storage.saveMessage(updated);
+		const message = this.messageFromRecord(updated);
+		for (const listener of this.messageUpdateListeners) listener(message);
+		return true;
+	}
+	async loadDeviceTrust() {
+		const read = async (key) => {
+			const raw = await this.storage.getSetting(key);
+			if (!raw) return {};
+			try {
+				const parsed = JSON.parse(raw);
+				if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) return parsed;
+			} catch {}
+			console.warn(`Setting ${key} unreadable, device review starts without it`);
+			return {};
+		};
+		const strings = (value) => Object.entries(value && typeof value === "object" ? value : {}).filter((entry) => typeof entry[1] === "string");
+		for (const [id, keys] of Object.entries(await read(REVIEWED_LEAVES_SETTING))) if (Array.isArray(keys)) this.reviewedLeaves.set(id, new Set(keys.filter((k) => typeof k === "string")));
+		this.pinnedAccountKeys = new Map(strings(await read(PINNED_ACCOUNT_KEYS_SETTING)));
+		for (const [id, keys] of Object.entries(await read(ACKNOWLEDGED_ACCOUNT_KEYS_SETTING))) this.acknowledgedAccountKeys.set(id, new Map(strings(keys)));
+		for (const [id, entry] of Object.entries(await read(PENDING_TRUST_REVIEWS_SETTING))) {
+			const { seq, since } = entry && typeof entry === "object" ? entry : {};
+			if (typeof seq === "number" && typeof since === "number") this.pendingTrustReviews.set(id, {
+				seq,
+				since
+			});
+		}
+		this.knownUserIds = new Map(strings(await read(KNOWN_USER_IDS_SETTING)));
+		this.dmPeerUserIds = new Map(strings(await read(DM_PEER_USER_IDS_SETTING)));
+		this.selfConversationAnchor = await this.storage.getSetting(SELF_CONVERSATION_ANCHOR_SETTING) || void 0;
+		if (await this.storage.getSetting(TRUST_BASELINE_SETTING) === "1") return;
+		for (const [id, session] of this.sessions) {
+			const reviewed = this.reviewedLeaves.get(id) ?? /* @__PURE__ */ new Set();
+			for (const leaf of groupLeaves(session)) reviewed.add(leaf.signaturePublicKeyB64);
+			this.reviewedLeaves.set(id, reviewed);
+		}
+		await this.persistDeviceTrust();
+		await this.storage.setSetting(TRUST_BASELINE_SETTING, "1");
+	}
+	async persistDeviceTrust() {
+		const reviewed = [...this.reviewedLeaves].map(([id, keys]) => [id, [...keys]]);
+		const acknowledged = [...this.acknowledgedAccountKeys].map(([id, keys]) => [id, Object.fromEntries(keys)]);
+		await this.storage.setSetting(REVIEWED_LEAVES_SETTING, JSON.stringify(Object.fromEntries(reviewed)));
+		await this.storage.setSetting(PINNED_ACCOUNT_KEYS_SETTING, JSON.stringify(Object.fromEntries(this.pinnedAccountKeys)));
+		await this.storage.setSetting(ACKNOWLEDGED_ACCOUNT_KEYS_SETTING, JSON.stringify(Object.fromEntries(acknowledged)));
+		await this.storage.setSetting(DM_PEER_USER_IDS_SETTING, JSON.stringify(Object.fromEntries(this.dmPeerUserIds)));
+		await this.persistPendingTrustReviews();
+	}
+	async persistPendingTrustReviews() {
+		await this.storage.setSetting(PENDING_TRUST_REVIEWS_SETTING, JSON.stringify(Object.fromEntries(this.pendingTrustReviews)));
 	}
 	async persistKeyPackage(pkg, kind) {
 		await this.storage.saveKeyPackage({
@@ -26533,15 +27548,178 @@ var ChatClient = class ChatClient {
 		const { stock } = await keyPackageStock(this.config, this.deviceToken);
 		const missing = KEY_PACKAGE_STOCK - stock;
 		if (missing <= 0) return;
-		const fresh = await generateKeyPackages(this.deviceId, missing);
+		const fresh = await this.generateOwnKeyPackages(missing, await this.loadDeviceIdentity());
 		for (const pkg of fresh) {
 			this.stockPackages.push(pkg);
 			await this.persistKeyPackage(pkg, "stock");
 		}
 		await uploadKeyPackages(this.config, this.deviceToken, fresh.map((p) => p.publicB64));
 	}
+	/** Without identity (legacy mode) as before: each package has its own key and no cert. */
+	generateOwnKeyPackages(n, identity) {
+		return generateKeyPackages(this.deviceId, n, identity && {
+			key: identity,
+			cert: identity.cert
+		});
+	}
+	async loadDeviceIdentity() {
+		const raw = await this.storage.getSetting(DEVICE_IDENTITY_SETTING);
+		return raw ? JSON.parse(raw) : void 0;
+	}
+	/** Signs the device key with the account key; without `key` a new one is generated. */
+	async certifyDevice(account, key) {
+		const { signKeyB64, publicKeyB64 } = key ?? await generateDeviceSigningKey();
+		return {
+			signKeyB64,
+			publicKeyB64,
+			cert: signDeviceCert(account, this.user.id, this.deviceId, publicKeyB64),
+			accountKeyB64: account.publicKeyB64
+		};
+	}
+	accountKeyPort() {
+		return {
+			get: () => getAccountKey(this.config, this.deviceToken),
+			put: (body) => putAccountKey(this.config, this.deviceToken, body)
+		};
+	}
+	/** The instance's stored SSO key; a recovery code of the user's own does not count. */
+	async storedSsoBackupKey() {
+		if (await this.storage.getSetting("backup_key_source") !== "sso") return void 0;
+		return this.storage.getSetting("backup_recovery_code");
+	}
+	/**
+	* Identity of a new device at the ELIZA login or pairing, not yet stored (finishFreshDevice
+	* wipes the storage). If the request fails, the device stays in legacy mode and the next start
+	* catches up: the device is already registered, aborting the login would leave it orphaned.
+	*/
+	async freshLoginIdentity(backupKey, mayReplace) {
+		if (!backupKey) return void 0;
+		try {
+			const account = await ensureAccountKey(this.accountKeyPort(), backupKey, { mayReplace });
+			if (!account) console.warn(ESCROW_CLOSED_WARNING);
+			return account ? await this.certifyDevice(account) : void 0;
+		} catch (error) {
+			console.warn("Device not certified with the account key:", error);
+			return;
+		}
+	}
+	/**
+	* SSO key sealed into the pairing code. An old code without secret and key pairs in legacy mode
+	* as before. Otherwise a missing key leaves the device unconfirmed, which the user has to learn:
+	* the pairing itself already happened. A key the server withheld (stripped, or an old server
+	* that ignored it) is not fixed by entering the code again, a mistyped or cut-off secret is.
+	*/
+	async openPairedBackupKey(secret, sealedB64) {
+		if (!sealedB64) {
+			if (!secret) return void 0;
+			console.warn("Pairing code has a secret, but the server sent no sealed key");
+			this.warnUnconfirmed(t("Das Gerät ist gekoppelt, aber noch nicht bestätigt, weil der Server den Schlüssel nicht mitgeschickt hat. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen."));
+			return;
+		}
+		if (!secret) console.warn("Pairing key not opened: the code was entered without its secret part");
+		else try {
+			return await openFromPairing(secret, sealedB64);
+		} catch (error) {
+			console.warn("Pairing key not opened:", error);
+		}
+		this.warnUnconfirmed(t("Gekoppelt, aber nicht bestätigt: Der Kopplungscode war unvollständig oder falsch. Melde dich ab und kopple das Gerät mit einem neuen Code."));
+	}
+	/** Resumed device after an ELIZA login: adopt the SSO key and certify the device with it. */
+	async adoptLoginBackupKey(backupKey) {
+		await adoptSsoBackupKey(this.storage, backupKey);
+		await this.ensureDeviceIdentity(backupKey, true).catch((error) => console.warn("Device not certified with the account key:", error));
+	}
+	/**
+	* Certifies this device with the account key. true if the identity is new or signed again;
+	* then the founder package and the server stock carry the new cert. Without an SSO key the
+	* device stays in legacy mode. `mayReplace` only with an SSO key received fresh in this login.
+	*/
+	ensureDeviceIdentity(backupKey, mayReplace) {
+		const run = (this.deviceIdentityRun ?? Promise.resolve(false)).catch(() => false).then(() => this.renewDeviceIdentity(backupKey, mayReplace));
+		this.deviceIdentityRun = run;
+		return run;
+	}
+	/**
+	* Without an SSO key, or with one that cannot open the escrow, a device of an account with a key
+	* stays uncertified: its packages are refused, so it misses every new chat. The user has to
+	* learn that on each start, a network error alone says nothing.
+	*/
+	async renewDeviceIdentity(backupKey, mayReplace) {
+		if (this.botSigningKeyB64) return false;
+		const port = this.accountKeyPort();
+		const served = (await port.get()).account_key;
+		const stored = await this.loadDeviceIdentity();
+		if (stored && served === stored.accountKeyB64) {
+			this.liftUnconfirmed();
+			return false;
+		}
+		if (backupKey) {
+			let account;
+			try {
+				account = await ensureAccountKey(port, backupKey, { mayReplace });
+			} catch (error) {
+				if (!(error instanceof EscrowUnreadableError)) throw error;
+				console.error("Device not certified, the account key escrow cannot be read:", error.cause);
+				this.warnUnconfirmed(t("Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration."), true);
+				return false;
+			}
+			if (account) {
+				if (served && account.publicKeyB64 !== served) await this.pinOwnAccountKey(account.publicKeyB64);
+				await this.replaceKeyPackages(await this.certifyDevice(account, stored));
+				this.liftUnconfirmed();
+				return true;
+			}
+			console.warn(ESCROW_CLOSED_WARNING);
+		}
+		if (served) this.warnUnconfirmed(t("Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen."), true);
+		return false;
+	}
+	/**
+	* A later run certified the device (the login after the start): a listener registered from
+	* now on gets no warning. The pairing warnings are not touched; bootstrapPaired runs no later
+	* certification that could lift them.
+	*/
+	liftUnconfirmed() {
+		if (!this.unconfirmedOnStart) return;
+		this.unconfirmedOnStart = false;
+		this.pairingWarning = null;
+	}
+	/**
+	* This device replaced the account key itself: its own reviews must not announce the change as
+	* if someone else had made it. Every other device and contact does.
+	*/
+	async pinOwnAccountKey(key) {
+		this.pinnedAccountKeys.set(this.user.id, key);
+		for (const acknowledged of this.acknowledgedAccountKeys.values()) if (acknowledged.has(this.user.id)) acknowledged.set(this.user.id, key);
+		await this.persistDeviceTrust();
+	}
+	/**
+	* Replaces the founder package and the server stock with packages of the new identity. Takes
+	* the top-up's slot: a concurrent top-up could otherwise upload packages of the old identity
+	* after the replacement.
+	*/
+	async replaceKeyPackages(identity) {
+		while (this.replenishing) await this.replenishing.catch(() => {});
+		const run = this.swapKeyPackages(identity).finally(() => {
+			this.replenishing = void 0;
+		});
+		this.replenishing = run;
+		await run;
+	}
+	async swapKeyPackages(identity) {
+		const [founder, ...stock] = await this.generateOwnKeyPackages(11, identity);
+		await this.persistKeyPackage(founder, "founder");
+		for (const pkg of stock) {
+			this.stockPackages.push(pkg);
+			await this.persistKeyPackage(pkg, "stock");
+		}
+		for (const record of await this.storage.loadKeyPackages()) if (record.kind === "founder" && record.publicB64 !== founder.publicB64) await this.storage.deleteKeyPackage(record.publicB64);
+		this.founderPackage = founder;
+		await uploadKeyPackages(this.config, this.deviceToken, stock.map((p) => p.publicB64), { replace: true });
+		await this.storage.setSetting(DEVICE_IDENTITY_SETTING, JSON.stringify(identity));
+		this.certifiedAccountKey = identity.accountKeyB64;
+	}
 	async emit(message, senderUserId) {
-		if (!message.own) this.learnDmPeer(message.conversationId, message.senderHandle);
 		const timer = this.expireTimers.get(message.conversationId) ?? 0;
 		const expiresAt = timer > 0 && !message.system ? (message.ts ?? Date.now()) + timer * 1e3 : void 0;
 		await this.storage.saveMessage({
@@ -26557,6 +27735,7 @@ var ChatClient = class ChatClient {
 			replyTo: message.replyTo,
 			forwarded: message.forwarded,
 			system: message.system,
+			noticeDetails: message.noticeDetails,
 			poll: message.poll,
 			pollVotes: message.pollVotes,
 			contact: message.contact,
@@ -26578,29 +27757,26 @@ var ChatClient = class ChatClient {
 //#endregion
 //#region ../core/src/lib/atRestStorage.ts
 /**
-* Verschlüsselung ruhender Schlüssel (Security-Review Fund 6): deviceToken,
-* der Signaturschlüssel eines Bot-Geräts (botSigningKeyB64), private MLS-Schlüssel (KeyPackages, Session-State) und der Backup-
-* Recovery-Code lägen sonst im Klartext in IndexedDB bzw. expo-sqlite.
-* Dieser Wrapper kapselt eine beliebige ChatStorage-Implementierung und
-* versiegelt genau diese Felder mit AES-256-GCM; Nachrichten/Medien bleiben
-* unberührt (bewusst akzeptiertes Restrisiko, threat-model.md §5).
+* Sealing of keys at rest (security review finding 6): the deviceToken, a bot device's signing
+* key (botSigningKeyB64), private MLS keys (key packages, session state), the device identity
+* with the device's fixed MLS signature key (`device_identity`) and the backup recovery code
+* would otherwise lie in plaintext in IndexedDB or expo-sqlite. This wrapper wraps any
+* ChatStorage and seals exactly these fields with AES-256-GCM; messages and media stay as they
+* are (accepted residual risk, threat-model.md section 5).
 *
-* Den Schlüssel liefert die Plattform per Injection:
-* - Web: non-extractable WebCrypto-Key in eigener IndexedDB
-*   (client/src/lib/atRestKey.ts)
-* - Mobile: Keychain/Keystore via expo-secure-store
-*   (mobile/src/lib/atRestKey.ts)
+* The platform injects the key:
+* - Web: non-extractable WebCrypto key in its own IndexedDB (client/src/lib/atRestKey.ts)
+* - Mobile: Keychain/Keystore via expo-secure-store (mobile/src/lib/atRestKey.ts)
 *
-* Klartext-Altbestände werden beim ersten Laden am fehlenden "enc1:"-Präfix
-* erkannt und sofort versiegelt zurückgeschrieben (lazy Migration, kein
-* Verlust von Konto oder Verlauf). Ist der Geräteschlüssel weg (Keychain
-* gelöscht), gilt das Konto als abgemeldet: die versiegelten Werte sind
-* ohne ihn wertlos, das Gerät muss neu gekoppelt werden.
+* Plaintext stored by older versions is recognised on first load by the missing "enc1:" prefix
+* and written back sealed right away (lazy migration, neither account nor history is lost). If
+* the device key is gone (Keychain wiped), the account counts as logged out: the sealed values
+* are worthless without it, and the device has to be paired again.
 */
 var PREFIX = "enc1:";
 var IV_BYTES = 12;
-/** Nur diese Settings sind Geheimnisse; der Rest (Archiv, Mute, …) bleibt lesbar. */
-var SEALED_SETTINGS = /* @__PURE__ */ new Set(["backup_recovery_code"]);
+/** Only these settings are secrets; the rest (archive, mute, …) stays readable. */
+var SEALED_SETTINGS = /* @__PURE__ */ new Set(["backup_recovery_code", "device_identity"]);
 function isSealed(value) {
 	return value.startsWith(PREFIX);
 }

@@ -1,7 +1,7 @@
 name: eliza-chat
 label: ELIZA Chat
 kind: platform
-version: 0.6.1
+version: 0.7.0
 requires_hermes: ">=0.23"
 description: >
   ELIZA Chat als Hermes-Plattform. Startet eine Node-Bridge mit @chat/core als

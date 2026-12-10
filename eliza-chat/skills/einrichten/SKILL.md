@@ -1,7 +1,7 @@
 ---
 name: eliza-chat-einrichten
 description: Richtet ELIZA Chat (Plugin eliza-chat) in diesem Hermes-Profil ein, aktualisiert das Plugin oder koppelt den Bot neu. Verwenden, wenn die Besitzerin oder der Besitzer eine Anleitung aus ELIZA Chat schickt (Zeilen ELIZA_CHAT_URL, ELIZA_CHAT_TENANT, ELIZA_CHAT_PAIRING_CODE) oder darum bittet, ELIZA Chat statt oder neben Telegram einzurichten.
-version: 1.6.0
+version: 1.7.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:
@@ -291,6 +291,16 @@ gehen mit `hermes plugins update eliza-chat` (Schritt 2).
 **Update auf 0.6.1 (Vorschau in ELIZA Mobile):** Am Verhalten in Hermes ändert sich nichts. Sag
 der Person dazu: «ELIZA Mobile zeigt bei meinen Nachrichten jetzt Absender und Text statt ‹Neue
 Nachricht›, ab Version 2026.12.9 der App.»
+
+**Update auf 0.7.0 (eigener Kontoschlüssel des Bots):** Nach dem Update musst du einmal neu
+gekoppelt werden; erst dann hast du einen eigenen Kontoschlüssel, der dein Gerät bestätigt. Erst
+aktualisieren, dann koppeln: Löst noch die alte Version den Code ein, bleibt dein Gerät
+unbestätigt. Bitte die Person um die Anleitung von «Neu koppeln» und mach dann Schritt 4 (mit
+«Neu koppeln») und Schritt 6. Das wirkt nur auf einem Chat-Server mit Kontoschlüsseln
+(chat.myeliza.ch ab dem Erscheinen von 0.7.0); ein älterer Server übernimmt den Schlüssel nicht,
+dann nach dessen Update nochmals neu koppeln. Sag der Person dazu: «Damit ELIZA Chat mein Gerät
+nicht mehr als ‹nicht bestätigt› meldet, muss ich einmal neu gekoppelt werden. Schick mir dafür
+beim Bot die Anleitung von ‹Neu koppeln›; unser Chat mit dem Verlauf und die Themen bleiben.»
 
 Melde der Person das Ergebnis in einem Satz. Bei Erfolg: «ELIZA Chat ist eingerichtet. Schreib
 mir dort, ich antworte auch dort.» Telegram bleibt eingerichtet, bis die Person ausdrücklich etwas
