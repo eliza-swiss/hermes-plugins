@@ -296,6 +296,20 @@ Die Themen kennt nur der verschlüsselte Inhalt der Nachrichten; der Chat-Server
   dasselbe wie `eliza-chat:<conv>` («Allgemein»); `eliza-chat:<conv>:all` und ungültige Themen
   lehnt das Plugin als Ziel ab («Alle Nachrichten» ist nur eine Ansicht der Apps).
 
+## Modell auswählen
+
+Sende `/model` im gewünschten Thema. Wähle zuerst den Anbieter und dann das Modell. Bei nur
+einem Anbieter mit verfügbaren Modellen siehst du direkt die Modelle. Ein Häkchen markiert die
+aktuelle Auswahl. Durch längere Listen kannst du blättern. Gibt Hermes eine Warnung aus,
+etwa zu den Kosten, musst du den Wechsel nochmals bestätigen.
+
+Mit `/model --session` gilt die Auswahl nur für die aktuelle Sitzung dieses Themas. Bei
+`/model` entscheidet die Hermes-Konfiguration, ob die Auswahl auch zum Standard wird.
+Die Antwort von Hermes zeigt dir, wo der Wechsel gilt. Mit `/model <Modellname> --session`
+kannst du das Modell weiterhin direkt angeben.
+
+Die Auswahl ist zehn Minuten gültig. Mit `/model` öffnest du eine neue Auswahl im selben Thema.
+
 ## Medien und Rückfragen
 
 Ab ELIZA Chat Stufe 3 und Plugin 0.4.0. Dateien, Bildunterschriften, Knöpfe und Antworten
@@ -372,3 +386,8 @@ Chat-Server mit Kontoschlüsseln (chat.myeliza.ch ab dem Erscheinen von 0.7.0). 
 koppelt den Bot, übernimmt den Schlüssel aber nicht; dann nach dem Update des Servers nochmals neu
 koppeln. `.env` samt Speicherschlüssel, Themen und der Direktchat mit dem Verlauf bleiben, neu ist
 nur der Kopplungscode.
+
+**Update auf 0.8.0 (Modellauswahl)**
+
+Aktualisiere das Plugin wie unter «Plugin aktualisieren» und starte das Gateway neu. Danach
+kannst du mit `/model` das Modell über Knöpfe auswählen. Die bestehende Kopplung bleibt erhalten.

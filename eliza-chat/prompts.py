@@ -8,9 +8,10 @@ Speicher; jede weitere Antwort auf dieselbe Karte findet sie nicht mehr und bewi
 from __future__ import annotations
 
 import re
+import time
 from collections import OrderedDict
-from dataclasses import dataclass
-from typing import Literal, Optional
+from dataclasses import dataclass, field
+from typing import Awaitable, Callable, Literal, Optional
 
 # Eine Karte ist immer eine einzige Nachricht (Grenze der Bridge), nie in Stücken
 CARD_TEXT_LIMIT = 4000
@@ -78,17 +79,99 @@ def button_label(text: str) -> str:
 
 
 @dataclass
+class ModelPicker:
+    """Ein Dialog für das Thema des /model-Befehls. Jede Seite ist eine neue Einmal-Karte."""
+
+    providers: list[dict]
+    current_model: str
+    current_provider: str
+    on_model_selected: Callable[[str, str, str], Awaitable[str]]
+    provider_index: Optional[int] = None
+    page: int = 0
+    provider_page: int = 0
+    pending_model: Optional[str] = None
+    started: float = field(default_factory=time.monotonic)
+
+    def __post_init__(self):
+        if len(self.providers) == 1:
+            self.provider_index = 0
+
+    def navigate(self, button: str) -> None:
+        if button == "next":
+            self.page += 1
+        elif button == "prev":
+            self.page -= 1
+        elif button == "back":
+            self.provider_index = None
+            self.page = self.provider_page
+        else:  # p<Index>
+            self.provider_page = self.page
+            self.provider_index = int(button[1:])
+            self.page = 0
+
+    def page_content(self) -> tuple[str, dict[str, str]]:
+        """Nur Indizes reisen als Knopf-ID. Lange Modellnamen bleiben für Hermes vollständig."""
+        labels = {}
+        provider = self.providers[self.provider_index] if self.provider_index is not None else None
+        if provider is None:
+            title = "Anbieter auswählen"
+            entries = [p.get("name") or p["slug"] for p in self.providers]
+        else:
+            title = f"Modell auswählen · {provider.get('name') or provider['slug']}"
+            entries = provider["models"]
+
+        back = provider is not None and len(self.providers) > 1
+        capacity = MAX_BUTTONS - 1 - int(back)  # Abbrechen, ggf. zurück zu den Anbietern
+        size = capacity if len(entries) <= capacity else capacity - 2
+        pages = (len(entries) + size - 1) // size
+        if pages > 1:
+            title += f" ({self.page + 1}/{pages})"
+        text = f"{title}\nAktuell · {self.current_model or '–'} ({self.current_provider or '–'})"
+        if provider is not None and provider.get("plan_line"):
+            text += f"\n{provider['plan_line']}"
+        start = self.page * size
+        for index in range(start, min(start + size, len(entries))):
+            name = entries[index]
+            if provider is None:
+                entry = self.providers[index]
+                active = entry.get("is_current") or entry["slug"] == self.current_provider
+                key = f"p{index}"
+            else:
+                active = name == self.current_model and (
+                    provider.get("is_current") or provider["slug"] == self.current_provider
+                )
+                tag = provider.get("model_labels", {}).get(name)
+                if tag:
+                    name = f"{name} ({tag})"
+                key = f"m{index}"
+            label = ("✓ " if active else "") + name
+            # Auch ähnlich beginnende lange IDs sollen sich unterscheiden lassen.
+            if utf16_len(label) > BUTTON_LABEL_LIMIT:
+                label = f"{label[:24]}…{label[-14:]}"
+            labels[key] = button_label(label)
+        if self.page:
+            labels["prev"] = "← Vorherige Seite"
+        if self.page + 1 < pages:
+            labels["next"] = "Nächste Seite →"
+        if back:
+            labels["back"] = "← Anbieter"
+        labels["cancel"] = "Abbrechen"
+        return fit_text(text), labels
+
+
+@dataclass
 class Card:
     """Eine offene Karte: was sie fragt und wie eine Antwort in Hermes aufgelöst wird."""
 
-    kind: Literal["approval", "clarify", "slash"]
+    kind: Literal["approval", "clarify", "slash", "model"]
     chat_id: str
     topic: Optional[str]
     text: str  # wie gesendet (Klartext, gekürzt)
     labels: dict[str, str]  # Knopf-ID → Beschriftung; nur diese Knöpfe gelten
     session_key: str
     request_id: Optional[str] = None  # Freigabe: genau diese Anfrage in tools.approval
-    ref_id: Optional[str] = None  # Rückfrage: clarify_id; Bestätigung: confirm_id
+    ref_id: Optional[str] = None  # Rückfrage: clarify_id; Bestätigung: confirm_id, Modell: session_key
+    picker: Optional[ModelPicker] = None
 
 
 class CardStore:

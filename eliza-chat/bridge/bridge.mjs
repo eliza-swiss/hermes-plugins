@@ -113,7 +113,7 @@ var en_default = {
 	"+ Option hinzufügen": "+ Add option",
 	"24 Std.": "24 hours",
 	"24 Stunden": "24 hours",
-	"5 Minuten gültig, einmalig. Am neuen Gerät: „Mit Kopplungscode anmelden\".": "Valid for 5 minutes, single use. On the new device: “Sign in with pairing code”.",
+	"5 Minuten gültig, einmalig. Am neuen Gerät: „Mit Kopplungscode anmelden\".": "Valid for 5 minutes, single use. On the new device: “Sign in with a pairing code”.",
 	"6-stelliger Code aus der Mail": "6-digit code from the email",
 	Abbrechen: "Cancel",
 	Abgebrochen: "Canceled",
@@ -122,7 +122,6 @@ var en_default = {
 	Abmelden: "Sign out",
 	"Abmelden? Dieses Gerät wird zurückgesetzt: lokale Schlüssel und die entschlüsselte Historie werden gelöscht.": "Sign out? This device will be reset: local keys and the decrypted history will be deleted.",
 	Abspielen: "Play",
-	"Account wechseln": "Switch account",
 	Admin: "Admin",
 	"Aktiv auf diesem Gerät.": "Active on this device.",
 	Aktivitäten: "Activities",
@@ -152,6 +151,8 @@ var en_default = {
 	Anruf: "Call",
 	"Anruf abgelehnt": "Call declined",
 	"Anruf nicht möglich: {error}": "Call not possible: {error}",
+	"Anruf vergrössern": "Expand call",
+	"Anruf verkleinern": "Minimize call",
 	Antwort: "Reply",
 	"Antwort verwerfen": "Discard reply",
 	Antworten: "Reply",
@@ -207,6 +208,7 @@ var en_default = {
 	"Bildunterschrift hinzufügen …": "Add a caption…",
 	"Bildunterschrift hinzufügen … (reist verschlüsselt)": "Add a caption… (sent encrypted)",
 	Blockieren: "Block",
+	"Bluetooth-Headset": "Bluetooth headset",
 	"braucht mindestens {count} Zeichen": "must be at least {count} characters",
 	"Chat mit {name} öffnen": "Open chat with {name}",
 	"Chat separat öffnen": "Open chat separately",
@@ -230,9 +232,9 @@ var en_default = {
 	"Dein @-Name (a-z, 0-9, . _ -):": "Your @name (a-z, 0-9, . _ -):",
 	"Dein Anzeigename:": "Your display name:",
 	"Dein ELIZA-Konto gehört nicht zu dieser Organisation. Prüfe die gewählte Organisation.": "Your ELIZA account does not belong to this organization. Check the selected organization.",
-	"Deine ELIZA-Adresse (z. B. muster.myeliza.ch)": "Your ELIZA address (e.g. muster.myeliza.ch)",
 	"Deine ELIZA-Installation ist gerade nicht erreichbar. Bitte versuche es später nochmal.": "Your ELIZA installation is currently unreachable. Try again later.",
 	"Deine Nachrichten sind Ende-zu-Ende-verschlüsselt.": "Your messages are end-to-end encrypted.",
+	"Der Chat für dein Team, mit deinem ELIZA-Konto.": "The chat for your team, with your ELIZA account.",
 	"Der aktive Tab antwortet nicht. Vermutlich ist es ein unsichtbares Browserfenster (z. B. eine Vorschau des Browsers).": "The active tab is not responding. It is probably an invisible browser window (e.g. a browser preview).",
 	"Der aktive Tab ist im Hintergrund (aktiv seit {time}).": "The active tab is in the background (active since {time}).",
 	"Der aktive Tab ist sichtbar (aktiv seit {time}).": "The active tab is visible (active since {time}).",
@@ -304,6 +306,20 @@ var en_default = {
 	"ELIZA Chat: Export „{title}\" vom {date}": "ELIZA Chat: export “{title}” from {date}",
 	"ELIZA Mobile": "ELIZA Mobile",
 	"ELIZA im Browser": "ELIZA in the browser",
+	Frontkamera: "Front camera",
+	Hörmuschel: "Earpiece",
+	"Kabel-Headset": "Wired headset",
+	"Kamera {number}": "Camera {number}",
+	"Kamera gewechselt: {name}": "Switched camera: {name}",
+	"Kamera wählen": "Choose camera",
+	"Kein Mikrofon verfügbar": "No microphone available",
+	"Keine Kamera verfügbar": "No camera available",
+	"Keine Tonausgabe verfügbar": "No audio output available",
+	"Laufender Anruf": "Ongoing call",
+	Lautsprecher: "Speaker",
+	"Mikrofon {number}": "Microphone {number}",
+	"Mikrofon gewechselt: {name}": "Switched microphone: {name}",
+	"Mikrofon wählen": "Choose microphone",
 	"noch nicht im Chat": "not in the chat yet",
 	"{name} hat den Chat noch nie geöffnet und sieht deine Nachrichten beim ersten Öffnen.": "{name} hasn't opened the chat yet and will see your messages the first time they do.",
 	"ELIZA-Anmeldung fehlgeschlagen ({error}).": "ELIZA sign-in failed ({error}).",
@@ -354,7 +370,6 @@ var en_default = {
 	"Gesehen von {count} Person": "Seen by {count} person",
 	"Gesehen von {count} Personen": "Seen by {count} people",
 	Gestern: "Yesterday",
-	"Gib die Adresse deiner ELIZA-Umgebung ein; angemeldet wird wie gewohnt dort.": "Enter the address of your ELIZA environment; you sign in there as usual.",
 	Gruppe: "Group",
 	"Gruppe erstellen": "Create group",
 	"Gruppe gründen": "Create group",
@@ -496,6 +511,7 @@ var en_default = {
 	"Recovery-Code eingeben:": "Enter recovery code:",
 	"Reisen & Orte": "Travel & places",
 	Rückgängig: "Undo",
+	Rückkamera: "Back camera",
 	Schliessen: "Close",
 	"Schliessen (tilgt das Medium)": "Close (deletes the media)",
 	"Schreibe mit mehreren Personen gemeinsam": "Chat with several people at once",
@@ -518,7 +534,6 @@ var en_default = {
 	Standort: "Location",
 	"Standort nicht verfügbar (Berechtigung verweigert?)": "Location unavailable (permission denied?)",
 	"Starte Live-Standort …": "Starting live location…",
-	"Stattdessen mit Kopplungscode anmelden": "Sign in with a pairing code instead",
 	Status: "Status",
 	"Status gepostet: sichtbar für alle deine Chat-Partner, 24 Stunden": "Status posted: visible to all your chat partners for 24 hours",
 	"Status-Upload fehlgeschlagen: {status}": "Status upload failed: {status}",
@@ -541,6 +556,10 @@ var en_default = {
 	"Tippe, um zu posten. 24 Stunden sichtbar.": "Tap to post. Visible for 24 hours.",
 	"Tippen zum Entfernen": "Tap to remove",
 	tippt: "is typing",
+	"Ton an": "Sound on",
+	"Ton aus": "Sound off",
+	"Tonausgabe {number}": "Audio output {number}",
+	"Tonausgabe wählen": "Choose audio output",
 	"Übernehme …": "Taking over…",
 	Umfrage: "Poll",
 	"Umfrage braucht Frage + 2 Optionen": "A poll needs a question and 2 options",
@@ -549,6 +568,7 @@ var en_default = {
 	"Ungültiger Recovery-Code (erwartet 64 Hex-Zeichen)": "Invalid recovery code (64 hex characters expected)",
 	Unterhaltung: "Conversation",
 	"Unterhaltung ist Ende-zu-Ende-verschlüsselt; dieser Export ist eine lokale Klartext-Kopie.": "The conversation is end-to-end encrypted; this export is a local plain-text copy.",
+	"USB-Audio": "USB audio",
 	"Verbinde …": "Connecting…",
 	"Verbindung zum Server fehlgeschlagen. Bitte versuche es gleich nochmal.": "Connection to the server failed. Try again in a moment.",
 	"Verbindung zum Server fehlgeschlagen. Deine Chats auf diesem Gerät bleiben erhalten.": "Connection to the server failed. Your chats on this device are kept.",
@@ -736,7 +756,19 @@ var en_default = {
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "The bot {name} is paired without its own key, usually with an older version. Whoever set it up has to update it and pair it again.",
 	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "The member list of this chat was unavailable for 24 hours. So it cannot be checked whether the new devices are confirmed. Ask the others through another channel whether they have new devices.",
 	"Mehr erfahren": "Learn more",
-	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "This device is not confirmed and is not added to new chats: it cannot read your account key. Update the app. If that does not help, contact your ELIZA administration."
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "This device is not confirmed and is not added to new chats: it cannot read your account key. Update the app. If that does not help, contact your ELIZA administration.",
+	"Angemeldet als {name}": "Signed in as {name}",
+	"Schlüssel für dieses Gerät": "Keys for this device",
+	"Chats und Verlauf laden": "Loading chats and history",
+	Anmelden: "Sign in",
+	"ELIZA-Adresse": "ELIZA address",
+	"Die Adresse, unter der du ELIZA öffnest.": "The address where you open ELIZA.",
+	"Gib die ganze Adresse ein, z. B. muster.myeliza.ch.": "Enter the full address, e.g. muster.myeliza.ch.",
+	"Mit Kopplungscode anmelden": "Sign in with a pairing code",
+	"Angemeldet bei {domain} als": "Signed in at {domain} as",
+	"Dieses Gerät wird eingerichtet": "Setting up this device",
+	"Gerade sichert ein anderes Gerät. Versuche es in ein paar Minuten nochmals.": "Another device is backing up right now. Try again in a few minutes.",
+	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "This device was offline too long and needs to be renewed, but you have reached the maximum number of devices. Revoke a device you no longer use, then open the chat again."
 };
 var fr_default = {
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Il manque encore ton historique antérieur sur cet appareil. Si tu révoques l’autre appareil maintenant, il risque d’être perdu.",
@@ -804,7 +836,7 @@ var fr_default = {
 	"+ Option hinzufügen": "+ Ajouter une option",
 	"24 Std.": "24 h",
 	"24 Stunden": "24 heures",
-	"5 Minuten gültig, einmalig. Am neuen Gerät: „Mit Kopplungscode anmelden\".": "Valable 5 minutes, à usage unique. Sur le nouvel appareil : « Se connecter plutôt avec un code d'association ».",
+	"5 Minuten gültig, einmalig. Am neuen Gerät: „Mit Kopplungscode anmelden\".": "Valable 5 minutes, à usage unique. Sur le nouvel appareil : « Se connecter avec un code d’association ».",
 	"6-stelliger Code aus der Mail": "Code à 6 chiffres reçu par e-mail",
 	Abbrechen: "Annuler",
 	Abgebrochen: "Annulé",
@@ -813,7 +845,6 @@ var fr_default = {
 	Abmelden: "Se déconnecter",
 	"Abmelden? Dieses Gerät wird zurückgesetzt: lokale Schlüssel und die entschlüsselte Historie werden gelöscht.": "Se déconnecter ? Cet appareil sera réinitialisé : les clés locales et l'historique déchiffré seront supprimés.",
 	Abspielen: "Lire",
-	"Account wechseln": "Changer de compte",
 	Admin: "Admin",
 	"Aktiv auf diesem Gerät.": "Actif sur cet appareil.",
 	Aktivitäten: "Activités",
@@ -843,6 +874,8 @@ var fr_default = {
 	Anruf: "Appel",
 	"Anruf abgelehnt": "Appel refusé",
 	"Anruf nicht möglich: {error}": "Appel impossible : {error}",
+	"Anruf vergrössern": "Agrandir l'appel",
+	"Anruf verkleinern": "Réduire l'appel",
 	Antwort: "Réponse",
 	"Antwort verwerfen": "Annuler la réponse",
 	Antworten: "Répondre",
@@ -898,6 +931,7 @@ var fr_default = {
 	"Bildunterschrift hinzufügen …": "Ajouter une légende …",
 	"Bildunterschrift hinzufügen … (reist verschlüsselt)": "Ajouter une légende … (envoyée chiffrée)",
 	Blockieren: "Bloquer",
+	"Bluetooth-Headset": "Casque Bluetooth",
 	"braucht mindestens {count} Zeichen": ": au moins {count} caractères requis",
 	"Chat mit {name} öffnen": "Ouvrir le chat avec {name}",
 	"Chat separat öffnen": "Ouvrir le chat séparément",
@@ -921,9 +955,9 @@ var fr_default = {
 	"Dein @-Name (a-z, 0-9, . _ -):": "Ton identifiant @ (a-z, 0-9, . _ -) :",
 	"Dein Anzeigename:": "Ton nom d'affichage :",
 	"Dein ELIZA-Konto gehört nicht zu dieser Organisation. Prüfe die gewählte Organisation.": "Ton compte ELIZA n'appartient pas à cette organisation. Vérifie l'organisation choisie.",
-	"Deine ELIZA-Adresse (z. B. muster.myeliza.ch)": "Ton adresse ELIZA (p. ex. muster.myeliza.ch)",
 	"Deine ELIZA-Installation ist gerade nicht erreichbar. Bitte versuche es später nochmal.": "Ton installation ELIZA est injoignable pour le moment. Réessaie plus tard.",
 	"Deine Nachrichten sind Ende-zu-Ende-verschlüsselt.": "Tes messages sont chiffrés de bout en bout.",
+	"Der Chat für dein Team, mit deinem ELIZA-Konto.": "Le chat de ton équipe, avec ton compte ELIZA.",
 	"Der aktive Tab antwortet nicht. Vermutlich ist es ein unsichtbares Browserfenster (z. B. eine Vorschau des Browsers).": "L'onglet actif ne répond pas. Il s'agit probablement d'une fenêtre de navigateur invisible (p. ex. un aperçu du navigateur).",
 	"Der aktive Tab ist im Hintergrund (aktiv seit {time}).": "L'onglet actif est en arrière-plan (actif depuis {time}).",
 	"Der aktive Tab ist sichtbar (aktiv seit {time}).": "L'onglet actif est visible (actif depuis {time}).",
@@ -995,6 +1029,20 @@ var fr_default = {
 	"ELIZA Chat: Export „{title}\" vom {date}": "ELIZA Chat : export « {title} » du {date}",
 	"ELIZA Mobile": "ELIZA Mobile",
 	"ELIZA im Browser": "ELIZA dans le navigateur",
+	Frontkamera: "Caméra avant",
+	Hörmuschel: "Écouteur",
+	"Kabel-Headset": "Casque filaire",
+	"Kamera {number}": "Caméra {number}",
+	"Kamera gewechselt: {name}": "Caméra changée : {name}",
+	"Kamera wählen": "Choisir la caméra",
+	"Kein Mikrofon verfügbar": "Aucun micro disponible",
+	"Keine Kamera verfügbar": "Aucune caméra disponible",
+	"Keine Tonausgabe verfügbar": "Aucune sortie audio disponible",
+	"Laufender Anruf": "Appel en cours",
+	Lautsprecher: "Haut-parleur",
+	"Mikrofon {number}": "Micro {number}",
+	"Mikrofon gewechselt: {name}": "Micro changé : {name}",
+	"Mikrofon wählen": "Choisir le micro",
 	"noch nicht im Chat": "pas encore dans le chat",
 	"{name} hat den Chat noch nie geöffnet und sieht deine Nachrichten beim ersten Öffnen.": "{name} n'a encore jamais ouvert le chat et verra tes messages à la première ouverture.",
 	"ELIZA-Anmeldung fehlgeschlagen ({error}).": "Échec de la connexion ELIZA ({error}).",
@@ -1045,7 +1093,6 @@ var fr_default = {
 	"Gesehen von {count} Person": "Vu par {count} personne",
 	"Gesehen von {count} Personen": "Vu par {count} personnes",
 	Gestern: "Hier",
-	"Gib die Adresse deiner ELIZA-Umgebung ein; angemeldet wird wie gewohnt dort.": "Saisis l'adresse de ton environnement ELIZA ; la connexion se fait là-bas, comme d'habitude.",
 	Gruppe: "Groupe",
 	"Gruppe erstellen": "Créer le groupe",
 	"Gruppe gründen": "Créer un groupe",
@@ -1187,6 +1234,7 @@ var fr_default = {
 	"Recovery-Code eingeben:": "Saisis le code de récupération :",
 	"Reisen & Orte": "Voyages & lieux",
 	Rückgängig: "Annuler",
+	Rückkamera: "Caméra arrière",
 	Schliessen: "Fermer",
 	"Schliessen (tilgt das Medium)": "Fermer (efface le média)",
 	"Schreibe mit mehreren Personen gemeinsam": "Écris à plusieurs personnes à la fois",
@@ -1209,7 +1257,6 @@ var fr_default = {
 	Standort: "Position",
 	"Standort nicht verfügbar (Berechtigung verweigert?)": "Position indisponible (autorisation refusée ?)",
 	"Starte Live-Standort …": "Démarrage de la position en direct …",
-	"Stattdessen mit Kopplungscode anmelden": "Se connecter plutôt avec un code d'association",
 	Status: "Statut",
 	"Status gepostet: sichtbar für alle deine Chat-Partner, 24 Stunden": "Statut publié : visible par tous tes contacts pendant 24 heures",
 	"Status-Upload fehlgeschlagen: {status}": "Échec de l'envoi du statut : {status}",
@@ -1232,6 +1279,10 @@ var fr_default = {
 	"Tippe, um zu posten. 24 Stunden sichtbar.": "Appuie pour publier. Visible pendant 24 heures.",
 	"Tippen zum Entfernen": "Appuie pour retirer",
 	tippt: "écrit",
+	"Ton an": "Activer le son",
+	"Ton aus": "Couper le son",
+	"Tonausgabe {number}": "Sortie audio {number}",
+	"Tonausgabe wählen": "Choisir la sortie audio",
 	"Übernehme …": "Reprise …",
 	Umfrage: "Sondage",
 	"Umfrage braucht Frage + 2 Optionen": "Le sondage nécessite une question et 2 options",
@@ -1240,6 +1291,7 @@ var fr_default = {
 	"Ungültiger Recovery-Code (erwartet 64 Hex-Zeichen)": "Code de récupération non valide (64 caractères hexadécimaux attendus)",
 	Unterhaltung: "Conversation",
 	"Unterhaltung ist Ende-zu-Ende-verschlüsselt; dieser Export ist eine lokale Klartext-Kopie.": "La conversation est chiffrée de bout en bout ; cet export est une copie locale en clair.",
+	"USB-Audio": "Audio USB",
 	"Verbinde …": "Connexion …",
 	"Verbindung zum Server fehlgeschlagen. Bitte versuche es gleich nochmal.": "Échec de la connexion au serveur. Réessaie dans un instant.",
 	"Verbindung zum Server fehlgeschlagen. Deine Chats auf diesem Gerät bleiben erhalten.": "Échec de la connexion au serveur. Tes chats restent conservés sur cet appareil.",
@@ -1427,7 +1479,19 @@ var fr_default = {
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "Le bot {name} est couplé sans clé propre, le plus souvent avec une ancienne version. La personne qui l’a configuré doit le mettre à jour et le recoupler.",
 	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "La liste des membres de ce chat est restée indisponible pendant 24 heures. Il n’est donc pas possible de vérifier si les nouveaux appareils sont confirmés. Demande aux autres par un autre moyen s’ils ont de nouveaux appareils.",
 	"Mehr erfahren": "En savoir plus",
-	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "Cet appareil n’est pas confirmé et n’est pas ajouté aux nouveaux chats : il ne peut pas lire la clé de ton compte. Mets l’app à jour. Si cela ne suffit pas, contacte ton administration ELIZA."
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "Cet appareil n’est pas confirmé et n’est pas ajouté aux nouveaux chats : il ne peut pas lire la clé de ton compte. Mets l’app à jour. Si cela ne suffit pas, contacte ton administration ELIZA.",
+	"Angemeldet als {name}": "Connecté en tant que {name}",
+	"Schlüssel für dieses Gerät": "Clés pour cet appareil",
+	"Chats und Verlauf laden": "Chargement des chats et de l'historique",
+	Anmelden: "Se connecter",
+	"ELIZA-Adresse": "Adresse ELIZA",
+	"Die Adresse, unter der du ELIZA öffnest.": "L’adresse où tu ouvres ELIZA.",
+	"Gib die ganze Adresse ein, z. B. muster.myeliza.ch.": "Saisis l’adresse complète, p. ex. muster.myeliza.ch.",
+	"Mit Kopplungscode anmelden": "Se connecter avec un code d’association",
+	"Angemeldet bei {domain} als": "Connecté sur {domain} en tant que",
+	"Dieses Gerät wird eingerichtet": "Configuration de cet appareil",
+	"Gerade sichert ein anderes Gerät. Versuche es in ein paar Minuten nochmals.": "Un autre appareil effectue une sauvegarde en ce moment. Réessaie dans quelques minutes.",
+	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "Cet appareil est resté hors ligne trop longtemps et doit être renouvelé, mais tu as atteint le nombre maximal d'appareils. Révoque un appareil que tu n'utilises plus, puis rouvre le chat."
 };
 var it_default = {
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Su questo dispositivo manca ancora la tua cronologia precedente. Se revochi ora l’altro dispositivo, potrebbe andare persa.",
@@ -1504,7 +1568,6 @@ var it_default = {
 	Abmelden: "Esci",
 	"Abmelden? Dieses Gerät wird zurückgesetzt: lokale Schlüssel und die entschlüsselte Historie werden gelöscht.": "Uscire? Questo dispositivo verrà reimpostato: le chiavi locali e la cronologia decifrata verranno eliminate.",
 	Abspielen: "Riproduci",
-	"Account wechseln": "Cambia account",
 	Admin: "Admin",
 	"Aktiv auf diesem Gerät.": "Attivo su questo dispositivo.",
 	Aktivitäten: "Attività",
@@ -1534,6 +1597,8 @@ var it_default = {
 	Anruf: "Chiamata",
 	"Anruf abgelehnt": "Chiamata rifiutata",
 	"Anruf nicht möglich: {error}": "Chiamata non possibile: {error}",
+	"Anruf vergrössern": "Ingrandisci chiamata",
+	"Anruf verkleinern": "Riduci chiamata",
 	Antwort: "Risposta",
 	"Antwort verwerfen": "Scarta risposta",
 	Antworten: "Rispondi",
@@ -1589,6 +1654,7 @@ var it_default = {
 	"Bildunterschrift hinzufügen …": "Aggiungi una didascalia …",
 	"Bildunterschrift hinzufügen … (reist verschlüsselt)": "Aggiungi una didascalia … (viaggia crittografata)",
 	Blockieren: "Blocca",
+	"Bluetooth-Headset": "Cuffie Bluetooth",
 	"braucht mindestens {count} Zeichen": "deve avere almeno {count} caratteri",
 	"Chat mit {name} öffnen": "Apri la chat con {name}",
 	"Chat separat öffnen": "Apri la chat separatamente",
@@ -1612,9 +1678,9 @@ var it_default = {
 	"Dein @-Name (a-z, 0-9, . _ -):": "Il tuo nome @ (a-z, 0-9, . _ -):",
 	"Dein Anzeigename:": "Il tuo nome visualizzato:",
 	"Dein ELIZA-Konto gehört nicht zu dieser Organisation. Prüfe die gewählte Organisation.": "Il tuo account ELIZA non appartiene a questa organizzazione. Controlla l'organizzazione scelta.",
-	"Deine ELIZA-Adresse (z. B. muster.myeliza.ch)": "Il tuo indirizzo ELIZA (ad es. muster.myeliza.ch)",
 	"Deine ELIZA-Installation ist gerade nicht erreichbar. Bitte versuche es später nochmal.": "La tua installazione ELIZA al momento non è raggiungibile. Riprova più tardi.",
 	"Deine Nachrichten sind Ende-zu-Ende-verschlüsselt.": "I tuoi messaggi sono crittografati end-to-end.",
+	"Der Chat für dein Team, mit deinem ELIZA-Konto.": "La chat del tuo team, con il tuo account ELIZA.",
 	"Der aktive Tab antwortet nicht. Vermutlich ist es ein unsichtbares Browserfenster (z. B. eine Vorschau des Browsers).": "La scheda attiva non risponde. Probabilmente è una finestra del browser non visibile (ad es. un'anteprima del browser).",
 	"Der aktive Tab ist im Hintergrund (aktiv seit {time}).": "La scheda attiva è in background (attiva dalle {time}).",
 	"Der aktive Tab ist sichtbar (aktiv seit {time}).": "La scheda attiva è visibile (attiva dalle {time}).",
@@ -1686,6 +1752,20 @@ var it_default = {
 	"ELIZA Chat: Export „{title}\" vom {date}": "ELIZA Chat: esportazione «{title}» del {date}",
 	"ELIZA Mobile": "ELIZA Mobile",
 	"ELIZA im Browser": "ELIZA nel browser",
+	Frontkamera: "Fotocamera anteriore",
+	Hörmuschel: "Auricolare",
+	"Kabel-Headset": "Cuffie con filo",
+	"Kamera {number}": "Fotocamera {number}",
+	"Kamera gewechselt: {name}": "Fotocamera cambiata: {name}",
+	"Kamera wählen": "Scegli fotocamera",
+	"Kein Mikrofon verfügbar": "Nessun microfono disponibile",
+	"Keine Kamera verfügbar": "Nessuna fotocamera disponibile",
+	"Keine Tonausgabe verfügbar": "Nessuna uscita audio disponibile",
+	"Laufender Anruf": "Chiamata in corso",
+	Lautsprecher: "Altoparlante",
+	"Mikrofon {number}": "Microfono {number}",
+	"Mikrofon gewechselt: {name}": "Microfono cambiato: {name}",
+	"Mikrofon wählen": "Scegli microfono",
 	"noch nicht im Chat": "non ancora nella chat",
 	"{name} hat den Chat noch nie geöffnet und sieht deine Nachrichten beim ersten Öffnen.": "{name} non ha ancora mai aperto la chat e vedrà i tuoi messaggi alla prima apertura.",
 	"ELIZA-Anmeldung fehlgeschlagen ({error}).": "Accesso con ELIZA non riuscito ({error}).",
@@ -1736,7 +1816,6 @@ var it_default = {
 	"Gesehen von {count} Person": "Visto da {count} persona",
 	"Gesehen von {count} Personen": "Visto da {count} persone",
 	Gestern: "Ieri",
-	"Gib die Adresse deiner ELIZA-Umgebung ein; angemeldet wird wie gewohnt dort.": "Inserisci l'indirizzo del tuo ambiente ELIZA; l'accesso avviene lì come al solito.",
 	Gruppe: "Gruppo",
 	"Gruppe erstellen": "Crea gruppo",
 	"Gruppe gründen": "Nuovo gruppo",
@@ -1878,6 +1957,7 @@ var it_default = {
 	"Recovery-Code eingeben:": "Inserisci il codice di recupero:",
 	"Reisen & Orte": "Viaggi e luoghi",
 	Rückgängig: "Annulla",
+	Rückkamera: "Fotocamera posteriore",
 	Schliessen: "Chiudi",
 	"Schliessen (tilgt das Medium)": "Chiudi (elimina il contenuto)",
 	"Schreibe mit mehreren Personen gemeinsam": "Scrivi insieme a più persone",
@@ -1900,7 +1980,6 @@ var it_default = {
 	Standort: "Posizione",
 	"Standort nicht verfügbar (Berechtigung verweigert?)": "Posizione non disponibile (autorizzazione negata?)",
 	"Starte Live-Standort …": "Avvio della posizione in tempo reale …",
-	"Stattdessen mit Kopplungscode anmelden": "Accedi invece con codice di collegamento",
 	Status: "Stato",
 	"Status gepostet: sichtbar für alle deine Chat-Partner, 24 Stunden": "Stato pubblicato: visibile a tutti i tuoi contatti per 24 ore",
 	"Status-Upload fehlgeschlagen: {status}": "Caricamento dello stato non riuscito: {status}",
@@ -1923,6 +2002,10 @@ var it_default = {
 	"Tippe, um zu posten. 24 Stunden sichtbar.": "Tocca per pubblicare. Visibile per 24 ore.",
 	"Tippen zum Entfernen": "Tocca per rimuovere",
 	tippt: "sta scrivendo",
+	"Ton an": "Audio attivato",
+	"Ton aus": "Audio disattivato",
+	"Tonausgabe {number}": "Uscita audio {number}",
+	"Tonausgabe wählen": "Scegli uscita audio",
 	"Übernehme …": "Presa in carico …",
 	Umfrage: "Sondaggio",
 	"Umfrage braucht Frage + 2 Optionen": "Il sondaggio richiede una domanda + 2 opzioni",
@@ -1931,6 +2014,7 @@ var it_default = {
 	"Ungültiger Recovery-Code (erwartet 64 Hex-Zeichen)": "Codice di recupero non valido (attesi 64 caratteri esadecimali)",
 	Unterhaltung: "Conversazione",
 	"Unterhaltung ist Ende-zu-Ende-verschlüsselt; dieser Export ist eine lokale Klartext-Kopie.": "La conversazione è crittografata end-to-end; questa esportazione è una copia locale in chiaro.",
+	"USB-Audio": "Audio USB",
 	"Verbinde …": "Connessione …",
 	"Verbindung zum Server fehlgeschlagen. Bitte versuche es gleich nochmal.": "Connessione al server non riuscita. Riprova tra poco.",
 	"Verbindung zum Server fehlgeschlagen. Deine Chats auf diesem Gerät bleiben erhalten.": "Connessione al server non riuscita. Le tue chat su questo dispositivo restano disponibili.",
@@ -2118,7 +2202,19 @@ var it_default = {
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "Il bot {name} è abbinato senza una propria chiave, di solito con una versione precedente. Chi l’ha configurato deve aggiornarlo e abbinarlo di nuovo.",
 	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "L’elenco dei membri di questa chat non è stato disponibile per 24 ore. Per questo non si può verificare se i nuovi dispositivi sono confermati. Chiedi agli altri tramite un altro canale se hanno nuovi dispositivi.",
 	"Mehr erfahren": "Scopri di più",
-	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "Questo dispositivo non è confermato e non viene aggiunto alle nuove chat: non riesce a leggere la chiave del tuo account. Aggiorna l’app. Se non basta, contatta la tua amministrazione ELIZA."
+	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats: Es kann den Schlüssel deines Kontos nicht lesen. Aktualisiere die App. Hilft das nicht, wende dich an deine ELIZA-Administration.": "Questo dispositivo non è confermato e non viene aggiunto alle nuove chat: non riesce a leggere la chiave del tuo account. Aggiorna l’app. Se non basta, contatta la tua amministrazione ELIZA.",
+	"Angemeldet als {name}": "Accesso come {name}",
+	"Schlüssel für dieses Gerät": "Chiavi per questo dispositivo",
+	"Chats und Verlauf laden": "Caricamento di chat e cronologia",
+	Anmelden: "Accedi",
+	"ELIZA-Adresse": "Indirizzo ELIZA",
+	"Die Adresse, unter der du ELIZA öffnest.": "L’indirizzo con cui apri ELIZA.",
+	"Gib die ganze Adresse ein, z. B. muster.myeliza.ch.": "Inserisci l’indirizzo completo, ad es. muster.myeliza.ch.",
+	"Mit Kopplungscode anmelden": "Accedi con codice di collegamento",
+	"Angemeldet bei {domain} als": "Accesso su {domain} come",
+	"Dieses Gerät wird eingerichtet": "Configurazione di questo dispositivo",
+	"Gerade sichert ein anderes Gerät. Versuche es in ein paar Minuten nochmals.": "Un altro dispositivo sta eseguendo un backup in questo momento. Riprova tra qualche minuto.",
+	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "Questo dispositivo è rimasto offline troppo a lungo e deve essere rinnovato, ma hai raggiunto il numero massimo di dispositivi. Revoca un dispositivo che non usi più, poi riapri la chat."
 };
 //#endregion
 //#region ../core/src/i18n/i18n.ts
@@ -2213,6 +2309,13 @@ var TenantSuspendedError = class extends ConnectionUnavailableError {
 		this.name = "TenantSuspendedError";
 	}
 };
+/**
+* The same request may succeed later unchanged: the server was unreachable or failed, or the
+* start asks for a retry. A login token stays usable, so the UI keeps it instead of signing out.
+*/
+function isRetryableError(error) {
+	return error instanceof ConnectionUnavailableError || error instanceof ApiError && (error.status === 0 || error.status >= 500);
+}
 var FIELD_LABELS = {
 	handle: msg("Benutzername"),
 	display_name: msg("Anzeigename"),
@@ -2236,7 +2339,7 @@ function translateMessage(text) {
 	return text;
 }
 /** Server-Antwort in eine Meldung übersetzen, die auch Laien verstehen. */
-function describeError(status, payload) {
+function describeError$1(status, payload) {
 	const data = payload ?? {};
 	if (data.errors && typeof data.errors === "object") {
 		const parts = Object.entries(data.errors).filter((entry) => Array.isArray(entry[1])).map(([field, messages]) => `${FIELD_LABELS[field] ? translate(FIELD_LABELS[field]) : field} ${translateMessage(String(messages[0] ?? ""))}`);
@@ -2273,12 +2376,12 @@ async function request(config, method, path, body, token, options = {}) {
 	const controller = options.timeoutMs === void 0 ? void 0 : new AbortController();
 	const timer = controller && setTimeout(() => controller.abort(), options.timeoutMs);
 	try {
-		return await fetchJson(config, method, path, body, token, controller?.signal);
+		return await fetchJson(config, method, path, body, token, controller?.signal, options);
 	} finally {
 		clearTimeout(timer);
 	}
 }
-async function fetchJson(config, method, path, body, token, signal) {
+async function fetchJson(config, method, path, body, token, signal, options) {
 	const unreachable = () => new ApiError(t("Server nicht erreichbar. Prüfe deine Internetverbindung."), 0);
 	let response;
 	try {
@@ -2300,7 +2403,12 @@ async function fetchJson(config, method, path, body, token, signal) {
 		const code = typeof payload?.error === "string" ? payload.error : void 0;
 		if (response.status === 403 && code === "tenant_suspended") throw new TenantSuspendedError();
 		if (response.status === 401 && code === "unauthorized" && token) config.onUnauthorized?.();
-		throw new ApiError(describeError(response.status, payload), response.status, code);
+		throw new ApiError(describeError$1(response.status, payload), response.status, code);
+	}
+	options.onStatus?.(response.status);
+	if (options.onServerTime) {
+		const serverTime = Date.parse(response.headers.get("date") ?? "");
+		if (!Number.isNaN(serverTime)) options.onServerTime(serverTime);
 	}
 	return payload;
 }
@@ -2461,8 +2569,8 @@ function findUsersByElizaUuid(config, token, elizaUuid) {
 function searchUsers(config, token, query) {
 	return request(config, "GET", `/api/v1/users?q=${encodeURIComponent(query)}`, void 0, token);
 }
-function listDevices(config, token) {
-	return request(config, "GET", "/api/v1/devices", void 0, token);
+function listDevices(config, token, options) {
+	return request(config, "GET", "/api/v1/devices", void 0, token, options);
 }
 var TOKEN_CHECK_TIMEOUT_MS = 1e4;
 /**
@@ -2516,14 +2624,18 @@ function registerMedia(config, token, sha256B64, byteSize) {
 function getMediaUrl(config, token, blobId) {
 	return request(config, "GET", `/api/v1/media/${encodeURIComponent(blobId)}`, void 0, token);
 }
-function createBackupSlot(config, token, byteSize) {
-	return request(config, "POST", "/api/v1/backup", { byte_size: byteSize }, token);
+/** With an account device the server requires the vault lease: the backup only becomes current with the vault commit. */
+function createBackupSlot(config, token, byteSize, lease) {
+	return request(config, "POST", "/api/v1/backup", {
+		byte_size: byteSize,
+		...lease === void 0 ? {} : { lease }
+	}, token);
 }
 function getBackupSlot(config, token) {
 	return request(config, "GET", "/api/v1/backup", void 0, token);
 }
-function listConversations(config, token) {
-	return request(config, "GET", "/api/v1/conversations", void 0, token);
+function listConversations(config, token, options) {
+	return request(config, "GET", "/api/v1/conversations", void 0, token, options);
 }
 /**
 * Creates a pairing code (existing device, valid for 5 minutes, single use). `sealedBackupKey`
@@ -2604,6 +2716,91 @@ function joinInvite(config, token, inviteToken) {
 /** Ankündigungsmodus einer Gruppe umschalten (nur Admins). */
 function setAnnouncement(config, token, conversationId, announcement) {
 	return request(config, "PATCH", `/api/v1/conversations/${encodeURIComponent(conversationId)}`, { announcement }, token);
+}
+var ACCOUNT_DEVICE_PATH = "/api/v1/account-device";
+/** The server does not allow account devices yet (switch off). */
+var AccountDevicesDisabledError = class extends ApiError {
+	constructor(status = 403, code = "account_devices_disabled") {
+		super("Account devices are not enabled on this server", status, code);
+		this.name = "AccountDevicesDisabledError";
+	}
+};
+async function nullOn(status, call, code) {
+	try {
+		return await call;
+	} catch (e) {
+		if (e instanceof ApiError && e.status === status && (code === void 0 || e.code === code)) return null;
+		throw e;
+	}
+}
+function getAccountDevice(config, token, options) {
+	return nullOn(404, request(config, "GET", ACCOUNT_DEVICE_PATH, void 0, token, options));
+}
+async function createAccountDevice(config, token, identityKeyB64) {
+	let status = 0;
+	try {
+		const { device_id } = await request(config, "POST", ACCOUNT_DEVICE_PATH, { identity_key: identityKeyB64 }, token, { onStatus: (s) => status = s });
+		return {
+			device_id,
+			created: status === 201
+		};
+	} catch (e) {
+		if (e instanceof ApiError && e.status === 403 && e.code === "account_devices_disabled") throw new AccountDevicesDisabledError();
+		throw e;
+	}
+}
+async function announceAccountDevice(config, token) {
+	await request(config, "POST", `${ACCOUNT_DEVICE_PATH}/announce`, void 0, token);
+}
+function uploadAccountDeviceKeyPackages(config, token, keyPackagesB64, lastResortB64) {
+	return request(config, "POST", `${ACCOUNT_DEVICE_PATH}/key-packages`, {
+		key_packages: keyPackagesB64,
+		...lastResortB64 === void 0 ? {} : { last_resort: lastResortB64 }
+	}, token);
+}
+async function accountDeviceKeyPackageStock(config, token) {
+	const { stock } = await request(config, "GET", `${ACCOUNT_DEVICE_PATH}/key-packages/stock`, void 0, token);
+	return stock;
+}
+function getAccountVault(config, token) {
+	return nullOn(404, request(config, "GET", `${ACCOUNT_DEVICE_PATH}/vault`, void 0, token));
+}
+/** null while another device holds the lease. */
+function acquireVaultLease(config, token) {
+	return nullOn(409, request(config, "POST", `${ACCOUNT_DEVICE_PATH}/vault/lease`, void 0, token), "leased");
+}
+function renewVaultLease(config, token, lease) {
+	return request(config, "POST", `${ACCOUNT_DEVICE_PATH}/vault/lease/renew`, { lease }, token);
+}
+async function releaseVaultLease(config, token, lease) {
+	await request(config, "DELETE", `${ACCOUNT_DEVICE_PATH}/vault/lease`, { lease }, token);
+}
+function beginVaultUpload(config, token, lease, byteSize) {
+	return request(config, "POST", `${ACCOUNT_DEVICE_PATH}/vault/upload`, {
+		lease,
+		byte_size: byteSize
+	}, token);
+}
+/** "stale": another device committed a newer version first. Everything else (lease_invalid, backup_missing, upload_missing, storage_unavailable) throws ApiError with `code`. */
+async function commitVault(config, token, lease, version) {
+	try {
+		await request(config, "POST", `${ACCOUNT_DEVICE_PATH}/vault/commit`, {
+			lease,
+			version
+		}, token);
+		return "committed";
+	} catch (e) {
+		if (e instanceof ApiError && e.status === 409 && e.code === "stale") return "stale";
+		throw e;
+	}
+}
+/** Marks the account device's mailbox as taken over up to `upTo` (conversation id → seq); `version` must be the vault's current version. */
+async function ackAccountDevice(config, token, lease, version, upTo) {
+	await request(config, "POST", `${ACCOUNT_DEVICE_PATH}/delivered`, {
+		lease,
+		version,
+		up_to: upTo
+	}, token);
 }
 //#endregion
 //#region ../../node_modules/phoenix/priv/static/phoenix.mjs
@@ -14535,6 +14732,11 @@ function keyBytesFromCode(recoveryCode) {
 async function importKey(recoveryCode) {
 	return crypto.subtle.importKey("raw", keyBytesFromCode(recoveryCode).slice().buffer, { name: "AES-GCM" }, false, ["encrypt", "decrypt"]);
 }
+var KEY_CHECK_CONTEXT = new TextEncoder().encode("eliza-chat/backup-key-check/v1");
+/** Tells two backup keys apart without revealing either. */
+function backupKeyCheck(recoveryCode) {
+	return sha256$3(new Uint8Array([...KEY_CHECK_CONTEXT, ...keyBytesFromCode(recoveryCode)])).slice(0, 16);
+}
 /** Verschlüsselt Backup-Daten → iv || ciphertext (ein opaker Blob). */
 async function encryptBackup(recoveryCode, plaintext) {
 	const key = await importKey(recoveryCode);
@@ -15035,7 +15237,10 @@ async function encryptMessage(session, text) {
 		}))
 	};
 }
-/** Verarbeitet einen empfangenen Envelope (Applikationsnachricht oder Handshake). */
+/**
+* Verarbeitet einen empfangenen Envelope (Applikationsnachricht oder Handshake). `sender` is the leaf
+* that sent an application message: processPrivateMessage verified the signature against it.
+*/
 async function processEnvelope(session, envelopeB64) {
 	const cs = await impl();
 	const decoded = decodeMlsMessage(fromBase64(envelopeB64), 0)?.[0];
@@ -15043,9 +15248,39 @@ async function processEnvelope(session, envelopeB64) {
 	const result = await processPrivateMessage(session.state, decoded.privateMessage, emptyPskIndex, cs);
 	if (result.kind === "applicationMessage") return {
 		session: { state: result.newState },
-		text: new TextDecoder().decode(result.message)
+		text: new TextDecoder().decode(result.message),
+		sender: await senderLeaf(session.state, decoded.privateMessage, cs)
 	};
 	return { session: { state: result.newState } };
+}
+/** The leaf a processed private message came from, in the tree of the epoch it was sent in. */
+async function senderLeaf(state, message, cs) {
+	const past = message.epoch < state.groupContext.epoch ? state.historicalReceiverData.get(message.epoch) : void 0;
+	const senderData = await decryptSenderData(message, (past ?? state.keySchedule).senderDataSecret, cs);
+	const node = senderData && (past ?? state).ratchetTree[leafToNodeIndex(toLeafIndex(senderData.leafIndex))];
+	if (node?.nodeType !== "leaf") throw new Error("Sender of a processed message is not in its tree");
+	return leafInfo(node.leaf);
+}
+/**
+* Whether a commit belongs to this group state: it decodes, and decrypts and verifies with the keys
+* of the session's current epoch. One that passes this but fails in processEnvelope cannot be
+* applied; one that fails it comes from another group or epoch, or is damaged.
+*/
+async function commitDecryptsInSession(session, envelopeB64) {
+	const cs = await impl();
+	const { state } = session;
+	try {
+		const decoded = decodeMlsMessage(fromBase64(envelopeB64), 0)?.[0];
+		if (!decoded || decoded.wireformat !== "mls_private_message") return false;
+		await unprotectPrivateMessage(state.keySchedule.senderDataSecret, decoded.privateMessage, state.secretTree, state.ratchetTree, state.groupContext, state.clientConfig.keyRetentionConfig, cs);
+		return true;
+	} catch {
+		return false;
+	}
+}
+/** This device was removed from the group by a commit it processed. */
+function removedFromGroup(session) {
+	return session.state.groupActiveState.kind === "removedFromGroup";
 }
 /** Epoche, auf der ein Envelope verschlüsselt ist (steht unverschlüsselt im Rahmen). */
 function envelopeEpoch(envelopeB64) {
@@ -15092,6 +15327,11 @@ function leafInfo(leaf) {
 */
 function groupLeaves(session) {
 	return getGroupMembers(session.state).map(leafInfo);
+}
+/** Index of the leaf with this signature key; ids can repeat in a tree, signature keys cannot. */
+function leafIndexOfKey(session, signaturePublicKeyB64) {
+	const nodeIndex = session.state.ratchetTree.findIndex((node, index) => index % 2 === 0 && node?.nodeType === "leaf" && toBase64(node.leaf.signaturePublicKey) === signaturePublicKeyB64);
+	return nodeIndex === -1 ? void 0 : nodeIndex / 2;
 }
 /** Signature public key (Base64) of this device's own leaf in the group. */
 function ownLeafSignatureKey(session) {
@@ -15239,6 +15479,643 @@ async function ensureAccountKey(port, backupKey, options) {
 		replace: true
 	});
 	return replacement;
+}
+//#endregion
+//#region ../core/src/chat/accountVault.ts
+/** The vault is sealed with another backup key. */
+var VaultClosedError = class extends Error {
+	constructor(message, options) {
+		super(message, options);
+		this.name = "VaultClosedError";
+	}
+};
+/**
+* Not a vault this version can read: cut off, damaged or something else in its place, or written
+* by a newer app with this backup key.
+*/
+var VaultUnreadableError = class extends Error {
+	constructor(message, options) {
+		super(message, options);
+		this.name = "VaultUnreadableError";
+	}
+};
+var VAULT_TAG = "eliza-chat/account-vault/v1\n";
+var VAULT_MAGIC = new TextEncoder().encode("eliza-chat-vault/2");
+var HEADER_BYTES = VAULT_MAGIC.length + 16;
+async function sealVault(backupKey, vault) {
+	const sealed = await encryptBackup(backupKey, new TextEncoder().encode(VAULT_TAG + JSON.stringify(vault)));
+	return new Uint8Array([
+		...VAULT_MAGIC,
+		...backupKeyCheck(backupKey),
+		...sealed
+	]);
+}
+var sameBytes = (a, b) => a.length === b.length && a.every((byte, i) => byte === b[i]);
+var isString = (value) => typeof value === "string";
+var isOptionalNumber = (value) => value === void 0 || typeof value === "number";
+var isOptionalBoolean = (value) => value === void 0 || typeof value === "boolean";
+function isConversationEntry(value) {
+	if (typeof value !== "object" || value === null) return false;
+	const entry = value;
+	return typeof entry.cursor === "number" && isOptionalNumber(entry.skipSince) && isOptionalNumber(entry.skippedAfter) && isOptionalNumber(entry.heldSince) && isOptionalNumber(entry.stoppedSince) && isOptionalNumber(entry.retryAfter) && isOptionalNumber(entry.timer);
+}
+function isAccountVault(value) {
+	if (typeof value !== "object" || value === null) return false;
+	const vault = value;
+	const conversations = vault.conversations;
+	return vault.v === 1 && typeof vault.version === "number" && isString(vault.deviceId) && isString(vault.signingKey) && isString(vault.certB64) && isString(vault.lastResortPublicB64) && Array.isArray(vault.keyPackages) && isOptionalBoolean(vault.backedUp) && typeof conversations === "object" && conversations !== null && !Array.isArray(conversations) && Object.values(conversations).every(isConversationEntry);
+}
+/**
+* `expectedVersion` is the version the server reports; an older vault served by the server is
+* rejected. Throws VaultClosedError when the vault is sealed with another key, VaultUnreadableError
+* for anything else that is not a vault of this version.
+*/
+async function openVault(backupKey, blob, expectedVersion) {
+	if (blob.length <= HEADER_BYTES || !sameBytes(blob.subarray(0, VAULT_MAGIC.length), VAULT_MAGIC)) throw new VaultUnreadableError(`Not an account vault (${blob.length} bytes)`);
+	const keyMatches = sameBytes(blob.subarray(VAULT_MAGIC.length, HEADER_BYTES), backupKeyCheck(backupKey));
+	let plain;
+	try {
+		plain = await decryptBackup(backupKey, blob.slice(HEADER_BYTES));
+	} catch (cause) {
+		if (!keyMatches) throw new VaultClosedError("Vault is sealed with another backup key", { cause });
+		throw new VaultUnreadableError("Vault does not decrypt with its own key: cut off or damaged", { cause });
+	}
+	if (!keyMatches) console.warn("Account vault opens with this backup key, but its key check was changed");
+	const text = new TextDecoder().decode(plain);
+	if (!text.startsWith(VAULT_TAG)) throw new VaultUnreadableError("Not an account vault");
+	let parsed;
+	try {
+		parsed = JSON.parse(text.slice(28));
+	} catch (cause) {
+		throw new VaultUnreadableError("Vault cannot be parsed", { cause });
+	}
+	if (!isAccountVault(parsed)) throw new VaultUnreadableError("Vault has an unsupported or malformed structure");
+	if (parsed.version !== expectedVersion) throw new VaultUnreadableError(`Vault is version ${parsed.version}, expected ${expectedVersion}`);
+	return parsed;
+}
+//#endregion
+//#region ../core/src/chat/accountDevice.ts
+/** An account device still without a vault after this long was left behind by an aborted setup. */
+var BROKEN_ACCOUNT_DEVICE_MS = 10 * 6e4;
+/** Setting: id of the account device this device works for. */
+var ACCOUNT_DEVICE_SETTING = "account_device_id";
+/** Setting: highest vault version this device knows; the server must not serve an older one. */
+var ACCOUNT_VAULT_SEEN_SETTING = "account_vault_seen";
+/** Setting: vault version whose backup this device has merged into its history. */
+var ACCOUNT_VAULT_MERGED_SETTING = "account_vault_merged";
+function abandonedSetup(insertedAt, now) {
+	return now - Date.parse(insertedAt) > BROKEN_ACCOUNT_DEVICE_MS;
+}
+/**
+* "usable" when the served vault opens with this backup key and belongs to `deviceId`. A vault
+* left by an earlier account device counts as missing: the current one never committed its keys.
+* "closed": it is sealed with another backup key; "unreadable": this version cannot read it (cut off
+* or damaged on the way, or a newer app wrote it), which a later try may change.
+*/
+async function vaultState(backupKey, served, deviceId) {
+	if (!served) return "missing";
+	const blob = await downloadVault(served.download_url);
+	let vault;
+	try {
+		vault = await openVault(backupKey, blob, served.version);
+	} catch (error) {
+		if (error instanceof VaultClosedError) {
+			console.warn("Account vault does not open with the backup key of this login:", error);
+			return "closed";
+		}
+		if (error instanceof VaultUnreadableError) {
+			console.warn("Account vault not readable here:", error);
+			return "unreadable";
+		}
+		throw error;
+	}
+	return vault.deviceId === deviceId ? "usable" : "missing";
+}
+/**
+* First vault of a new account device, before it is in any conversation. `identity` is the device
+* identity as stored in the setting `device_identity`; the last of `packages` is the last-resort one.
+*/
+function firstAccountVault(version, deviceId, identity, packages) {
+	return {
+		v: 1,
+		version,
+		deviceId,
+		signingKey: JSON.stringify(identity),
+		certB64: toBase64(encodeDeviceCert(identity.cert)),
+		keyPackages: packages.map(vaultPackageRecord),
+		lastResortPublicB64: packages[packages.length - 1].publicB64,
+		conversations: {}
+	};
+}
+/** A key package of the account device as the vault holds it, with its private parts. */
+function vaultPackageRecord(pkg) {
+	return {
+		publicB64: pkg.publicB64,
+		kind: "stock",
+		...serializePrivatePackage(pkg)
+	};
+}
+async function downloadVault(downloadUrl) {
+	const response = await fetch(downloadUrl);
+	if (!response.ok) throw new Error(`Vault download failed: ${response.status}`);
+	return new Uint8Array(await response.arrayBuffer());
+}
+async function uploadVault(uploadUrl, blob) {
+	const response = await fetch(uploadUrl, {
+		method: "PUT",
+		body: blob.slice().buffer
+	});
+	if (!response.ok) throw new Error(`Vault upload failed: ${response.status}`);
+}
+//#endregion
+//#region ../core/src/chat/accountDeviceProcessing.ts
+/** The envelope types ChatClient.processIncoming decrypts with the group's MLS state. */
+var MLS_MESSAGE_TYPES = /* @__PURE__ */ new Set([
+	"app",
+	"receipt",
+	"control",
+	"mls_commit"
+]);
+var describeError = (error) => error instanceof Error ? `${error.name}: ${error.message}` : String(error);
+/** A skipped envelope is acknowledged with the next commit of the vault: the log is all that stays of it. */
+function logSkip(conversationId, envelope, error) {
+	console.warn(`Account device skipped ${envelope.type} seq ${envelope.seq} in conversation ${conversationId}: ${describeError(error)}`);
+}
+/**
+* Processes the envelopes after the vault cursor with the account device's keys and MLS states.
+* Strictly in seq order and every MLS envelope: ts-mls ratchets at most 200 generations forward
+* (`maximumForwardRatchetSteps`). Until the device joins a conversation its envelopes are ignored
+* and the cursor stays; from the welcome on, the cursor is the seq of the last processed envelope.
+*/
+async function processAsAccountDevice(vault, envelopes, options = {}) {
+	const packages = vault.keyPackages.map((record) => rehydrateKeyPackage(record.publicB64, record));
+	const result = {
+		conversations: { ...vault.conversations },
+		decrypted: [],
+		usedKeyPackages: [],
+		skipped: {},
+		refused: {},
+		failed: {},
+		unappliable: {},
+		groups: {}
+	};
+	for (const [conversationId, list] of Object.entries(envelopes)) {
+		const processed = await processConversation(conversationId, vault.conversations[conversationId] ?? { cursor: 0 }, list, packages, options);
+		result.conversations[conversationId] = processed.entry;
+		result.decrypted.push(...processed.decrypted);
+		result.usedKeyPackages.push(...processed.used.filter((publicB64) => publicB64 !== vault.lastResortPublicB64));
+		if (processed.skipped.length > 0) result.skipped[conversationId] = processed.skipped;
+		if (processed.refused.length > 0) result.refused[conversationId] = processed.refused;
+		if (processed.failure !== void 0) result.failed[conversationId] = processed.failure;
+		if (processed.unappliable !== void 0) result.unappliable[conversationId] = processed.unappliable;
+		if (processed.groups.length > 0) result.groups[conversationId] = processed.groups;
+	}
+	return result;
+}
+async function processConversation(conversationId, stored, envelopes, packages, options) {
+	let session = stored.stateB64 ? deserializeSession(stored.stateB64) : void 0;
+	let cursor = stored.cursor;
+	let changed = false;
+	const decrypted = [];
+	const used = [];
+	const skipped = [];
+	const refused = [];
+	let failure;
+	let unappliable;
+	const groups = [];
+	let fingerprint;
+	const noteLeaves = (current, envelope) => {
+		if (removedFromGroup(current)) return;
+		const next = leafSetFingerprint(current);
+		if (next === fingerprint) return;
+		fingerprint = next;
+		groups.push({
+			...envelope ? { envelope } : {},
+			leaves: groupLeaves(current),
+			ownLeafKeyB64: ownLeafSignatureKey(current)
+		});
+	};
+	if (session) noteLeaves(session);
+	for (const envelope of [...envelopes].sort((a, b) => a.seq - b.seq)) {
+		if (envelope.seq <= cursor) continue;
+		if (envelope.type === "mls_welcome") {
+			let joined;
+			try {
+				joined = await joinFromWelcome(envelope.ciphertext, packages);
+			} catch (error) {
+				if (!(error instanceof WelcomeNotForThisDeviceError)) {
+					skipped.push(envelope.seq);
+					logSkip(conversationId, envelope, error);
+				}
+			}
+			if (joined) {
+				let replace = !session;
+				if (session) try {
+					replace = await options.mayReplaceGroup?.(conversationId, joined, envelope, session) ?? false;
+				} catch (error) {
+					failure = describeError(error);
+					break;
+				}
+				used.push(joined.usedPublicB64);
+				if (replace) {
+					session = joined.session;
+					changed = true;
+					noteLeaves(session, envelope);
+				} else refused.push(envelope.seq);
+			}
+		} else if (session && MLS_MESSAGE_TYPES.has(envelope.type)) {
+			const current = session;
+			try {
+				const next = await processEnvelope(current, envelope.ciphertext);
+				session = next.session;
+				changed = true;
+				if (envelope.type === "mls_commit") noteLeaves(session, envelope);
+				if (next.text !== void 0) decrypted.push({
+					conversationId,
+					envelope,
+					text: next.text
+				});
+			} catch (error) {
+				if (envelope.type === "mls_commit" && await commitDecryptsInSession(current, envelope.ciphertext)) {
+					if (!options.passUnappliable?.(conversationId, envelope.seq)) {
+						failure = describeError(error);
+						unappliable = envelope.seq;
+						break;
+					}
+					console.warn(`Account device passed commit seq ${envelope.seq} in conversation ${conversationId} it cannot apply, its group stays: ${describeError(error)}`);
+				} else {
+					skipped.push(envelope.seq);
+					logSkip(conversationId, envelope, error);
+				}
+			}
+		}
+		if (session) cursor = envelope.seq;
+		if (session && removedFromGroup(session)) session = void 0;
+	}
+	let entry = {
+		...stored,
+		cursor
+	};
+	if (!session) entry = { cursor };
+	else if (changed) entry = {
+		stateB64: serializeSession(session),
+		cursor
+	};
+	return {
+		entry,
+		decrypted,
+		used,
+		skipped,
+		refused,
+		failure,
+		unappliable,
+		groups
+	};
+}
+//#endregion
+//#region ../core/src/chat/dmRefounding.ts
+/**
+* Any device may found a DM or the self conversation again (server: dm_reinit_welcome?). Both can
+* split into two groups and heal the same way; in the self conversation the user's other devices
+* are the other side.
+*/
+function refoundableType(type) {
+	return type === "dm" || type === "self";
+}
+/**
+* Whether a welcome that founds a DM or self conversation again replaces the group a device is
+* already in (ChatClient.dmReinitFromWelcome, and the account device's takeover): a new founding
+* (epoch 1), or a later invitation into one while the device's own group is outdated (`superseded`,
+* or not the epoch before). Its sender must be in the group, and in a DM the other side too:
+* `groupWithoutPeer` decides that, how it treats its own errors is the caller's choice.
+*/
+async function acceptsRefounding(welcome) {
+	if (!refoundableType(welcome.type)) return false;
+	const epoch = sessionEpoch(welcome.joined);
+	const outdated = welcome.superseded || welcome.existing !== void 0 && sessionEpoch(welcome.existing) !== epoch - 1;
+	if (epoch !== 1 && !outdated) return false;
+	if (!groupMembers(welcome.joined).some((member) => member.identity === welcome.founderDeviceId)) return false;
+	if (welcome.type === "self") return true;
+	return !await welcome.groupWithoutPeer(welcome.joined);
+}
+//#endregion
+//#region ../core/src/chat/accountTakeover.ts
+/** The server grants the lease for 300 s. */
+var LEASE_RENEW_MS = 2e5;
+/**
+* Skipped application messages after a commit or welcome the account device could not follow,
+* with nothing readable since: then it more likely lost its own group than met a foreign one.
+*/
+var DESYNC_SKIPPED_MESSAGES = 3;
+var APPLICATION_TYPES = /* @__PURE__ */ new Set([
+	"app",
+	"receipt",
+	"control"
+]);
+/** A conversation the account device is stuck in: a "full" takeover fetches it again after this. */
+var STUCK_RETRY_MS = 1440 * 6e4;
+/**
+* How long a conversation may hold acknowledging back: stopped before a commit the account device
+* cannot apply, or holding after one it could not follow (holdAfter). Without a bound any member
+* could make the server keep every later message of the conversation for good, and retrying changes
+* nothing until a client update processes the commit or the group sends something readable again.
+* A week covers an update cycle with a retry a day (STUCK_RETRY_MS) and stays well below the 30
+* days the server keeps what a normal device has not picked up. Then the commit is passed and the
+* hold ends; the group stays either way, so the server's clock decides only how early it may delete
+* what it holds.
+*/
+var HOLD_LIMIT_MS = 10080 * 6e4;
+/** The server takes at most this many conversations per acknowledgement. */
+var ACK_MAX_CONVERSATIONS = 1e3;
+var overdue = (since, now) => since !== void 0 && now - since >= HOLD_LIMIT_MS;
+/**
+* Takes over for the account device: reads what arrived for it since its vault cursors, with its
+* keys and group states, and stores what this device lacks. "full" then writes backup and vault
+* under the vault lease and acknowledges, after which the server may delete what was taken over;
+* "read" stops after storing. Revoked access and a vault this device must not or cannot use end
+* quietly (warning, no retry).
+*/
+async function takeOverAccountDevice(port, mode) {
+	try {
+		return mode === "full" ? await takeOverUnderLease(port) : await takeOver(port);
+	} catch (error) {
+		const result = quietStop(error);
+		if (result === void 0) throw error;
+		if (error instanceof VaultClosedError) {
+			await port.storage.setSetting(ACCOUNT_DEVICE_SETTING, "");
+			console.warn("Account device forgotten until the next ELIZA login replaces it:", error);
+			return result;
+		}
+		console.warn("Account device not taken over:", error);
+		return result;
+	}
+}
+async function takeOverUnderLease(port) {
+	const lease = await acquireVaultLease(port.config, port.token);
+	if (!lease) return "busy";
+	const renewal = setInterval(() => {
+		renewVaultLease(port.config, port.token, lease.lease).catch((error) => console.warn("Vault lease not renewed:", error));
+	}, LEASE_RENEW_MS);
+	try {
+		return await takeOver(port, lease.lease);
+	} finally {
+		clearInterval(renewal);
+		await releaseVaultLease(port.config, port.token, lease.lease).catch((error) => console.warn("Vault lease not released:", error));
+	}
+}
+/** After a revocation the server answers 401, 404 or 409 lease_invalid. */
+function quietStop(error) {
+	if (error instanceof VaultClosedError || error instanceof VaultUnreadableError) return "none";
+	if (!(error instanceof ApiError)) return void 0;
+	if (error.status === 401 || error.status === 404) return "none";
+	if (error.status === 409 && error.code === "lease_invalid") return "busy";
+}
+async function versionSetting(port, key) {
+	return Number(await port.storage.getSetting(key)) || 0;
+}
+async function takeOver(port, lease) {
+	const served = await getAccountVault(port.config, port.token);
+	if (!served) return "none";
+	const seen = await versionSetting(port, ACCOUNT_VAULT_SEEN_SETTING);
+	if (served.version < seen) {
+		console.warn(`Account vault version ${served.version} refused: this device has seen version ${seen}`);
+		return "none";
+	}
+	const vault = await openVault(port.backupKey, await downloadVault(served.download_url), served.version);
+	await port.storage.setSetting(ACCOUNT_VAULT_SEEN_SETTING, String(served.version));
+	if (served.version > await versionSetting(port, "account_vault_merged")) {
+		await port.mergeBackup(vault.backedUp === true);
+		await port.storage.setSetting(ACCOUNT_VAULT_MERGED_SETTING, String(served.version));
+	}
+	let now = Date.now();
+	const { conversations } = await listConversations(port.config, port.token, { onServerTime: (ms) => now = ms });
+	const taken = await processConversations(port, vault, conversations, now, lease !== void 0);
+	const unreviewed = await port.reviewGroups(taken.groups, vault.deviceId);
+	const unstored = await port.storeMessages(taken.decrypted.filter(({ conversationId, envelope }) => (envelope.type === "app" || envelope.type === "control") && !unreviewed.includes(conversationId)), Object.fromEntries(conversations.map(({ id, type }) => [id, type])), Object.fromEntries(Object.entries(vault.conversations).flatMap(([id, { timer }]) => timer === void 0 ? [] : [[id, timer]])));
+	for (const id of [...unreviewed, ...unstored]) {
+		if (vault.conversations[id] === void 0) delete taken.conversations[id];
+		else taken.conversations[id] = vault.conversations[id];
+		delete taken.usedKeyPackages[id];
+	}
+	return lease === void 0 ? "done" : await commitTakeover(port, lease, vault, taken);
+}
+/**
+* Each conversation on its own: one that fails keeps its vault entry (cursor and state), so it is
+* neither acknowledged past it nor stops the others.
+*/
+async function processConversations(port, vault, listed, now, skipStuck) {
+	const taken = {
+		conversations: { ...vault.conversations },
+		decrypted: [],
+		groups: {},
+		usedKeyPackages: {}
+	};
+	for (const { id, type, last_seq: lastSeq } of listed) {
+		const stored = releaseOverdueHold(vault.conversations[id], id, now);
+		const cursor = stored?.cursor ?? 0;
+		if (lastSeq <= cursor) {
+			if (stored !== vault.conversations[id]) taken.conversations[id] = stored;
+			continue;
+		}
+		if (skipStuck && stored?.retryAfter !== void 0 && now < stored.retryAfter) continue;
+		try {
+			const envelopes = await port.envelopesAfter(id, cursor);
+			const passStop = overdue(stored?.stoppedSince, now);
+			const known = port.conversationType(id);
+			const options = {
+				mayReplaceGroup: (_conversationId, joined, envelope, existing) => acceptsRefounding({
+					type: known ?? (type === "self" ? "group" : type),
+					joined: joined.session,
+					existing,
+					founderDeviceId: envelope.sender_device_id,
+					superseded: false,
+					groupWithoutPeer: (session) => port.groupWithoutPeer(session, vault.deviceId)
+				}),
+				passUnappliable: () => passStop
+			};
+			const result = await processAsAccountDevice({
+				...vault,
+				conversations: stored === void 0 ? {} : { [id]: stored }
+			}, { [id]: envelopes }, options);
+			const { stateB64, cursor: next } = result.conversations[id];
+			const timer = result.decrypted.reduce((current, { envelope, text }) => envelope.type === "control" ? controlTimer(text) ?? current : current, stored?.timer);
+			if (result.failed[id] !== void 0) console.warn(`Account device stopped in conversation ${id} after seq ${next}: ${result.failed[id]}`);
+			const hold = holdAfter(stored, envelopes, result, id, now);
+			if ((hold.skippedAfter ?? 0) >= DESYNC_SKIPPED_MESSAGES) console.warn(`Account device lost conversation ${id} at seq ${hold.skipSince}, its messages from there stay`);
+			const stuck = result.failed[id] !== void 0 || stateB64 === void 0;
+			const unappliable = result.unappliable[id] !== void 0;
+			const stoppedSince = stored?.stoppedSince !== void 0 && stored.cursor === next ? stored.stoppedSince : now;
+			taken.conversations[id] = {
+				...stateB64 === void 0 ? {} : { stateB64 },
+				cursor: next,
+				...hold,
+				...unappliable ? { stoppedSince } : {},
+				...stuck ? { retryAfter: now + STUCK_RETRY_MS } : {},
+				...timer === void 0 ? {} : { timer }
+			};
+			taken.decrypted.push(...result.decrypted);
+			if (result.groups[id]) taken.groups[id] = result.groups[id];
+			taken.usedKeyPackages[id] = result.usedKeyPackages;
+		} catch (error) {
+			console.warn(`Account device skipped conversation ${id} in this takeover:`, error);
+		}
+	}
+	return taken;
+}
+/**
+* A hold (holdAfter) older than HOLD_LIMIT_MS ends: acknowledging goes on from the cursor. The
+* group stays, also when it looks lost: a server can fake that with envelopes that do not decrypt,
+* and without its group the account device would take the next welcome unchecked.
+*/
+function releaseOverdueHold(stored, id, now) {
+	if (stored === void 0 || !overdue(stored.heldSince, now)) return stored;
+	console.warn(`Account device stops holding conversation ${id} from seq ${stored.skipSince}, its group stays`);
+	const { skipSince: _skipSince, skippedAfter: _skippedAfter, heldSince: _heldSince, ...rest } = stored;
+	return rest;
+}
+/**
+* Where acknowledging stops: from the first commit or welcome the account device could not follow
+* on, as long as it reads nothing after it. It may have lost its group (a commit of its own group
+* it missed, a refounding it refused): acknowledging would let the server delete messages it never
+* read. Carried over from earlier runs in the vault entry, for HOLD_LIMIT_MS at most.
+*/
+function holdAfter(stored, envelopes, result, id, now) {
+	const passed = /* @__PURE__ */ new Set([...result.skipped[id] ?? [], ...result.refused[id] ?? []]);
+	const read = new Set(result.decrypted.map(({ envelope }) => envelope.seq));
+	let skipSince = stored?.skipSince;
+	let skippedAfter = stored?.skippedAfter ?? 0;
+	for (const { seq, type } of [...envelopes].sort((a, b) => a.seq - b.seq)) if (read.has(seq)) {
+		skipSince = void 0;
+		skippedAfter = 0;
+	} else if (!passed.has(seq)) continue;
+	else if (type === "mls_commit" || type === "mls_welcome") {
+		if (skipSince === void 0) skipSince = seq;
+	} else if (skipSince !== void 0 && APPLICATION_TYPES.has(type)) skippedAfter++;
+	if (skipSince === void 0) return {};
+	const heldSince = skipSince === stored?.skipSince ? stored.heldSince ?? now : now;
+	return {
+		skipSince,
+		skippedAfter,
+		heldSince
+	};
+}
+async function commitTakeover(port, lease, vault, taken) {
+	const { config, token } = port;
+	const used = new Set(Object.values(taken.usedKeyPackages).flat());
+	const refill = await refillKeyPackages(port, vault);
+	const version = vault.version + 1;
+	const next = {
+		...vault,
+		version,
+		backedUp: true,
+		keyPackages: [...vault.keyPackages.filter((p) => !used.has(p.publicB64)), ...refill.map(vaultPackageRecord)],
+		conversations: taken.conversations
+	};
+	await port.uploadBackup(lease);
+	const blob = await sealVault(port.backupKey, next);
+	const upload = await beginVaultUpload(config, token, lease, blob.length);
+	if (upload.version !== version) throw new Error(`Vault upload is version ${upload.version}, expected ${version}`);
+	await uploadVault(upload.upload_url, blob);
+	if (await commitVault(config, token, lease, version) === "stale") {
+		console.warn(`Account vault version ${version} is stale: another device took over meanwhile`);
+		return "busy";
+	}
+	if (refill.length > 0) await uploadAccountDeviceKeyPackages(config, token, refill.map((p) => p.publicB64), vault.lastResortPublicB64).catch((error) => console.warn("Account device key packages not uploaded:", error));
+	const upTo = {};
+	for (const [id, { cursor, skipSince }] of Object.entries(next.conversations)) {
+		const seq = skipSince === void 0 ? cursor : Math.min(cursor, skipSince - 1);
+		if (seq > 0) upTo[id] = seq;
+	}
+	const acks = Object.entries(upTo);
+	for (let start = 0; start < acks.length; start += ACK_MAX_CONVERSATIONS) await ackAccountDevice(config, token, lease, version, Object.fromEntries(acks.slice(start, start + ACK_MAX_CONVERSATIONS)));
+	await port.storage.setSetting(ACCOUNT_VAULT_MERGED_SETTING, String(version));
+	await port.storage.setSetting(ACCOUNT_VAULT_SEEN_SETTING, String(version));
+	return "done";
+}
+/** New packages, signed with the account device's own key, when the server's stock runs low. */
+async function refillKeyPackages(port, vault) {
+	if (await accountDeviceKeyPackageStock(port.config, port.token) >= 5) return [];
+	const identity = JSON.parse(vault.signingKey);
+	return generateKeyPackages(vault.deviceId, 10, {
+		key: identity,
+		cert: identity.cert
+	});
+}
+/** Their handlers keep the newer state or repeat harmlessly. */
+var REPEATABLE_CONTROLS = /* @__PURE__ */ new Set([
+	"title",
+	"topic_meta",
+	"topics_mode",
+	"group_state",
+	"group_avatar",
+	"avatar",
+	"status",
+	"status_seen",
+	"status_delete",
+	"live_update",
+	"live_end",
+	"action_reply",
+	"backfill"
+]);
+/**
+* They leave a system line at the control's seq; taken over, their handlers set only what is newer
+* than the control that set it on this device (ChatClient.setBySeq).
+*/
+var LINE_CONTROLS = /* @__PURE__ */ new Set([
+	"pin",
+	"unpin",
+	"description",
+	"timer",
+	"announcement"
+]);
+/** They change their target once and mark it with their seq (changedSeq). */
+var MARKED_CONTROLS = /* @__PURE__ */ new Set(["edit", "delete"]);
+/** A second application would toggle or overwrite: only on a message this takeover stored. */
+var TARGET_ONCE_CONTROLS = /* @__PURE__ */ new Set(["reaction", "poll_vote"]);
+/** The disappearing timer a taken-over control sets (seconds, as applyControlPayload reads it). */
+function controlTimer(text) {
+	let control;
+	try {
+		control = JSON.parse(text);
+	} catch {
+		return;
+	}
+	if (typeof control !== "object" || control === null) return void 0;
+	const { kind, seconds } = control;
+	return kind === "timer" && typeof seconds === "number" && seconds >= 0 ? seconds : void 0;
+}
+/**
+* Whether a taken-over app message has run out already. Received live it would have been stamped
+* with its server time plus the timer in effect at its seq (ChatClient.emit), and swept since.
+* System lines never run out.
+*/
+function takenOverRanOut(envelope, text, timer, now) {
+	if (timer <= 0) return false;
+	try {
+		if (JSON.parse(text)?.kind === "system") return false;
+	} catch {}
+	return (Date.parse(envelope.inserted_at) || now) + timer * 1e3 <= now;
+}
+/**
+* Whether a control the account device read is applied on this device. `known`: this device's
+* messages before the takeover by seq; `storedNow`: seqs of the messages the takeover just stored.
+*/
+function appliesTakenOverControl(seq, text, local) {
+	let control;
+	try {
+		control = JSON.parse(text);
+	} catch {
+		return false;
+	}
+	if (typeof control !== "object" || control === null) return false;
+	const { kind, target_seq: target } = control;
+	if (typeof kind !== "string") return false;
+	if (REPEATABLE_CONTROLS.has(kind)) return true;
+	if (LINE_CONTROLS.has(kind)) return !local.known.has(seq);
+	if (typeof target !== "number") return false;
+	if (local.storedNow.has(target)) return MARKED_CONTROLS.has(kind) || TARGET_ONCE_CONTROLS.has(kind);
+	const record = local.known.get(target);
+	return MARKED_CONTROLS.has(kind) && record !== void 0 && (record.changedSeq ?? 0) < seq;
 }
 //#endregion
 //#region ../core/src/chat/deviceTrust.ts
@@ -17621,11 +18498,16 @@ function shouldBackupOnHide(params) {
 /** Ob dieses Gerät den früheren Verlauf hat: "1" ja, "0" wieder offen nach langer Abwesenheit. */
 var BACKUP_MERGED_KEY = "backup_merged";
 var UNREADABLE_SINCE_KEY = "backup_unreadable_since";
+var MISSING_SINCE_KEY = "backup_missing_since";
 var LAST_CATCH_UP_KEY = "last_catch_up_at";
 var UNREADABLE_WAIT_MS = 10080 * 6e4;
 async function markBackupMerged(storage) {
 	await storage.setSetting(BACKUP_MERGED_KEY, "1");
 	await storage.setSetting(UNREADABLE_SINCE_KEY, "");
+	await storage.setSetting(MISSING_SINCE_KEY, "");
+}
+async function markBackupNotMerged(storage) {
+	await storage.setSetting(BACKUP_MERGED_KEY, "0");
 }
 /**
 * Darf dieses Gerät die Sicherung des Kontos überschreiben? Erst, wenn es ihren Inhalt hat.
@@ -17651,6 +18533,15 @@ async function mayReplaceUnreadableBackup(storage, now = Date.now()) {
 	if (!(await storage.getSetting("history_sync_pending") === "1" || await storage.getSetting(SUGGESTED_KEY) === "1")) return true;
 	const since = Number(await storage.getSetting(UNREADABLE_SINCE_KEY) || 0);
 	if (!since) await storage.setSetting(UNREADABLE_SINCE_KEY, String(now));
+	return since > 0 && now - since > UNREADABLE_WAIT_MS;
+}
+/**
+* The account backup an account vault was committed with is missing. A 404 may pass, so it is
+* replaced automatically only as long after it was first found missing as an unreadable one.
+*/
+async function mayReplaceMissingBackup(storage, now = Date.now()) {
+	const since = Number(await storage.getSetting(MISSING_SINCE_KEY) || 0);
+	if (!since) await storage.setSetting(MISSING_SINCE_KEY, String(now));
 	return since > 0 && now - since > UNREADABLE_WAIT_MS;
 }
 //#endregion
@@ -17985,7 +18876,7 @@ function formatDuration(seconds) {
 }
 /** Sprachnachricht/Audio? (rendert als Player statt Datei-Bubble) */
 function isVoiceNote(file) {
-	return file.mime.startsWith("audio/");
+	return typeof file.mime === "string" && file.mime.startsWith("audio/");
 }
 Array.from({ length: 32 }, (_, i) => .3 + .5 * Math.abs(Math.sin(i * 2.7)));
 /**
@@ -20143,6 +21034,26 @@ function closeActionsAt(target, seq) {
 *   Video wird mit jedem weiteren Gegenüber gedrosselt (videoSendLimits).
 *   Grössere Runden bräuchten eine SFU (LiveKit).
 */
+/**
+* Anzeigename eines Mikrofons bzw. einer Kamera. Chrome auf Android liefert
+* feste englische Namen, auch auf einem deutschen Gerät («Speakerphone»,
+* «camera 1, facing front»); die bekannten übersetzen wir, alle anderen
+* (z. B. «Logitech BRIO») bleiben, wie sie sind.
+*/
+/**
+* Chrome auf Android führt die Tonwege eines Anrufs als Mikrofone: Wer
+* «Speakerphone» bzw. «Headset earpiece» als Mikrofon wählt, schaltet auch
+* die Ausgabe auf Lautsprecher bzw. Hörmuschel. null = kein solcher Tonweg.
+*/
+function audioRouteKind(label) {
+	const name = label.trim();
+	if (/^speakerphone$/i.test(name)) return "speaker";
+	if (/^headset earpiece$/i.test(name)) return "earpiece";
+	if (/^bluetooth headset$/i.test(name)) return "bluetooth";
+	if (/^wired headset$/i.test(name)) return "wired";
+	if (/^usb audio$/i.test(name)) return "usb";
+	return null;
+}
 var RING_TIMEOUT_MS = 3e4;
 /**
 * Grenzen für das eigene Video pro Verbindung, je nach Anzahl Gegenüber.
@@ -20167,13 +21078,39 @@ function browserWebRTC() {
 	return {
 		createPeerConnection: (config) => new RTCPeerConnection(config),
 		getUserMedia: (constraints) => navigator.mediaDevices.getUserMedia(constraints),
-		getDisplayMedia: () => navigator.mediaDevices.getDisplayMedia({ video: true }),
-		createMediaStream: (tracks) => new MediaStream(tracks)
+		getDisplayMedia: typeof navigator !== "undefined" && navigator.mediaDevices?.getDisplayMedia ? () => navigator.mediaDevices.getDisplayMedia({ video: true }) : void 0,
+		createMediaStream: (tracks) => new MediaStream(tracks),
+		listDevices: async (kind) => (await navigator.mediaDevices.enumerateDevices()).filter((device) => device.kind === kind).map((device) => ({
+			deviceId: device.deviceId,
+			label: device.label
+		})),
+		onDeviceChange: (listener) => {
+			navigator.mediaDevices.addEventListener("devicechange", listener);
+			return () => navigator.mediaDevices.removeEventListener("devicechange", listener);
+		}
 	};
 }
 var CallManager = class {
 	peers = /* @__PURE__ */ new Map();
+	/**
+	* Geräte, die gerade ihren Bildschirm teilen (Signal «screen»). Bewusst
+	* getrennt von `peers`: Das Signal kann vor dem Offer ankommen, und
+	* createPeer räumt beim Neuaufbau den Peer-Eintrag ab.
+	*/
+	remoteScreens = /* @__PURE__ */ new Set();
 	local = null;
+	/**
+	* Vom Nutzer gewähltes Mikrofon bzw. Kamera, null = Standardgerät. Bleibt
+	* über Anrufe hinweg stehen: Wer einmal die USB-Kamera wählt, will sie auch
+	* beim nächsten Anruf.
+	*/
+	chosen = {
+		audio: null,
+		video: null
+	};
+	/** Gerätewechsel laufen nacheinander (ended und devicechange kommen oft zusammen). */
+	deviceQueue = Promise.resolve();
+	stopDeviceWatch = null;
 	outgoing = false;
 	connectedAt = null;
 	ringTimer = null;
@@ -20311,6 +21248,7 @@ var CallManager = class {
 						video: this.video
 					}
 				});
+				if (this.screenTrack) this.announceScreen(true, fromDeviceId);
 				break;
 			}
 			case "offer": {
@@ -20327,6 +21265,7 @@ var CallManager = class {
 						sdp: answer
 					}
 				});
+				if (this.screenTrack) this.announceScreen(true, fromDeviceId);
 				break;
 			}
 			case "answer": {
@@ -20345,6 +21284,14 @@ var CallManager = class {
 				} catch {}
 				break;
 			}
+			case "screen": {
+				if (!this.inCall || conversationId !== this.conversationId) return;
+				const { active } = signal.data ?? {};
+				if (active) this.remoteScreens.add(fromDeviceId);
+				else this.remoteScreens.delete(fromDeviceId);
+				this.emitPeers();
+				break;
+			}
 			case "full":
 				if (this.state !== "connected" || conversationId !== this.conversationId) return;
 				if (this.peers.size > 0) this.sendSignal(conversationId, {
@@ -20356,6 +21303,7 @@ var CallManager = class {
 				break;
 			case "leave":
 				if (!this.inCall) return;
+				this.remoteScreens.delete(fromDeviceId);
 				this.removePeer(fromDeviceId);
 				if (signal.data?.reason === "full") break;
 				if (this.state === "ringing" && fromDeviceId === this.ringFrom) this.finish("no_answer");
@@ -20396,6 +21344,29 @@ var CallManager = class {
 			durationSec
 		});
 	}
+	/** Ton der Gegenüber aus («Ton aus»): Die empfangenen Tonspuren werden stumm. */
+	speakerMuted = false;
+	/** Schaltet den Ton der Gegenüber aus bzw. wieder an; true = jetzt aus. */
+	toggleSpeaker() {
+		this.speakerMuted = !this.speakerMuted;
+		for (const peer of this.peers.values()) this.applySpeaker(peer.stream);
+		return this.speakerMuted;
+	}
+	applySpeaker(stream) {
+		stream?.getAudioTracks().forEach((track) => track.enabled = !this.speakerMuted);
+	}
+	/** Kann die Plattform den Bildschirm teilen? (Chrome auf Android nicht.) */
+	get canShareScreen() {
+		return !!this.rtc.getDisplayMedia;
+	}
+	/** Ausgabegeräte (Kopfhörer, Lautsprecher, Monitor), wo der Browser sie nennt. */
+	async outputs() {
+		return await this.rtc.listDevices?.("audiooutput") ?? [];
+	}
+	/** Tonwege (Lautsprecher, Hörmuschel, Bluetooth) auf Plattformen, die sie als Mikrofone führen. */
+	async audioRoutes() {
+		return (await this.microphones()).filter((device) => audioRouteKind(device.label) !== null);
+	}
 	toggleMute() {
 		const track = this.local?.getAudioTracks()[0];
 		if (!track) return false;
@@ -20425,6 +21396,7 @@ var CallManager = class {
 		}
 		this.cb.onLocalStream(this.rtc.createMediaStream([track, ...this.local?.getAudioTracks() ?? []]));
 		track.onended = () => this.stopScreenShare();
+		this.announceScreen(true);
 		this.cb.onScreenShare?.(true);
 		return true;
 	}
@@ -20438,25 +21410,188 @@ var CallManager = class {
 			if (sender && camera) sender.replaceTrack(camera);
 		}
 		if (this.local) this.cb.onLocalStream(this.local);
+		this.announceScreen(false);
 		this.cb.onScreenShare?.(false);
+	}
+	/** Sagt den anderen (oder gezielt einem Gerät), ob wir den Bildschirm teilen. */
+	announceScreen(active, to) {
+		if (!this.conversationId) return;
+		this.sendSignal(this.conversationId, {
+			kind: "screen",
+			data: to ? {
+				to,
+				active
+			} : { active }
+		});
 	}
 	async ensureLocalMedia() {
 		if (this.local) return;
 		try {
-			this.local = await this.rtc.getUserMedia({
-				audio: true,
-				video: this.video
-			});
+			this.local = await this.userMedia(this.video);
 		} catch (error) {
 			if (!this.video) throw error;
-			this.local = await this.rtc.getUserMedia({
-				audio: true,
-				video: false
-			});
+			this.local = await this.userMedia(false);
 			this.video = false;
 			this.setState(this.state);
 		}
+		this.watchDevices();
 		this.cb.onLocalStream(this.local);
+	}
+	/**
+	* Constraint fürs gewählte Gerät. exact statt ideal: Chrome behandelt ideal
+	* beim Gerät als blossen Wunsch und bleibt beim Standardgerät.
+	*/
+	constraint(kind) {
+		const id = this.chosen[kind];
+		return id ? { deviceId: { exact: id } } : true;
+	}
+	/**
+	* Medien mit den gewählten Geräten. Fehlt ein gewähltes Gerät (abgesteckt),
+	* gibt es die Standardgeräte statt eines Abbruchs.
+	*/
+	async userMedia(video) {
+		const audio = this.constraint("audio");
+		const camera = video ? this.constraint("video") : false;
+		if (audio === true && (camera === true || camera === false)) return this.rtc.getUserMedia({
+			audio,
+			video: camera
+		});
+		try {
+			return await this.rtc.getUserMedia({
+				audio,
+				video: camera
+			});
+		} catch {
+			return this.rtc.getUserMedia({
+				audio: true,
+				video
+			});
+		}
+	}
+	/** Neue Spur nur für ein Gerät, mit Rückfall aufs Standardgerät. */
+	async freshTrack(kind) {
+		const request = (c) => this.rtc.getUserMedia(kind === "audio" ? {
+			audio: c,
+			video: false
+		} : {
+			audio: false,
+			video: c
+		});
+		const pick = (stream) => (kind === "audio" ? stream.getAudioTracks() : stream.getVideoTracks())[0];
+		const wanted = this.constraint(kind);
+		if (wanted === true) return pick(await request(true));
+		try {
+			return pick(await request(wanted));
+		} catch {
+			return pick(await request(true));
+		}
+	}
+	localTrack(kind) {
+		return (kind === "audio" ? this.local?.getAudioTracks() : this.local?.getVideoTracks())?.[0];
+	}
+	/** Lässt die Plattform Mikrofon und Kamera wählen? (Web ja, Mobile wählt das System.) */
+	get canChooseDevices() {
+		return !!this.rtc.listDevices;
+	}
+	async microphones() {
+		return await this.rtc.listDevices?.("audioinput") ?? [];
+	}
+	async cameras() {
+		return await this.rtc.listDevices?.("videoinput") ?? [];
+	}
+	/** Geräte-ID des Mikrofons, über das der Anruf gerade sendet. */
+	currentMicrophoneId() {
+		return this.localTrack("audio")?.getSettings?.().deviceId ?? null;
+	}
+	/** Geräte-ID der Kamera, die gerade läuft (auch während des Bildschirmteilens). */
+	currentCameraId() {
+		return this.localTrack("video")?.getSettings?.().deviceId ?? null;
+	}
+	/**
+	* Wechselt das Mikrofon im laufenden Anruf. Die Verbindungen bleiben stehen,
+	* nur die Tonspur wird ersetzt (replaceTrack); stumm bleibt stumm.
+	*/
+	async switchMicrophone(deviceId) {
+		await this.switchDevice("audio", deviceId);
+	}
+	/** Wechselt die Kamera im laufenden Anruf; Kamera aus bleibt aus. */
+	async switchCamera(deviceId) {
+		await this.switchDevice("video", deviceId);
+	}
+	async switchDevice(kind, deviceId) {
+		this.chosen[kind] = deviceId;
+		if (!this.local) return;
+		await this.enqueueDevice(() => this.replaceDevice(kind));
+	}
+	enqueueDevice(task) {
+		const run = this.deviceQueue.catch(() => {}).then(task);
+		this.deviceQueue = run;
+		return run;
+	}
+	/**
+	* Ein Gerät fällt weg (Laptop zugeklappt, Headset oder USB-Kamera
+	* abgesteckt): Die Spur endet, der Anruf bliebe stumm bzw. schwarz. Darum
+	* löst das Ende den Wechsel aufs nächste Gerät aus. Gleiches, wenn ein
+	* devicechange zeigt, dass unser Gerät nicht mehr da ist.
+	*/
+	watchDevices() {
+		for (const kind of ["audio", "video"]) {
+			const track = this.localTrack(kind);
+			if (track) track.onended = () => void this.recoverDevice(kind, track);
+		}
+		if (!this.stopDeviceWatch && this.rtc.onDeviceChange) this.stopDeviceWatch = this.rtc.onDeviceChange(() => {
+			this.checkDevice("audio");
+			this.checkDevice("video");
+		});
+	}
+	async checkDevice(kind) {
+		const track = this.localTrack(kind);
+		if (!track) return;
+		if (track.readyState === "ended") return this.recoverDevice(kind, track);
+		const id = track.getSettings?.().deviceId;
+		if (!id) return;
+		const present = kind === "audio" ? await this.microphones() : await this.cameras();
+		if (present.length > 0 && !present.some((device) => device.deviceId === id)) await this.recoverDevice(kind, track);
+	}
+	recoverDevice(kind, lost) {
+		return this.enqueueDevice(async () => {
+			if (!this.inCall || this.localTrack(kind) !== lost) return;
+			try {
+				await this.replaceDevice(kind);
+			} catch {
+				this.cb.onError?.(kind === "audio" ? t("Kein Mikrofon verfügbar") : t("Keine Kamera verfügbar"));
+				return;
+			}
+			const label = this.localTrack(kind)?.label;
+			if (!label) return;
+			if (kind === "audio") this.cb.onMicrophoneChange?.(label);
+			else this.cb.onCameraChange?.(label);
+		});
+	}
+	async replaceDevice(kind) {
+		const local = this.local;
+		if (!local) return;
+		const fresh = await this.freshTrack(kind);
+		if (!fresh) throw new Error(kind === "audio" ? t("Kein Mikrofon verfügbar") : t("Keine Kamera verfügbar"));
+		if (this.local !== local) {
+			fresh.stop();
+			return;
+		}
+		const old = this.localTrack(kind);
+		if (old) {
+			fresh.enabled = old.enabled;
+			old.onended = null;
+			local.removeTrack(old);
+			old.stop();
+		}
+		local.addTrack(fresh);
+		fresh.onended = () => void this.recoverDevice(kind, fresh);
+		if (kind === "video" && this.screenTrack) return;
+		for (const peer of this.peers.values()) {
+			const sender = peer.pc.getSenders().find((s) => s.track?.kind === kind);
+			if (sender) await sender.replaceTrack(fresh).catch(() => {});
+		}
+		if (kind === "video") this.cb.onLocalStream(local);
 	}
 	/** Baut die RTCPeerConnection zu EINEM Gerät des Meshs auf. */
 	async createPeer(deviceId) {
@@ -20481,6 +21616,7 @@ var CallManager = class {
 			const peer = this.peers.get(deviceId);
 			if (peer) {
 				peer.stream = e.streams[0];
+				this.applySpeaker(peer.stream);
 				this.emitPeers();
 			}
 		};
@@ -20528,12 +21664,18 @@ var CallManager = class {
 		this.cb.onPeers([...this.peers.entries()].map(([deviceId, peer]) => ({
 			deviceId,
 			stream: peer.stream,
+			...this.remoteScreens.has(deviceId) ? { screen: true } : {},
 			handle: this.conversationId && this.resolveHandle ? this.resolveHandle(this.conversationId, deviceId) : void 0
 		})));
 	}
 	teardown() {
+		this.speakerMuted = false;
+		this.stopDeviceWatch?.();
+		this.stopDeviceWatch = null;
+		this.local?.getTracks().forEach((track) => track.onended = null);
 		this.screenTrack?.stop();
 		this.screenTrack = null;
+		this.remoteScreens.clear();
 		this.cb.onScreenShare?.(false);
 		this.local?.getTracks().forEach((t) => t.stop());
 		for (const peer of this.peers.values()) peer.pc.close();
@@ -20858,6 +22000,26 @@ async function senderBoxKey(pushHandleKeyB64url) {
 	return new Uint8Array(await crypto.subtle.sign("HMAC", hmacKey, SENDER_KEY_INFO.slice().buffer));
 }
 //#endregion
+//#region ../core/src/chat/setupProgress.ts
+var STEPS = ["device", "chats"];
+/**
+* Forwards each step once and never backwards. A failing callback must not abort the login, so
+* its error is logged instead of thrown.
+*/
+function progressReporter(onProgress) {
+	let last = -1;
+	return (step) => {
+		const index = STEPS.indexOf(step);
+		if (index <= last) return;
+		last = index;
+		try {
+			onProgress?.(step);
+		} catch (error) {
+			console.warn("Setup progress callback failed:", error);
+		}
+	};
+}
+//#endregion
 //#region ../core/src/chat/chatClient.ts
 /** Längstes Warten auf laufende Arbeit, bevor der Socket im Hintergrund trennt. */
 var SUSPEND_MAX_WAIT_MS = 3e4;
@@ -20879,6 +22041,10 @@ var START_CATCH_UP_WAIT_MS = 15e3;
 var CONVERSATION_SYNC_LIMIT_MS = 3e4;
 /** Cursor der noch nicht abgeglichenen Unterhaltungen; übersteht ein Neuladen des Frames. */
 var RESUME_CURSORS_SETTING = "resume_cursors";
+/** ChatClient.passedCommits by conversation, as arrays of seqs. */
+var PASSED_COMMITS_SETTING = "passed_commits";
+/** ChatClient.settingSeqs by conversation. */
+var SETTING_SEQS_SETTING = "setting_seqs";
 var AVATAR_SOURCE_KEY = "avatar_source";
 var ELIZA_AVATAR_PREFIX = "eliza:";
 var ELIZA_AVATAR_ETAG_MAX = 200;
@@ -20934,6 +22100,15 @@ function browserGeolocation() {
 var KEY_PACKAGE_STOCK = 10;
 /** Setting holding this device's fixed identity (DeviceIdentity as JSON). */
 var DEVICE_IDENTITY_SETTING = "device_identity";
+/** Setting: when this device last connected (ms). */
+var LAST_CONNECTED_SETTING = "last_connected_at";
+/** The server deletes what a device has not picked up after 30 days (RetentionWorker). */
+var STALE_DEVICE_MS = 720 * 60 * 6e4;
+/**
+* Setting: a replacement under way, from the new device's registration until its last step.
+* `packages` with their private parts, set before they go up.
+*/
+var REPLACEMENT_SETTING = "device_replacement";
 var REVIEWED_LEAVES_SETTING = "reviewed_leaves";
 var PINNED_ACCOUNT_KEYS_SETTING = "pinned_account_keys";
 var ACKNOWLEDGED_ACCOUNT_KEYS_SETTING = "acknowledged_account_keys";
@@ -21111,6 +22286,14 @@ function accountSlug(tenant, handle) {
 function isRenewalRefused(error) {
 	return isUnauthorizedError(error) || error instanceof ApiError && error.status === 404;
 }
+/** No backup yet, or no connection to fetch it: a later try may get it. */
+function backupMayStillCome(error) {
+	return error instanceof ApiError && error.status === 404 || isRetryableError(error) || error instanceof TypeError;
+}
+/** The account has an account device: the server takes a backup only under its vault lease. */
+function vaultLeaseRequired(error) {
+	return error instanceof ApiError && error.status === 409 && error.code === "vault_lease_required";
+}
 /**
 * Lokales Storage-Profil eines Kontos UNTER dem Basis-Profil der App.
 * Jedes Konto behält so sein eigenes "Gerät" (Schlüssel, Sessions, Historie):
@@ -21197,6 +22380,15 @@ var ChatClient = class ChatClient {
 	deviceHealAttempts = /* @__PURE__ */ new Map();
 	replenishing;
 	deviceIdentityRun;
+	/** The one replacement after missed commits this client tries (replaceAfterGap). */
+	gapReplacementTried = false;
+	/** Each conversation's epoch on the server, from the last catch-up's list (missedCommits). */
+	serverEpochs = /* @__PURE__ */ new Map();
+	/**
+	* Seqs of the commits this device received in a conversation's current group but could not
+	* apply: each raised the server's epoch, not the session's (missedCommits).
+	*/
+	passedCommits = /* @__PURE__ */ new Map();
 	channelJoins = /* @__PURE__ */ new Map();
 	sessionlessSeen = /* @__PURE__ */ new Map();
 	connectionAuthFailed = false;
@@ -21243,6 +22435,8 @@ var ChatClient = class ChatClient {
 	channelRoles = /* @__PURE__ */ new Map();
 	messagesSinceBackup = 0;
 	expireTimers = /* @__PURE__ */ new Map();
+	/** The seq of the control that set each line setting of a conversation here (setBySeq). */
+	settingSeqs = /* @__PURE__ */ new Map();
 	conversationTitles = /* @__PURE__ */ new Map();
 	/** seq der Umbenennung hinter dem Namen (fehlt = 0): die höhere gewinnt. */
 	conversationTitleSeqs = /* @__PURE__ */ new Map();
@@ -21606,6 +22800,8 @@ var ChatClient = class ChatClient {
 	}
 	/** SSO-Login: gleiches Muster, das Token kommt vom OIDC-Callback (ELIZA-Login). */
 	static async bootstrapWithToken(options, params) {
+		const report = progressReporter(params.onProgress);
+		report("device");
 		const base = options.profile ?? "default";
 		const profile = accountProfile(base, params.tenant, params.user.handle);
 		const accountOptions = {
@@ -21613,7 +22809,8 @@ var ChatClient = class ChatClient {
 			profile
 		};
 		const resumed = new ChatClient(accountOptions, base);
-		if (await resumed.resumeWithUserToken(params.tenant, params.user.id, params.token)) {
+		const connected = () => report("chats");
+		if (await resumed.resumeWithUserToken(params.tenant, params.user.id, params.token, params.backupKey, connected)) {
 			await resumed.adoptLoginBackupKey(params.backupKey);
 			await ChatClient.rememberActiveProfile(options, profile, ChatClient.knownAccountMeta(params.tenant, params.user));
 			return resumed;
@@ -21624,7 +22821,7 @@ var ChatClient = class ChatClient {
 				...options,
 				profile: legacy
 			}, base);
-			if (await legacyClient.resumeWithUserToken(params.tenant, params.user.id, params.token)) {
+			if (await legacyClient.resumeWithUserToken(params.tenant, params.user.id, params.token, params.backupKey, connected)) {
 				await legacyClient.adoptLoginBackupKey(params.backupKey);
 				await ChatClient.rememberActiveProfile(options, legacy, ChatClient.knownAccountMeta(params.tenant, params.user));
 				return legacyClient;
@@ -21636,15 +22833,16 @@ var ChatClient = class ChatClient {
 				...options,
 				profile: prior.profile
 			}, base);
-			if (await priorClient.resumeWithUserToken(params.tenant, params.user.id, params.token)) {
+			if (await priorClient.resumeWithUserToken(params.tenant, params.user.id, params.token, params.backupKey, connected)) {
 				await priorClient.adoptLoginBackupKey(params.backupKey);
 				await priorClient.reconcileIdentity(params.user);
 				await ChatClient.rememberActiveProfile(options, prior.profile, ChatClient.knownAccountMeta(params.tenant, params.user));
 				return priorClient;
 			}
 		}
+		params.onFreshDevice?.();
 		const client = new ChatClient(accountOptions, base);
-		await client.startWithToken(params.tenant, params.token, params.user, params.deviceName, params.backupKey);
+		await client.startWithToken(params.tenant, params.token, params.user, params.deviceName, params.backupKey, report);
 		await ChatClient.rememberActiveProfile(options, profile, ChatClient.knownAccountMeta(params.tenant, params.user));
 		return client;
 	}
@@ -21667,7 +22865,7 @@ var ChatClient = class ChatClient {
 		client.deviceId = paired.device.id;
 		client.deviceToken = paired.device_token;
 		const backupKey = await client.openPairedBackupKey(secret, paired.sealed_backup_key);
-		await client.finishFreshDevice(params.tenant, await client.freshLoginIdentity(backupKey, false));
+		await client.finishFreshDevice(params.tenant, (await client.freshLoginIdentity(backupKey, false))?.identity);
 		await adoptSsoBackupKey(client.storage, backupKey);
 		await client.storage.setSetting("history_sync_pending", "1");
 		if (paired.paired_by_device_id) await client.storage.setSetting("history_sync_from", paired.paired_by_device_id);
@@ -21883,19 +23081,19 @@ var ChatClient = class ChatClient {
 		return this.resumeStored(credentials.tenant, stored.userId);
 	}
 	/** Gespeichertes Gerät fortsetzen, wenn es zu Tenant + Nutzer passt. */
-	async resumeStored(tenant, userId) {
+	async resumeStored(tenant, userId, onConnected) {
 		const stored = await this.storage.loadAccount();
 		if (!stored || stored.tenant !== tenant || stored.userId !== userId) return false;
-		return await this.attemptResume() === "resumed";
+		return await this.attemptResume(onConnected) === "resumed";
 	}
 	/**
 	* Fortsetzen mit dem gespeicherten Token. Wirft nur, wenn die Verbindung fehlt:
 	* Ein neues Gerät würde sonst Schlüssel und Verlauf eines gültigen Geräts
 	* vernichten. "local-unusable" heisst, der lokale Zustand ist unlesbar.
 	*/
-	async attemptResume() {
+	async attemptResume(onConnected) {
 		try {
-			return await this.startFromStorage() ? "resumed" : "token-rejected";
+			return await this.startFromStorage(onConnected) ? "resumed" : "token-rejected";
 		} catch (e) {
 			if (e instanceof ConnectionUnavailableError) throw e;
 			return "local-unusable";
@@ -21919,11 +23117,25 @@ var ChatClient = class ChatClient {
 	* - Erneuert: Lehnt die Prüfung das neue Token ab, kann das nur ein Proxy oder
 	*   ein Wettlauf sein, also ebenfalls Wiederholen. Nur ein unlesbarer lokaler
 	*   Zustand führt zu false, sonst hinge der Nutzer dauerhaft fest.
+	* - Too long offline (staleDevice): becomes a new device instead, keeping its history. A failed
+	*   connect of the new device fails the start for a retry, which then resumes the new device.
 	*/
-	async resumeWithUserToken(tenant, userId, userToken) {
+	async resumeWithUserToken(tenant, userId, userToken, backupKey, onConnected) {
+		if ((await this.storage.loadAccount())?.userId === userId) {
+			await this.finishInterruptedReplacement();
+			await this.revokeAfterReplacement(userToken);
+		}
 		const stored = await this.storage.loadAccount();
 		if (!stored || stored.tenant !== tenant || stored.userId !== userId) return false;
-		if (!stored.deviceToken) return this.resumeStored(tenant, userId);
+		if (await this.staleDevice(userToken, stored.deviceId) && await this.replaceDeviceIdentity(userToken, backupKey)) {
+			await adoptSsoBackupKey(this.storage, backupKey);
+			await this.markNotStale();
+			if (!await this.startFromStorage(onConnected)) throw new ConnectionUnavailableError();
+			if (!await this.storage.getSetting("account_device_id")) await this.adoptAccountDevice();
+			await this.readAccountDeviceAfterReplacement();
+			return true;
+		}
+		if (!stored.deviceToken) return this.resumeStored(tenant, userId, onConnected);
 		try {
 			const { device_token } = await renewDeviceToken(this.config, userToken, stored.deviceId, stored.deviceToken);
 			if (typeof device_token !== "string" || !device_token) throw new Error("Antwort ohne gültigen Geräte-Token");
@@ -21936,11 +23148,11 @@ var ChatClient = class ChatClient {
 			});
 		} catch (e) {
 			if (e instanceof TenantSuspendedError) throw e;
-			if (isRenewalRefused(e)) return this.resumeStored(tenant, userId);
-			if (await this.attemptResume() === "resumed") return true;
+			if (isRenewalRefused(e)) return this.resumeStored(tenant, userId, onConnected);
+			if (await this.attemptResume(onConnected) === "resumed") return true;
 			throw new ConnectionUnavailableError(e instanceof ApiError ? e.status : 0);
 		}
-		const outcome = await this.attemptResume();
+		const outcome = await this.attemptResume(onConnected);
 		if (outcome === "token-rejected") throw new ConnectionUnavailableError();
 		return outcome === "resumed";
 	}
@@ -22086,7 +23298,7 @@ var ChatClient = class ChatClient {
 	*/
 	async logout() {
 		const backupCode = await this.storage.getSetting("backup_recovery_code");
-		if (backupCode && this.sessions.size > 0) await this.uploadBackup(backupCode, true).catch(() => {});
+		if (backupCode && this.sessions.size > 0) await this.backUp(backupCode, true).catch((error) => console.warn("Last backup before the logout not written:", error));
 		try {
 			await deleteDevice(this.config, this.deviceToken, this.deviceId);
 		} catch {}
@@ -22269,7 +23481,10 @@ var ChatClient = class ChatClient {
 	/** Abgleich ohne wartenden Aufrufer gescheitert: Ein Auth-Fehler geht an onConnectionAuthFailure. */
 	reportBackgroundCatchUpFailure(error) {
 		console.warn("Abgleich im Hintergrund fehlgeschlagen:", error);
-		if (!isUnauthorizedError(error) || this.connectionAuthFailed) return;
+		if (isUnauthorizedError(error)) this.notifyConnectionAuthFailure();
+	}
+	notifyConnectionAuthFailure() {
+		if (this.connectionAuthFailed) return;
 		this.connectionAuthFailed = true;
 		for (const listener of this.connectionAuthFailureListeners) listener();
 	}
@@ -22552,6 +23767,7 @@ var ChatClient = class ChatClient {
 		if (!session || upTo <= 0) return;
 		const sentKey = topic === void 0 ? conversationId : `${conversationId}:${topic}`;
 		if ([conversationId, sentKey].some((key) => (this.lastReadSent.get(key) ?? 0) >= upTo)) return;
+		this.refuseUncertifiedSelf(conversationId, session);
 		const channel = await this.joinConversationChannel(conversationId);
 		const { session: newSession, envelopeB64 } = await encryptMessage(session, JSON.stringify({
 			...topic === void 0 ? { kind: "read" } : {
@@ -22605,13 +23821,13 @@ var ChatClient = class ChatClient {
 	async createBackup() {
 		const recoveryCode = await this.storage.getSetting("backup_recovery_code") || generateRecoveryCode();
 		await this.storage.setSetting("backup_recovery_code", recoveryCode);
-		await this.uploadBackup(recoveryCode, true);
+		if (!await this.backUp(recoveryCode, true)) throw new ApiError(t("Gerade sichert ein anderes Gerät. Versuche es in ein paar Minuten nochmals."), 409, "leased");
 		return recoveryCode;
 	}
 	/** Testhilfe: erzwingt sofort ein Auto-Backup (statt AUTO_BACKUP_EVERY abzuwarten). */
 	async forceAutoBackupForTest() {
 		const code = await this.storage.getSetting("backup_recovery_code");
-		if (code) await this.uploadBackup(code);
+		if (code) await this.backUp(code);
 	}
 	/**
 	* Bei Tab-hidden / App-in-den-Hintergrund aufrufen: sichert den aktuellen
@@ -22619,28 +23835,208 @@ var ChatClient = class ChatClient {
 	* kamen. So ist auch "einfach zumachen und auf einem neuen Gerät weiter"
 	* lückenlos. Best effort: Fehler dürfen das Schliessen nicht stören.
 	*/
-	async backupOnHide() {
-		const code = await this.storage.getSetting("backup_recovery_code");
-		if (!shouldBackupOnHide({
-			messagesSinceBackup: this.messagesSinceBackup,
-			hasCode: !!code
-		})) {
-			await this.backupQueue.catch(() => {});
-			return;
-		}
-		await this.autoBackup(code);
+	backupOnHide() {
+		return this.trackWork(async () => {
+			const code = await this.storage.getSetting("backup_recovery_code");
+			if (!shouldBackupOnHide({
+				messagesSinceBackup: this.messagesSinceBackup,
+				hasCode: !!code
+			})) {
+				await this.backupQueue.catch(() => {});
+				return;
+			}
+			await this.autoBackup(code);
+		});
 	}
 	/** Best effort. Misslingt es, zählen die Nachrichten weiter als ungesichert. */
 	async autoBackup(code) {
 		const pending = this.messagesSinceBackup;
 		this.messagesSinceBackup = 0;
 		try {
-			await this.uploadBackup(code);
+			if (!await this.backUp(code)) {
+				this.messagesSinceBackup += pending;
+				return;
+			}
 			await this.storage.setSetting("backup_bootstrapped", "1");
 		} catch (error) {
 			this.messagesSinceBackup += pending;
 			console.warn("Sicherung nicht geschrieben:", error);
 		}
+	}
+	/**
+	* Once the account has an account device, the server takes a backup only under the vault lease,
+	* so it goes up with the takeover. Returns the backup that is current now; undefined while
+	* another device holds the lease, then nothing was written.
+	*/
+	async backUp(code, final = false) {
+		const { result, backup } = await this.queueAccountTakeover("full", final);
+		if (result !== "none") return backup;
+		try {
+			return await this.uploadBackup(code, final);
+		} catch (error) {
+			if (!vaultLeaseRequired(error) || !await this.adoptAccountDevice()) throw error;
+			const retry = await this.queueAccountTakeover("full", final);
+			if (retry.result === "none") throw error;
+			return retry.backup;
+		}
+	}
+	/**
+	* Restored at the app start or paired, a device never runs the ELIZA login that remembers the
+	* account device. It looks for one when the server wants its backup under the vault lease, or
+	* after it was replaced for one. True if it serves one from now on.
+	*/
+	async adoptAccountDevice() {
+		const backupKey = await this.storedSsoBackupKey();
+		if (!backupKey || this.botSigningKeyB64) return false;
+		try {
+			const existing = await getAccountDevice(this.config, this.deviceToken);
+			return !!existing && await this.rememberAccountDevice(backupKey, existing.device_id) === "usable";
+		} catch (error) {
+			console.warn("Account device not looked up:", error);
+			return false;
+		}
+	}
+	/**
+	* Whether the account has an account device this device does not know of yet (switched on while
+	* it was away). `token` may be the login's user token: the device token of a device offline for
+	* weeks has expired, and only reading this works with a user token.
+	*/
+	async accountDeviceExists(token) {
+		try {
+			return !!await getAccountDevice(this.config, token);
+		} catch (error) {
+			console.warn("Account device not looked up, the device is not replaced:", error);
+			return false;
+		}
+	}
+	/** Remembers the account device if its vault opens with `backupKey` and is its own. */
+	async rememberAccountDevice(backupKey, deviceId) {
+		const state = await vaultState(backupKey, await getAccountVault(this.config, this.deviceToken), deviceId);
+		if (state === "usable") await this.storage.setSetting(ACCOUNT_DEVICE_SETTING, deviceId);
+		return state;
+	}
+	/**
+	* Takes over for the account device (accountTakeover.ts): stores the messages it holds that this
+	* device lacks; "full" also writes backup and vault under the vault lease and acknowledges them.
+	*/
+	async takeOverAccountDevice(mode) {
+		return (await this.queueAccountTakeover(mode)).result;
+	}
+	/**
+	* Queued behind the other backup work: all of it reads or writes the account's one backup.
+	* suspendConnection() waits for it, because it fetches the envelopes over the socket. `final` as
+	* in uploadBackup: the person wants this backup, it replaces one that is unreadable or missing.
+	*/
+	queueAccountTakeover(mode, final = false) {
+		const run = this.trackWork(() => this.backupQueue.catch(() => {}).then(() => this.runAccountTakeover(mode, final)));
+		this.backupQueue = run.catch(() => {});
+		return run;
+	}
+	/** `backup`: after a committed "full" run, the backup it uploaded under the lease. */
+	async runAccountTakeover(mode, final) {
+		if (!await this.storage.getSetting("account_device_id")) return { result: "none" };
+		const backupKey = await this.storedSsoBackupKey();
+		if (!backupKey) return { result: "none" };
+		let backup;
+		const result = await takeOverAccountDevice({
+			config: this.config,
+			token: this.deviceToken,
+			storage: this.storage,
+			backupKey,
+			mergeBackup: (required) => this.mergeServerBackup(backupKey, final, "gap", required),
+			uploadBackup: async (lease) => {
+				backup = await this.doUploadBackup(backupKey, lease);
+			},
+			envelopesAfter: (conversationId, cursor) => this.envelopesAfter(conversationId, cursor),
+			groupWithoutPeer: (session, accountDeviceId) => this.groupWithoutPeer(session, [accountDeviceId]),
+			conversationType: (conversationId) => {
+				const type = this.conversationType(conversationId);
+				return type === "self" && conversationId !== this.selfConversationAnchor ? "group" : type;
+			},
+			reviewGroups: (groups, accountDeviceId) => this.reviewTakenOverGroups(groups, accountDeviceId),
+			storeMessages: (messages, types, timers) => this.storeTakenOver(messages, types, timers)
+		}, mode);
+		return result === "done" ? {
+			result,
+			backup
+		} : { result };
+	}
+	/**
+	* App messages and controls the account device read: stored and applied like history, without
+	* notification. Messages only where this device lacks them, controls as appliesTakenOverControl
+	* decides. What was cleared or deleted here stays away, as with a merged backup. A conversation
+	* this device does not know yet gets its type: it shows up and goes into the backup. Returns the
+	* conversations whose messages it could not all store; the others go on.
+	*/
+	async storeTakenOver(messages, types, timers) {
+		const cleared = {
+			...await this.clearedHistory(),
+			...this.deletedConversations()
+		};
+		const byConversation = /* @__PURE__ */ new Map();
+		for (const message of messages) {
+			const list = byConversation.get(message.conversationId) ?? [];
+			list.push(message);
+			byConversation.set(message.conversationId, list);
+		}
+		let applied = 0;
+		const unstored = [];
+		const left = new Set(await this.leftConversations());
+		for (const [conversationId, list] of byConversation) {
+			if (left.has(conversationId)) {
+				unstored.push(conversationId);
+				continue;
+			}
+			const stored = this.enqueue(conversationId, async () => {
+				const known = new Map((await this.storage.loadMessages(conversationId)).map((record) => [record.seq, record]));
+				const storedNow = /* @__PURE__ */ new Set();
+				let controls = 0;
+				let timer = timers[conversationId] ?? this.expireTimers.get(conversationId) ?? 0;
+				for (const { envelope, text } of [...list].sort((a, b) => a.envelope.seq - b.envelope.seq)) {
+					const app = envelope.type === "app";
+					if (!app) timer = controlTimer(text) ?? timer;
+					if (envelope.seq <= (cleared[conversationId] ?? 0)) continue;
+					if (app ? known.has(envelope.seq) : !appliesTakenOverControl(envelope.seq, text, {
+						known,
+						storedNow
+					})) continue;
+					if (app && takenOverRanOut(envelope, text, timer, Date.now())) continue;
+					const type = types[conversationId];
+					if (type && !this.convTypes.has(conversationId)) {
+						this.convTypes.set(conversationId, type);
+						await this.persistConvTypes();
+					}
+					if (app) {
+						let read;
+						try {
+							read = this.readAppPayload(conversationId, envelope, text);
+						} catch (error) {
+							console.warn(`Taken-over message seq ${envelope.seq} in ${conversationId} not readable, skipped:`, error);
+							continue;
+						}
+						await this.applyAppPayload(conversationId, envelope, read, {
+							silent: true,
+							expireTimer: timer
+						});
+						storedNow.add(envelope.seq);
+						continue;
+					}
+					await this.applyControlPayload(conversationId, envelope, text, { silent: true }).then(() => controls++, (error) => console.warn(`Taken-over control seq ${envelope.seq} in ${conversationId} not applied:`, error));
+				}
+				return storedNow.size + controls;
+			});
+			try {
+				applied += await stored;
+			} catch (error) {
+				console.warn(`Taken-over messages of ${conversationId} not stored:`, error);
+				unstored.push(conversationId);
+			}
+		}
+		if (applied > 0) for (const listener of this.historySyncListeners) listener({
+			imported: applied,
+			source: "gap"
+		});
+		return unstored;
 	}
 	/** Serialisiert Backup-Uploads auf den EINEN Konto-Slot. */
 	backupQueue = Promise.resolve();
@@ -22665,13 +24061,29 @@ var ChatClient = class ChatClient {
 	/** Wirft, solange dieses Gerät die Sicherung des Kontos nicht überschreiben darf. */
 	async ensureBackupMerged(code, final = false) {
 		if (await backupMerged(this.storage)) return;
+		await this.mergeServerBackup(code, final);
+	}
+	/**
+	* Merges the account's backup into the local history; throws while an unreadable one may not be
+	* replaced. `source`: what the history listeners are told.
+	*/
+	/**
+	* `required`: the account has a backup (account vault). Missing, it is replaced by a `final`
+	* backup, or a week after it was first found missing; until then this throws.
+	*/
+	async mergeServerBackup(code, final = false, source = "backup", required = false) {
 		const blob = await this.downloadBackup();
+		if (!blob && required) {
+			if (!final && !await mayReplaceMissingBackup(this.storage)) throw new Error("Account backup missing, although the account vault was committed with one");
+			console.warn("Account backup missing although the account vault was committed with one, the next backup replaces it");
+		}
 		if (blob) {
 			let bundle;
 			try {
 				bundle = parseHistoryBundle(new TextDecoder().decode(await decryptBackup(code, blob)));
 			} catch (error) {
 				if (!final && !await mayReplaceUnreadableBackup(this.storage)) throw error;
+				console.warn("Backup not readable with this device's key, the next backup replaces it:", error);
 				await markBackupMerged(this.storage);
 				return;
 			}
@@ -22681,7 +24093,7 @@ var ChatClient = class ChatClient {
 			await this.storage.setSetting("history_sync_from", "");
 			if (imported > 0) for (const listener of this.historySyncListeners) listener({
 				imported,
-				source: "backup"
+				source
 			});
 		}
 		await markBackupMerged(this.storage);
@@ -22733,10 +24145,11 @@ var ChatClient = class ChatClient {
 			throw error;
 		}
 	}
-	async doUploadBackup(recoveryCode) {
+	/** `lease`: the vault lease, then the backup becomes current only with the vault commit. */
+	async doUploadBackup(recoveryCode, lease) {
 		const bundle = await this.buildHistoryBundle();
 		const blob = await encryptBackup(recoveryCode, new TextEncoder().encode(JSON.stringify(bundle)));
-		const { upload_url } = await createBackupSlot(this.config, this.deviceToken, blob.length);
+		const { upload_url } = await createBackupSlot(this.config, this.deviceToken, blob.length, lease);
 		const response = await fetch(upload_url, {
 			method: "PUT",
 			body: blob.slice().buffer
@@ -23309,12 +24722,18 @@ var ChatClient = class ChatClient {
 		if (this.sessions.has(conversationId)) {
 			const { devices } = await listDevices(this.config, this.deviceToken);
 			const deviceIds = devices.filter((d) => !d.revoked).map((d) => d.id);
+			if (!this.botSigningKeyB64) {
+				const current = await getAccountDevice(this.config, this.deviceToken).then((device) => device?.device_id, (error) => console.warn("Account device not asked for before leaving:", error));
+				const remembered = await this.storage.getSetting(ACCOUNT_DEVICE_SETTING);
+				for (const id of [current, remembered]) if (id && !deviceIds.includes(id)) deviceIds.push(id);
+			}
 			await this.sendPayload(conversationId, {
 				kind: "system",
 				event: "left",
 				sender: this.user.handle,
 				device_ids: deviceIds
 			});
+			await this.removeOwnLeaves(conversationId, deviceIds).catch((error) => console.warn("Own devices not removed before leaving, the others remove the certified ones:", error));
 		}
 		await leaveConversation(this.config, this.deviceToken, conversationId);
 		await this.forgetConversation(conversationId);
@@ -23336,6 +24755,7 @@ var ChatClient = class ChatClient {
 		this.topicsAnswers.forget(conversationId);
 		if (this.pendingAvatars.delete(`group:${conversationId}`)) await this.persistPendingAvatars();
 		await this.clearSuperseded(conversationId);
+		await this.clearPassedCommits(conversationId);
 		if (this.groupAvatars.delete(conversationId)) await this.persistAvatars();
 		await this.storage.deleteSession(conversationId);
 		await this.markLeft(conversationId);
@@ -23354,6 +24774,11 @@ var ChatClient = class ChatClient {
 	async markLeft(conversationId) {
 		const current = new Set(await this.leftConversations());
 		current.add(conversationId);
+		await this.storage.setSetting("left_conversations", JSON.stringify([...current]));
+	}
+	async markRejoined(conversationId) {
+		const current = new Set(await this.leftConversations());
+		if (!current.delete(conversationId)) return;
 		await this.storage.setSetting("left_conversations", JSON.stringify([...current]));
 	}
 	/** Feuert, wenn ein anderes eigenes Gerät die Gruppe verlassen hat. */
@@ -23746,6 +25171,7 @@ var ChatClient = class ChatClient {
 		return this.enqueue(conversationId, async () => {
 			const session = this.sessions.get(conversationId);
 			if (!session) throw new Error("Konversation nicht initialisiert");
+			this.refuseUncertifiedSelf(conversationId, session);
 			const channel = await this.joinConversationChannel(conversationId);
 			const push_preview = opts?.sealPreview ? await this.sealPushPreviewWith(session, opts.sealPreview) : void 0;
 			const { session: newSession, envelopeB64 } = await encryptMessage(session, JSON.stringify(payload));
@@ -23766,7 +25192,7 @@ var ChatClient = class ChatClient {
 	}
 	/** Typ der Konversation ("dm" | "group" | "channel"), soweit lokal bekannt. */
 	conversationType(conversationId) {
-		return this.convTypes.get(conversationId);
+		return conversationId === this.selfConversationAnchor ? "self" : this.convTypes.get(conversationId);
 	}
 	/** Handle des DM-Gegenübers (nur für DMs bekannt). */
 	dmPeerHandle(conversationId) {
@@ -23794,7 +25220,7 @@ var ChatClient = class ChatClient {
 		});
 		await this.applyTitle(conversationId, seq, title, this.user.handle, this.deviceId, true);
 	}
-	async applyTitle(conversationId, seq, title, sender, senderDeviceId, own, ts = Date.now()) {
+	async applyTitle(conversationId, seq, title, sender, senderDeviceId, own, ts = Date.now(), silent = false) {
 		await this.storeTitle(conversationId, title, seq);
 		const who = sender ?? t("Ein Mitglied");
 		await this.emit({
@@ -23811,7 +25237,7 @@ var ChatClient = class ChatClient {
 			own,
 			ts,
 			system: true
-		});
+		}, void 0, { silent });
 	}
 	/**
 	* Speichert den Namen, wenn er gilt: noch keiner bekannt oder höhere seq als
@@ -23982,7 +25408,7 @@ var ChatClient = class ChatClient {
 		return true;
 	}
 	/** Hinweis im Verlauf; ohne Zeile, wenn der Chat lokal bekannt keine Gruppe ist. */
-	async emitTopicsModeLine(conversationId, mode, sender, senderDeviceId, insertedAt, own = false) {
+	async emitTopicsModeLine(conversationId, mode, sender, senderDeviceId, insertedAt, own = false, silent = false) {
 		const type = this.convTypes.get(conversationId);
 		if (type !== void 0 && type !== "group") return;
 		const who = sender ?? t("Ein Mitglied");
@@ -23994,7 +25420,7 @@ var ChatClient = class ChatClient {
 			own,
 			ts: insertedAt && Date.parse(insertedAt) || Date.now(),
 			system: true
-		});
+		}, void 0, { silent });
 	}
 	/** Stand fürs Setting und fürs History-Bundle (verlassene Konversationen weg). */
 	topicsModesSnapshot(exclude = /* @__PURE__ */ new Set()) {
@@ -24148,10 +25574,11 @@ var ChatClient = class ChatClient {
 		});
 		await this.applyDescription(conversationId, seq, description, this.user.handle, this.deviceId, true);
 	}
-	async applyDescription(conversationId, seq, description, sender, senderDeviceId, own, ts = Date.now()) {
-		this.conversationDescriptions.set(conversationId, description);
-		await this.storage.setSetting("conversation_descriptions", JSON.stringify(Object.fromEntries(this.conversationDescriptions)));
-		for (const listener of this.descriptionListeners) listener(conversationId, description);
+	async applyDescription(conversationId, seq, description, sender, senderDeviceId, own, ts = Date.now(), silent = false) {
+		if (await this.setBySeq(conversationId, "description", seq, silent, async () => {
+			this.conversationDescriptions.set(conversationId, description);
+			await this.storage.setSetting("conversation_descriptions", JSON.stringify(Object.fromEntries(this.conversationDescriptions)));
+		})) for (const listener of this.descriptionListeners) listener(conversationId, description);
 		const who = sender ?? t("Ein Mitglied");
 		await this.emit({
 			conversationId,
@@ -24161,7 +25588,7 @@ var ChatClient = class ChatClient {
 			own,
 			ts,
 			system: true
-		});
+		}, void 0, { silent });
 	}
 	async loadConversationDescriptions() {
 		const raw = await this.storage.getSetting("conversation_descriptions");
@@ -24189,11 +25616,12 @@ var ChatClient = class ChatClient {
 		});
 		await this.applyPin(conversationId, seq, targetSeq, this.user.handle, this.deviceId, true);
 	}
-	async applyPin(conversationId, seq, targetSeq, sender, senderDeviceId, own, ts = Date.now()) {
-		if (targetSeq === null) this.pinnedMessages.delete(conversationId);
-		else this.pinnedMessages.set(conversationId, targetSeq);
-		await this.storage.setSetting("pinned_messages", JSON.stringify(Object.fromEntries(this.pinnedMessages)));
-		for (const listener of this.pinListeners) listener(conversationId, targetSeq);
+	async applyPin(conversationId, seq, targetSeq, sender, senderDeviceId, own, ts = Date.now(), silent = false) {
+		if (await this.setBySeq(conversationId, "pin", seq, silent, async () => {
+			if (targetSeq === null) this.pinnedMessages.delete(conversationId);
+			else this.pinnedMessages.set(conversationId, targetSeq);
+			await this.storage.setSetting("pinned_messages", JSON.stringify(Object.fromEntries(this.pinnedMessages)));
+		})) for (const listener of this.pinListeners) listener(conversationId, targetSeq);
 		const who = sender ?? t("Ein Mitglied");
 		await this.emit({
 			conversationId,
@@ -24203,7 +25631,7 @@ var ChatClient = class ChatClient {
 			own,
 			ts,
 			system: true
-		});
+		}, void 0, { silent });
 	}
 	async loadPinnedMessages() {
 		const raw = await this.storage.getSetting("pinned_messages");
@@ -24226,8 +25654,10 @@ var ChatClient = class ChatClient {
 		});
 		await this.applyAnnouncement(conversationId, seq, on, this.user.handle, this.deviceId, true);
 	}
-	async applyAnnouncement(conversationId, seq, on, sender, senderDeviceId, own, ts = Date.now()) {
-		this.announcements.set(conversationId, on);
+	async applyAnnouncement(conversationId, seq, on, sender, senderDeviceId, own, ts = Date.now(), silent = false) {
+		await this.setBySeq(conversationId, "announcement", seq, silent, async () => {
+			this.announcements.set(conversationId, on);
+		});
 		const who = sender ?? t("Ein Admin");
 		await this.emit({
 			conversationId,
@@ -24237,7 +25667,7 @@ var ChatClient = class ChatClient {
 			own,
 			ts,
 			system: true
-		});
+		}, void 0, { silent });
 	}
 	readReceiptsEnabled() {
 		return this.readReceipts;
@@ -24275,7 +25705,10 @@ var ChatClient = class ChatClient {
 		} catch {}
 	}
 	stateListeners = [];
-	selfConversationId;
+	/** A sync message or self welcome came while the anchor could not be asked for (selfAnchor). */
+	selfSyncMissed = false;
+	/** Removal of leaves the account no longer has from the self conversation, under way. */
+	selfPrune;
 	/** Noch nicht gesendete Schlüssel, gespeichert: Die App kann jederzeit zugehen. */
 	unsentState = /* @__PURE__ */ new Set();
 	stateFlushTimer = null;
@@ -24386,7 +25819,7 @@ var ChatClient = class ChatClient {
 	}
 	async sendUnsentState() {
 		while (this.unsentState.size > 0 && !this.disposed) {
-			const selfId = this.selfConversationId;
+			const selfId = this.selfConversationAnchor;
 			if (!selfId || !this.sessions.has(selfId)) return;
 			const keys = [...this.unsentState].slice(0, 200);
 			const sent = new Map(keys.map((key) => [key, this.appState.get(key)]));
@@ -24413,6 +25846,30 @@ var ChatClient = class ChatClient {
 		await this.resendAppState();
 		await this.sendControl(conversationId, { kind: "state_request" });
 	}
+	/** Pins the self conversation once; a later answer of the server does not move it. */
+	async anchorSelfConversation(conversationId) {
+		if (this.selfConversationAnchor !== void 0) return;
+		this.selfConversationAnchor = conversationId;
+		await this.storage.setSetting(SELF_CONVERSATION_ANCHOR_SETTING, conversationId);
+		const deferred = this.pendingTrustReviews.get(conversationId);
+		if (deferred) this.scheduleTrustReview(conversationId, deferred.seq, Date.now());
+	}
+	/**
+	* The self conversation is the anchored one, never a chat the server lists as "self": the server
+	* could call a group of its own that, and its devices would pass as own ones. Without an anchor
+	* yet (a new device before ensureSelfConversation) it asks the server once and pins the answer.
+	*/
+	async selfAnchor() {
+		if (this.selfConversationAnchor !== void 0 || this.botSigningKeyB64) return this.selfConversationAnchor;
+		try {
+			const { conversation } = await createSelfConversation(this.config, this.deviceToken);
+			await this.anchorSelfConversation(conversation.id);
+		} catch (error) {
+			this.selfSyncMissed = true;
+			console.warn("Self conversation not anchored yet, its sync message is dropped:", error);
+		}
+		return this.selfConversationAnchor;
+	}
 	/**
 	* Stellt die Self-Konversation sicher: der E2EE-Kanal zwischen den eigenen
 	* Geräten (App-State-Sync + History-Sync). Serverseitig idempotent
@@ -24426,17 +25883,18 @@ var ChatClient = class ChatClient {
 	async ensureSelfConversation() {
 		if (this.botSigningKeyB64) return;
 		const { conversation } = await createSelfConversation(this.config, this.deviceToken);
-		if (this.selfConversationAnchor === void 0) {
-			this.selfConversationAnchor = conversation.id;
-			await this.storage.setSetting(SELF_CONVERSATION_ANCHOR_SETTING, conversation.id);
-			const deferred = this.pendingTrustReviews.get(conversation.id);
-			if (deferred) this.scheduleTrustReview(conversation.id, deferred.seq, Date.now());
+		await this.anchorSelfConversation(conversation.id);
+		if (conversation.id !== this.selfConversationAnchor) console.error("Server answered another self conversation than the anchored one, ignored:", conversation.id);
+		else {
+			this.convTypes.set(conversation.id, "self");
+			this.persistConvTypes();
+			if (!this.sessions.has(conversation.id)) if (conversation.last_seq === 0) await this.foundMlsGroup(conversation.id, [], conversation.mls_epoch);
+			else this.scheduleOrphanedDm(conversation.id, this.user.handle);
+			else if (this.selfSyncMissed) {
+				this.selfSyncMissed = false;
+				this.exchangeAppState(conversation.id).catch((error) => console.warn("Abgleich mit den eigenen Geräten nicht angefordert:", error));
+			}
 		}
-		this.selfConversationId = conversation.id;
-		this.convTypes.set(conversation.id, "self");
-		this.persistConvTypes();
-		if (!this.sessions.has(conversation.id)) if (conversation.last_seq === 0) await this.foundMlsGroup(conversation.id, [], conversation.mls_epoch);
-		else this.scheduleOrphanedDm(conversation.id, this.user.handle);
 		await this.flushStateUpdates();
 	}
 	historySyncListeners = [];
@@ -24468,7 +25926,7 @@ var ChatClient = class ChatClient {
 	*/
 	async startHistorySync() {
 		if (await this.storage.getSetting("history_sync_pending") !== "1") return;
-		const selfId = this.selfConversationId;
+		const selfId = this.selfConversationAnchor;
 		if (!selfId || !this.sessions.has(selfId)) return;
 		if (Date.now() - this.lastHistoryRequestAt < 6e4) return;
 		this.lastHistoryRequestAt = Date.now();
@@ -24496,7 +25954,9 @@ var ChatClient = class ChatClient {
 			code = generateRecoveryCode();
 			await this.storage.setSetting("backup_recovery_code", code);
 		}
-		const { sha256B64, byteSize } = await this.uploadBackup(code);
+		const backup = await this.backUp(code);
+		if (!backup) return;
+		const { sha256B64, byteSize } = backup;
 		await this.sendControl(selfConversationId, {
 			kind: "history_offer",
 			code,
@@ -24537,7 +25997,7 @@ var ChatClient = class ChatClient {
 		await this.storage.setSetting("history_sync_from", "");
 		if (adoption.reencryptAfterImport) {
 			const ssoCode = await this.storage.getSetting("backup_recovery_code");
-			if (ssoCode) this.uploadBackup(ssoCode).catch(() => {});
+			if (ssoCode) this.backUp(ssoCode).catch((error) => console.warn("Backup not sealed again with the SSO key:", error));
 		}
 		for (const listener of this.historySyncListeners) listener({
 			imported,
@@ -24559,7 +26019,7 @@ var ChatClient = class ChatClient {
 	}
 	/** Ohne Self-Session passiert nichts; das Welcome oder der nächste Abgleich holt es nach. */
 	async requestGaps() {
-		const selfId = this.selfConversationId;
+		const selfId = this.selfConversationAnchor;
 		if (this.disposed || this.socketSuspended || !selfId || !this.sessions.has(selfId)) return;
 		const cleared = await this.clearedUpTo();
 		const digests = {};
@@ -24632,7 +26092,7 @@ var ChatClient = class ChatClient {
 		const cleared = await this.clearedUpTo();
 		let imported = 0;
 		for (const id of new Set(records.map((r) => r.conversationId))) {
-			if (!this.sessions.has(id) || id === this.selfConversationId) continue;
+			if (!this.sessions.has(id) || id === this.selfConversationAnchor) continue;
 			await this.enqueue(id, async () => {
 				const known = new Map((await this.storage.loadMessages(id)).map((r) => [r.seq, r]));
 				for (const record of records) {
@@ -24919,9 +26379,11 @@ var ChatClient = class ChatClient {
 		});
 		await this.applyTimer(conversationId, seq, seconds, this.user.handle, this.deviceId, true);
 	}
-	async applyTimer(conversationId, seq, seconds, sender, senderDeviceId, own, ts = Date.now()) {
-		this.expireTimers.set(conversationId, seconds);
-		await this.storage.setSetting("expire_timers", JSON.stringify(Object.fromEntries(this.expireTimers)));
+	async applyTimer(conversationId, seq, seconds, sender, senderDeviceId, own, ts = Date.now(), silent = false) {
+		await this.setBySeq(conversationId, "timer", seq, silent, async () => {
+			this.expireTimers.set(conversationId, seconds);
+			await this.storage.setSetting("expire_timers", JSON.stringify(Object.fromEntries(this.expireTimers)));
+		});
 		const who = sender ?? t("Ein Mitglied");
 		const text = seconds === 0 ? t("{who} hat selbstlöschende Nachrichten deaktiviert", { who }) : t("{who} hat selbstlöschende Nachrichten aktiviert ({duration})", {
 			who,
@@ -24935,7 +26397,39 @@ var ChatClient = class ChatClient {
 			own,
 			ts,
 			system: true
-		});
+		}, void 0, { silent });
+	}
+	/**
+	* Runs `set` for a control at `seq` that changes `setting` and remembers the seq. Live controls
+	* set it in the order they arrive. A taken-over one (`takenOver`) may be older than what this
+	* device applied since, so it sets it only when newer. Returns whether it set it; the control's
+	* line is history and stays either way.
+	*/
+	async setBySeq(conversationId, setting, seq, takenOver, set) {
+		const current = this.settingSeqs.get(conversationId)?.[setting] ?? 0;
+		if (takenOver && seq <= current) return false;
+		await set();
+		if (seq > current) {
+			this.settingSeqs.set(conversationId, {
+				...this.settingSeqs.get(conversationId),
+				[setting]: seq
+			});
+			await this.storage.setSetting(SETTING_SEQS_SETTING, JSON.stringify(Object.fromEntries(this.settingSeqs)));
+		}
+		return true;
+	}
+	async loadSettingSeqs() {
+		const raw = await this.storage.getSetting(SETTING_SEQS_SETTING);
+		if (!raw) return;
+		try {
+			for (const [id, seqs] of Object.entries(JSON.parse(raw))) {
+				if (typeof seqs !== "object" || seqs === null) continue;
+				const valid = Object.entries(seqs).filter(([, seq]) => typeof seq === "number" && Number.isFinite(seq));
+				this.settingSeqs.set(id, Object.fromEntries(valid));
+			}
+		} catch (error) {
+			console.warn("Setting seqs unreadable:", error);
+		}
 	}
 	async loadExpireTimers() {
 		const raw = await this.storage.getSetting("expire_timers");
@@ -25454,6 +26948,7 @@ var ChatClient = class ChatClient {
 		return this.enqueue(conversationId, async () => {
 			const session = this.sessions.get(conversationId);
 			if (!session) throw new Error("Konversation nicht initialisiert");
+			this.refuseUncertifiedSelf(conversationId, session);
 			const channel = await this.joinConversationChannel(conversationId);
 			const push_preview = await this.sealPushPreview(session, payload);
 			const { session: newSession, envelopeB64 } = await encryptMessage(session, JSON.stringify(payload));
@@ -25485,7 +26980,11 @@ var ChatClient = class ChatClient {
 	}
 	toChatMessage(conversationId, seq, senderDeviceId, own, payload, ts = Date.now()) {
 		if (payload.kind === "file") {
-			const { kind: _kind, caption, sender, view_once, forwarded, topic, ...attachment } = payload;
+			const { kind: _kind, caption, sender, view_once, forwarded, topic, ...fields } = payload;
+			const attachment = {
+				...fields,
+				mime: typeof fields.mime === "string" ? fields.mime : "application/octet-stream"
+			};
 			return {
 				conversationId,
 				seq,
@@ -25610,22 +27109,32 @@ var ChatClient = class ChatClient {
 		this.fetchEarlyWelcomes();
 	}
 	/** Neues Gerät mit fertigem User-Token (SSO): nur noch Gerät + Packages anlegen. */
-	async startWithToken(tenant, token, user, deviceName, backupKey) {
+	async startWithToken(tenant, token, user, deviceName, backupKey, onProgress = () => {}) {
 		this.user = user;
 		const identityKey = toBase64(crypto.getRandomValues(/* @__PURE__ */ new Uint8Array(32)));
 		const device = await registerDeviceWithinLimit(this.config, token, deviceName, identityKey);
 		this.deviceId = device.device.id;
 		this.deviceToken = device.device_token;
-		await this.finishFreshDevice(tenant, await this.freshLoginIdentity(backupKey, true));
+		const login = await this.freshLoginIdentity(backupKey, true);
+		await this.finishFreshDevice(tenant, login?.identity);
+		onProgress("chats");
 		await adoptSsoBackupKey(this.storage, backupKey);
+		if (backupKey && login) await this.ensureAccountDevice(backupKey, async () => login.account);
 		let restored = false;
-		if (backupKey) try {
-			await this.restoreBackup(backupKey);
-			restored = true;
-		} catch {
-			this.retryRestore();
+		let backupUnreadable = false;
+		if (backupKey) {
+			const vaultVersion = await this.storage.getSetting("account_device_id") ? (await getAccountVault(this.config, this.deviceToken).catch(() => null))?.version : void 0;
+			try {
+				await this.restoreBackup(backupKey);
+				restored = true;
+			} catch (error) {
+				backupUnreadable = !backupMayStillCome(error);
+				this.retryRestore();
+			}
+			if (restored && vaultVersion !== void 0) await this.storage.setSetting(ACCOUNT_VAULT_MERGED_SETTING, String(vaultVersion));
 		}
-		await this.setupFreshHistory(restored);
+		await this.setupFreshHistory(restored, backupUnreadable);
+		await this.takeOverAccountDevice("read").catch((error) => console.warn("Account device not read at the login:", error));
 		if (restored) await this.reestablishOrphanedDms().catch(() => {});
 		this.fetchEarlyWelcomes();
 	}
@@ -25637,10 +27146,11 @@ var ChatClient = class ChatClient {
 	* an, sobald das Welcome zur Self-Konversation da ist (handleWelcome/catchUp
 	* triggern startHistorySync über das Pending-Flag).
 	*/
-	async setupFreshHistory(restoredFromBackup = false) {
+	async setupFreshHistory(restoredFromBackup = false, backupUnreadable = false) {
 		if (restoredFromBackup) return;
 		try {
 			const others = (await this.listDevices()).filter((d) => d.id !== this.deviceId && !d.revoked).length;
+			if (others > 0 && !backupUnreadable && await this.storage.getSetting("account_device_id")) return;
 			await initFreshDeviceHistory(this.storage, others);
 		} catch {
 			await markHistoryRestoreSuggested(this.storage);
@@ -25692,6 +27202,7 @@ var ChatClient = class ChatClient {
 		await this.persistKeyPackage(this.founderPackage, "founder");
 		for (const pkg of this.stockPackages) await this.persistKeyPackage(pkg, "stock");
 		await this.loadExpireTimers();
+		await this.loadSettingSeqs();
 		await this.loadConversationTitles();
 		await this.loadTopicMetas();
 		await this.loadTopicsModes();
@@ -25709,7 +27220,9 @@ var ChatClient = class ChatClient {
 		await this.ensureSelfConversation().catch((error) => console.warn("Self-Konversation nicht verfügbar:", error));
 		this.refreshOwnBots();
 	}
-	async startFromStorage() {
+	/** `onConnected` runs once the socket is authenticated, before the catch-up that may hold the start up to START_CATCH_UP_WAIT_MS. */
+	async startFromStorage(onConnected) {
+		await this.finishInterruptedReplacement();
 		const account = await this.storage.loadAccount();
 		if (!account) return false;
 		this.deviceId = account.deviceId;
@@ -25738,6 +27251,7 @@ var ChatClient = class ChatClient {
 		await this.restoreResumeCursors();
 		this.beginResumeHold();
 		await this.loadExpireTimers();
+		await this.loadSettingSeqs();
 		await this.loadConversationTitles();
 		await this.loadTopicMetas();
 		await this.loadTopicsModes();
@@ -25753,6 +27267,7 @@ var ChatClient = class ChatClient {
 		this.readReceipts = await this.storage.getSetting("read_receipts") !== "off";
 		await this.loadAppState();
 		await this.loadSupersededDms();
+		await this.loadPassedCommits();
 		await this.repairOwnAttribution().catch((error) => console.warn("Own-Attribution-Reparatur übersprungen:", error));
 		try {
 			await this.connectAndListen();
@@ -25760,10 +27275,271 @@ var ChatClient = class ChatClient {
 			if (await isTokenRejected(this.config, this.deviceToken)) return false;
 			throw new ConnectionUnavailableError();
 		}
+		onConnected?.();
 		this.refreshOwnBots();
 		this.ensureDeviceIdentity(await this.storedSsoBackupKey(), false).catch((error) => console.warn("Device not certified with the account key:", error));
 		await this.catchUpDuringStart();
 		return true;
+	}
+	/**
+	* Too long offline (staleDevice, missedCommits): switches to a new device with new keys and group
+	* states, while messages, media and settings stay; what it missed comes from the backup and the
+	* account device. `token`: the user token of a login or the device token of the running device;
+	* `backupKey` certifies the new device. false: the old device stays as it was (device limit, a
+	* cert it would lose, or a failed step). true: switched and stopped, the caller connects it.
+	*/
+	async replaceDeviceIdentity(token, backupKey) {
+		const previous = await this.storage.loadAccount();
+		if (!previous) return false;
+		const prepared = await this.prepareReplacement(previous, token, backupKey);
+		if (!prepared) return false;
+		this.stopConnection();
+		await this.deviceIdentityRun?.catch(() => false);
+		while (this.replenishing) await this.replenishing.catch(() => {});
+		if (this.disposed) {
+			await this.abandonReplacement(previous, prepared.device);
+			return false;
+		}
+		const run = this.switchDevice(prepared).finally(() => {
+			this.replenishing = void 0;
+		});
+		this.replenishing = run;
+		await run;
+		await this.completeReplacement({
+			previousDeviceId: previous.deviceId,
+			device: prepared.device
+		}, prepared.device.token);
+		return true;
+	}
+	/** After the switch; runs again at the next start when the app stops in between. */
+	async completeReplacement(pending, token) {
+		await this.dropGroupStates();
+		const switched = {
+			previousDeviceId: pending.previousDeviceId,
+			device: pending.device,
+			switched: true
+		};
+		await this.storage.setSetting(REPLACEMENT_SETTING, JSON.stringify(switched));
+		await this.revokeAfterReplacement(token);
+	}
+	/**
+	* A replacement the app did not finish (closed or killed in between). After the stored switch,
+	* the local steps run again, each of them may run twice. Revoking waits for a valid token
+	* (revokeAfterReplacement): the device tokens of the replacement expire after a day.
+	*/
+	async finishInterruptedReplacement() {
+		const raw = await this.storage.getSetting(REPLACEMENT_SETTING);
+		if (!raw) return;
+		const pending = JSON.parse(raw);
+		if (pending.switched || !pending.packages) return;
+		if ((await this.storage.loadAccount())?.deviceId !== pending.device.id) return;
+		await this.switchDevice({
+			device: pending.device,
+			identity: pending.identity,
+			packages: pending.packages.map((record) => rehydrateKeyPackage(record.publicB64, record))
+		});
+		await this.markNotStale();
+		await this.dropGroupStates();
+		const switched = {
+			previousDeviceId: pending.previousDeviceId,
+			device: pending.device,
+			switched: true
+		};
+		await this.storage.setSetting(REPLACEMENT_SETTING, JSON.stringify(switched));
+	}
+	/**
+	* The device a replacement left behind: the unused new one if the switch was not stored (members
+	* may hold its packages, nobody runs it), else the replaced one. `token` must be valid now, the
+	* login's user token or the token of a connection that just succeeded: a 401 would end the
+	* session. Until the server takes the device back no new replacement begins.
+	*/
+	async revokeAfterReplacement(token) {
+		const raw = await this.storage.getSetting(REPLACEMENT_SETTING);
+		if (!raw) return;
+		const pending = JSON.parse(raw);
+		const switched = pending.switched || (await this.storage.loadAccount())?.deviceId === pending.device.id;
+		if (switched && !pending.switched) return;
+		const deviceId = switched ? pending.previousDeviceId : pending.device.id;
+		try {
+			await deleteDevice(this.config, token, deviceId);
+		} catch (error) {
+			if (!(error instanceof ApiError && error.status === 404)) {
+				console.warn(`Device ${deviceId} left by a replacement not revoked, retried at the next start:`, error);
+				return;
+			}
+		}
+		await this.storage.setSetting(REPLACEMENT_SETTING, "");
+	}
+	/**
+	* Disposed (logout, account switch) after the new device was stored, before the switch: nobody
+	* runs the new device. The old one goes back into the storage unless a logout emptied it; it is
+	* still stale then and gets replaced at the next login.
+	*/
+	async abandonReplacement(previous, device) {
+		if ((await this.storage.loadAccount())?.deviceId === device.id) await this.storage.saveAccount(previous);
+		await this.revokeUnusedDevice(device);
+	}
+	/**
+	* Registered moments ago, so its own token is valid. By id, not from the setting: a logout in
+	* between emptied the storage. The setting goes once the server took the device back.
+	*/
+	async revokeUnusedDevice(device) {
+		try {
+			await deleteDevice(this.config, device.token, device.id);
+		} catch (error) {
+			console.warn("Unused new device not revoked, retried at the next start:", error);
+			return;
+		}
+		await this.storage.setSetting(REPLACEMENT_SETTING, "");
+	}
+	/**
+	* Registers and equips the new device while the old one keeps running; ends by storing the new
+	* device as the account's (the switch). undefined: the old device stays, a registered new one is
+	* revoked again.
+	*/
+	async prepareReplacement(previous, token, backupKey) {
+		if (await this.storage.getSetting(REPLACEMENT_SETTING)) {
+			console.warn("Device not replaced: the new device of an earlier replacement is not revoked yet");
+			return;
+		}
+		let device;
+		try {
+			const { devices } = await listDevices(this.config, token);
+			const name = devices.find((d) => d.id === previous.deviceId && !d.revoked)?.name;
+			if (!name) throw new Error("the device to replace is not active on the server");
+			const account = backupKey ? await ensureAccountKey(this.accountKeyPort(token), backupKey, { mayReplace: false }) : null;
+			if (backupKey && !account) console.warn(ESCROW_CLOSED_WARNING);
+			if (!account && await this.storage.getSetting(DEVICE_IDENTITY_SETTING)) throw new Error("the new device would lose the certification of the one it replaces");
+			const identityKey = toBase64(crypto.getRandomValues(/* @__PURE__ */ new Uint8Array(32)));
+			const registered = await registerDeviceWithinLimit(this.config, token, name, identityKey);
+			device = {
+				id: registered.device.id,
+				token: registered.device_token
+			};
+			const pending = {
+				previousDeviceId: previous.deviceId,
+				device
+			};
+			await this.storage.setSetting(REPLACEMENT_SETTING, JSON.stringify(pending));
+			this.user ??= {
+				id: previous.userId,
+				handle: previous.handle,
+				display_name: previous.displayName
+			};
+			const identity = account ? await this.certifyDevice(account, void 0, device.id) : void 0;
+			const packages = await generateKeyPackages(device.id, 11, identity && {
+				key: identity,
+				cert: identity.cert
+			});
+			await this.storage.setSetting(REPLACEMENT_SETTING, JSON.stringify({
+				...pending,
+				identity,
+				packages: packages.map((p) => ({
+					publicB64: p.publicB64,
+					...serializePrivatePackage(p)
+				}))
+			}));
+			await uploadKeyPackages(this.config, device.token, packages.slice(1).map((p) => p.publicB64));
+			await announceDevice(this.config, device.token);
+			if (this.disposed) throw new Error("the client was disposed during the replacement");
+			await this.storage.saveAccount({
+				...previous,
+				deviceId: device.id,
+				deviceToken: device.token
+			});
+			return {
+				device,
+				identity,
+				packages
+			};
+		} catch (error) {
+			console.warn("Device not replaced, it goes on as before:", error);
+			if (error instanceof DeviceLimitError) this.warnUnconfirmed(t("Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu."));
+			if (device) await this.revokeUnusedDevice(device);
+			return;
+		}
+	}
+	/**
+	* Right after the stored switch: the new device's identity and packages, and only those. Before
+	* the sessions go: no device without them may count its backup as merged.
+	*/
+	async switchDevice({ device, identity, packages }) {
+		this.deviceId = device.id;
+		this.deviceToken = device.token;
+		await this.storage.setSetting(DEVICE_IDENTITY_SETTING, identity ? JSON.stringify(identity) : "");
+		await this.persistKeyPackage(packages[0], "founder");
+		for (const pkg of packages.slice(1)) await this.persistKeyPackage(pkg, "stock");
+		const fresh = new Set(packages.map((p) => p.publicB64));
+		for (const record of await this.storage.loadKeyPackages()) if (!fresh.has(record.publicB64)) await this.storage.deleteKeyPackage(record.publicB64);
+		await markBackupNotMerged(this.storage);
+		await this.storage.setSetting(ACCOUNT_VAULT_MERGED_SETTING, "0");
+	}
+	/** Stops the running device before the switch: live envelopes, catch-ups and their timers. */
+	stopConnection() {
+		this.resumeRun++;
+		this.endResumeAttempt?.();
+		this.wakeResumeRetry?.();
+		this.clearOrphanDmTimers();
+		this.transport?.disconnect();
+		this.channels.clear();
+		this.channelJoins.clear();
+	}
+	/**
+	* None of the group states belongs to the new device. Each session goes inside its
+	* conversation's queue, after the work already in it. The cursors go too: the new device reads
+	* each conversation from its start, welcomes included.
+	*/
+	async dropGroupStates() {
+		const stored = (await this.storage.loadSessions()).map((record) => record.conversationId);
+		await Promise.all([.../* @__PURE__ */ new Set([...this.sessions.keys(), ...stored])].map((conversationId) => this.enqueue(conversationId, async () => {
+			this.sessions.delete(conversationId);
+			this.safetyNumbers.delete(conversationId);
+			await this.storage.deleteSession(conversationId);
+		})));
+		this.lastSeq.clear();
+		this.lastIncoming.clear();
+		this.sessionlessSeen.clear();
+		this.resumeBuffer = void 0;
+		this.resumeHeld = void 0;
+		this.resumeCursors = void 0;
+		this.foundedSeq.clear();
+		this.supersededDms.clear();
+		await this.persistSupersededDms();
+	}
+	/**
+	* Right before the new device connects: up to here an interrupted replacement still counts as
+	* stale and runs again at the next login; from here a failed connect resumes the new device.
+	*/
+	async markNotStale() {
+		await this.storage.setSetting(LAST_CONNECTED_SETTING, String(Date.now()));
+	}
+	/**
+	* Gap path: the old connection is gone and no caller waits to retry, so the new device keeps
+	* trying with the backoff of the catch-up. A refused token needs a new login. Stops when the
+	* client is disposed.
+	*/
+	async connectReplacedDevice() {
+		for (let delay = RESUME_RETRY_MIN_MS; !this.disposed; delay = Math.min(delay * 2, RESUME_RETRY_MAX_MS)) {
+			try {
+				const started = await this.startFromStorage();
+				if (this.disposed) {
+					this.transport.disconnect();
+					break;
+				}
+				if (started) return true;
+				this.notifyConnectionAuthFailure();
+				return false;
+			} catch (error) {
+				console.warn("New device not connected, retrying:", error);
+			}
+			await new Promise((resolve) => setTimeout(resolve, delay));
+			this.transport?.disconnect();
+		}
+		if ((await this.storage.loadAccount())?.deviceId !== this.deviceId) await deleteDevice(this.config, this.deviceToken, this.deviceId).catch((error) => console.warn("New device not revoked after the logout:", error));
+		return false;
+	}
+	async readAccountDeviceAfterReplacement() {
+		await this.takeOverAccountDevice("read").catch((error) => console.warn("Account device not read after the replacement:", error));
 	}
 	/**
 	* Einmalig pro Profil: vor dem envelopeOwn-Fix gespeicherte Nachrichten
@@ -25784,7 +27560,10 @@ var ChatClient = class ChatClient {
 		const bot = !!this.botSigningKeyB64;
 		this.transport = await connectTransport(this.options.socketUrl, bot ? () => this.deviceToken : this.deviceToken, this.deviceId, this.options.webSocket);
 		if (bot) this.transport.socket.onError(() => this.checkBotAuth("socket"));
-		this.transport.socket.onOpen(() => this.catchUpAfterReconnect());
+		this.transport.socket.onOpen(() => {
+			this.noteConnected();
+			this.catchUpAfterReconnect();
+		});
 		try {
 			this.mailbox = await this.transport.joinMailbox((envelope) => {
 				if (this.resumeBuffer && (!this.resumeHeld || this.resumeHeld.has(envelope.conversation_id))) {
@@ -25797,6 +27576,31 @@ var ChatClient = class ChatClient {
 			this.transport.disconnect();
 			throw e;
 		}
+		await this.noteConnected();
+	}
+	/** Reconnects count too: a device that stays open for weeks has missed nothing (staleDevice). */
+	async noteConnected() {
+		await this.storage.setSetting(LAST_CONNECTED_SETTING, String(Date.now())).catch((error) => console.warn("Connection time not stored:", error));
+		this.revokeAfterReplacement(this.deviceToken).catch((error) => console.warn("Device left by a replacement not revoked:", error));
+	}
+	/**
+	* Offline longer than the server keeps undelivered envelopes: the device missed commits and is
+	* stuck in its groups. Only with an account device, without one nothing would refill the history.
+	* Without the setting (first start of this version) it counts as connected now. The stored time
+	* only opens the check, so a login needs no extra request. Then the server decides with its own
+	* clock: the device's last sight against the time of its answer. The local clock may be off, now
+	* or when it stored the time; it decides only what the server does not tell.
+	*/
+	async staleDevice(token, deviceId) {
+		const connectedAt = Number(await this.storage.getSetting(LAST_CONNECTED_SETTING));
+		if (!connectedAt || Date.now() - connectedAt <= STALE_DEVICE_MS) return false;
+		if (!await this.storage.getSetting("account_device_id") && !await this.accountDeviceExists(token)) return false;
+		let now = Date.now();
+		const seenAt = await listDevices(this.config, token, { onServerTime: (ms) => now = ms }).then(({ devices }) => Date.parse(devices.find((d) => d.id === deviceId)?.last_seen_at ?? ""), (error) => {
+			console.warn("Device list not loaded, the local time decides:", error);
+			return NaN;
+		});
+		return now - (Number.isNaN(seenAt) ? connectedAt : seenAt) > STALE_DEVICE_MS;
 	}
 	/**
 	* Serialisiert ALLE State-Mutationen pro Konversation: Empfang UND Senden.
@@ -25856,8 +27660,8 @@ var ChatClient = class ChatClient {
 			if (stale()) return failed;
 			if (conversation.type === "channel") this.channelRoles.set(conversation.id, conversation.role);
 			this.convTypes.set(conversation.id, conversation.type);
-			if (conversation.type === "self") this.selfConversationId = conversation.id;
 			if (conversation.announcement !== void 0) this.announcements.set(conversation.id, conversation.announcement);
+			if (conversation.mls_epoch !== void 0) this.serverEpochs.set(conversation.id, conversation.mls_epoch);
 			if (onlyHeld && !this.resumeHeld?.has(conversation.id)) continue;
 			try {
 				if (run === void 0) await this.syncConversation(conversation.id, stale);
@@ -25940,9 +27744,13 @@ var ChatClient = class ChatClient {
 		const known = this.sessions.has(conversationId);
 		const channel = await this.joinConversationChannel(conversationId);
 		let cursor = known ? this.resumeCursors?.get(conversationId) ?? this.lastSeq.get(conversationId) ?? 0 : this.sessionlessSeen.get(conversationId) ?? 0;
-		for (;;) {
+		let gapEpoch;
+		const commits = /* @__PURE__ */ new Set();
+		for (let first = true;; first = false) {
 			if (stop()) return;
 			const { envelopes } = await this.transport.sync(channel, cursor);
+			if (first) gapEpoch = this.epochBeforeGap(conversationId, cursor, envelopes);
+			for (const envelope of envelopes) if (envelope.type === "mls_commit") commits.add(envelope.seq);
 			let highest = cursor;
 			for (const envelope of envelopes) {
 				if (stop()) return;
@@ -25951,9 +27759,91 @@ var ChatClient = class ChatClient {
 			}
 			if (stop()) return;
 			if (highest > cursor) this.noteSyncProgress(conversationId, known, highest);
-			if (envelopes.length < SYNC_PAGE_SIZE) return;
+			if (envelopes.length < SYNC_PAGE_SIZE) {
+				if (gapEpoch !== void 0 && this.missedCommits(conversationId, gapEpoch, commits)) await this.replaceAfterGap(conversationId);
+				return;
+			}
 			if (highest <= cursor) throw new Error(`sync ${conversationId}: kein Fortschritt`);
 			cursor = highest;
+		}
+	}
+	/**
+	* The session's epoch when the first envelope after the cursor in a group is not the next one:
+	* envelopes are gone, maybe commits (missedCommits). Gone may also be what this device had
+	* already: a welcome to another device after a commit it processed is acknowledged without moving
+	* the cursor, and goes once every device has it. Direct and self chats repair themselves.
+	*/
+	epochBeforeGap(conversationId, cursor, envelopes) {
+		const session = this.sessions.get(conversationId);
+		if (!session || cursor === 0 || !this.convTypes.has(conversationId) || this.refoundable(conversationId)) return;
+		if (!envelopes.length || envelopes[0].seq <= cursor + 1) return void 0;
+		return sessionEpoch(session);
+	}
+	/**
+	* The server deleted commits after the gap: its epoch went further than the commits still there
+	* and those this device received but could not apply explain. Each commit it took raised its
+	* epoch by one; it never reads a commit's header, which any member can set, so neither does this
+	* check. Any member can also send a commit nobody applies, but none this device never received.
+	*/
+	missedCommits(conversationId, epochBeforeGap, commits) {
+		const serverEpoch = this.serverEpochs.get(conversationId);
+		if (serverEpoch === void 0) return false;
+		return serverEpoch > epochBeforeGap + (/* @__PURE__ */ new Set([...commits, ...this.passedCommits.get(conversationId) ?? []])).size;
+	}
+	/** `passed`: this device received the commit and could not apply it; false once it applied it. */
+	async notePassedCommit(conversationId, seq, passed) {
+		const seqs = this.passedCommits.get(conversationId) ?? /* @__PURE__ */ new Set();
+		if (seqs.has(seq) === passed) return;
+		if (passed) seqs.add(seq);
+		else seqs.delete(seq);
+		this.passedCommits.set(conversationId, seqs);
+		await this.persistPassedCommits();
+	}
+	/** A new group of the conversation (welcome) or none (left): the passed commits were the old one's. */
+	async clearPassedCommits(conversationId) {
+		if (this.passedCommits.delete(conversationId)) await this.persistPassedCommits();
+	}
+	persistPassedCommits() {
+		const entries = [...this.passedCommits].filter(([, seqs]) => seqs.size > 0);
+		return this.storage.setSetting(PASSED_COMMITS_SETTING, JSON.stringify(Object.fromEntries(entries.map(([id, seqs]) => [id, [...seqs]]))));
+	}
+	async loadPassedCommits() {
+		const raw = await this.storage.getSetting(PASSED_COMMITS_SETTING);
+		if (!raw) return;
+		try {
+			for (const [id, seqs] of Object.entries(JSON.parse(raw))) if (Array.isArray(seqs)) this.passedCommits.set(id, new Set(seqs.filter((seq) => typeof seq === "number")));
+		} catch (error) {
+			console.warn("Passed commits unreadable:", error);
+		}
+	}
+	/**
+	* Started without waiting: the replacement drops the group states inside the conversation queues
+	* and its takeover stores into them. One try per client, after it the device goes on as before.
+	*/
+	async replaceAfterGap(conversationId) {
+		if (this.gapReplacementTried) return;
+		if (!await this.storage.getSetting("account_device_id")) return;
+		if (this.gapReplacementTried) return;
+		this.gapReplacementTried = true;
+		console.warn(`Commits of ${conversationId} are gone from the server, this device becomes a new one`);
+		this.replaceAfterMissedCommits().catch((error) => console.warn("Device not replaced after missed commits:", error));
+	}
+	async replaceAfterMissedCommits() {
+		if (!await this.replaceDeviceIdentity(this.deviceToken, await this.storedSsoBackupKey())) return;
+		await this.markNotStale();
+		if (await this.connectReplacedDevice()) await this.readAccountDeviceAfterReplacement();
+	}
+	/** Pages like syncPages, but only collects: this device's cursors (lastSeq, lastIncoming) stay. */
+	async envelopesAfter(conversationId, cursor) {
+		const channel = await this.joinConversationChannel(conversationId);
+		const collected = [];
+		for (let after = cursor;;) {
+			const { envelopes } = await this.transport.sync(channel, after);
+			collected.push(...envelopes);
+			if (envelopes.length < SYNC_PAGE_SIZE) return collected;
+			const highest = envelopes.reduce((seq, envelope) => Math.max(seq, envelope.seq), after);
+			if (highest <= after) throw new Error(`sync ${conversationId}: no progress`);
+			after = highest;
 		}
 	}
 	noteSyncProgress(conversationId, known, seq) {
@@ -25976,7 +27866,6 @@ var ChatClient = class ChatClient {
 		for (const c of conversations) {
 			if (c.type === "channel") this.channelRoles.set(c.id, c.role);
 			this.convTypes.set(c.id, c.type);
-			if (c.type === "self") this.selfConversationId = c.id;
 			if (c.announcement !== void 0) this.announcements.set(c.id, c.announcement);
 		}
 		await this.persistConvTypes();
@@ -26080,13 +27969,10 @@ var ChatClient = class ChatClient {
 		if (session && serverEpoch !== void 0 && sessionEpoch(session) !== serverEpoch) this.scheduleDmRepair(conversationId);
 		throw new Error("Commit nach mehreren Rebase-Versuchen nicht durchgesetzt");
 	}
-	/**
-	* DM und Self-Konversation darf jedes Gerät neu gründen (Server: dm_reinit_welcome?). Beide
-	* können sich in zwei Gruppen trennen und heilen gleich; in der Self-Konversation sind die
-	* anderen eigenen Geräte die Gegenseite.
-	*/
+	/** A self conversation only if it is the anchored one: the server reports the type. */
 	refoundable(conversationId) {
-		return ["dm", "self"].includes(this.convTypes.get(conversationId) ?? "");
+		const type = this.convTypes.get(conversationId);
+		return refoundableType(type) && (type !== "self" || conversationId === this.selfConversationAnchor);
 	}
 	/** Wartezeit bis zur Neugründung: gestaffelt, damit in der Regel nur ein Gerät gründet. */
 	repairDelay(conversationId, peer) {
@@ -26234,13 +28120,14 @@ var ChatClient = class ChatClient {
 			await this.noteForeignFounding(envelope);
 			return;
 		}
-		const epoch = sessionEpoch(joined.session);
-		const existing = this.sessions.get(conversationId);
-		const outdated = this.supersededDms.has(conversationId) || existing !== void 0 && sessionEpoch(existing) !== epoch - 1;
-		if (epoch !== 1 && !outdated) return void 0;
-		if (!groupMembers(joined.session).some((member) => member.identity === envelope.sender_device_id)) return void 0;
-		if (this.convTypes.get(conversationId) === "self") return joined;
-		return await this.groupWithoutPeer(joined.session).catch(() => true) ? void 0 : joined;
+		return await acceptsRefounding({
+			type: this.convTypes.get(conversationId),
+			joined: joined.session,
+			existing: this.sessions.get(conversationId),
+			founderDeviceId: envelope.sender_device_id,
+			superseded: this.supersededDms.has(conversationId),
+			groupWithoutPeer: (session) => this.groupWithoutPeer(session).catch(() => true)
+		}) ? joined : void 0;
 	}
 	/**
 	* Ein Welcome, das dieses Gerät nicht einlädt: Gehört es zu einer Aufnahme (Add-Commit
@@ -26309,15 +28196,16 @@ var ChatClient = class ChatClient {
 		const { session, usedPublicB64 } = reinit ?? await joinFromWelcome(envelope.ciphertext, this.stockPackages);
 		await this.storeSession(envelope.conversation_id, session, envelope.seq, Date.parse(envelope.inserted_at) || Date.now());
 		this.markProcessed(envelope);
+		await this.clearPassedCommits(envelope.conversation_id);
 		const wasSuperseded = await this.clearSuperseded(envelope.conversation_id);
 		this.clearDmRepair(envelope.conversation_id);
+		await this.markRejoined(envelope.conversation_id);
 		this.stockPackages = this.stockPackages.filter((p) => p.publicB64 !== usedPublicB64);
 		await this.storage.deleteKeyPackage(usedPublicB64);
 		this.replenishKeyPackages().catch((error) => console.warn("KeyPackages nicht aufgefüllt:", error));
 		await this.refreshRoles().catch((error) => console.warn("Typ und Rolle nach dem Welcome nicht geladen:", error));
 		if (!existing) for (const listener of this.joinedListeners) listener(envelope.conversation_id);
-		if (this.convTypes.get(envelope.conversation_id) === "self") {
-			this.selfConversationId = envelope.conversation_id;
+		if (envelope.conversation_id === await this.selfAnchor()) {
 			this.exchangeAppState(envelope.conversation_id).catch((error) => console.warn("Abgleich mit den eigenen Geräten nicht angefordert:", error));
 			this.startHistorySync();
 		}
@@ -26354,23 +28242,41 @@ var ChatClient = class ChatClient {
 		const { session: newSession, text } = await processEnvelope(session, envelope.ciphertext);
 		await this.storeSession(envelope.conversation_id, newSession, envelope.seq);
 		this.markProcessed(envelope);
-		if (text !== void 0) {
-			const payload = this.parsePayload(text);
-			if ("topic" in payload && normalizeTopic(payload.topic)) this.scheduleTopicsRequest(envelope.conversation_id);
-			if (envelope.sender_handle) payload.sender = envelope.sender_handle;
-			this.learnDmPeer(envelope.conversation_id, envelope.sender_handle);
-			await this.emit(this.toChatMessage(envelope.conversation_id, envelope.seq, envelope.sender_device_id, envelopeOwn({
+		if (text === void 0) return;
+		const read = this.readAppPayload(envelope.conversation_id, envelope, text);
+		await this.applyAppPayload(envelope.conversation_id, envelope, read, { silent: false });
+	}
+	/** The message a decrypted app payload shows. Throws for one this version cannot show. */
+	readAppPayload(conversationId, envelope, text) {
+		const payload = this.parsePayload(text);
+		if (envelope.sender_handle) payload.sender = envelope.sender_handle;
+		return {
+			payload,
+			message: this.toChatMessage(conversationId, envelope.seq, envelope.sender_device_id, envelopeOwn({
 				senderHandle: envelope.sender_handle,
 				senderDeviceId: envelope.sender_device_id,
 				myHandle: this.user.handle,
 				myDeviceId: this.deviceId
-			}), payload, Date.parse(envelope.inserted_at) || Date.now()), envelope.sender_user_id);
-			if (payload.kind === "system") await this.handleSystemPayload(envelope.conversation_id, payload);
-			if (payload.kind === "file" && payload.byteSize <= 15 * 1024 * 1024) this.downloadFile(payload).catch(() => {});
-		}
+			}), payload, Date.parse(envelope.inserted_at) || Date.now())
+		};
+	}
+	/**
+	* Everything after reading an app message. `silent`: a past message stored after the fact
+	* (account device takeover): no message listeners (notification, read receipt, typing), no
+	* auto-backup, and a system event is only stored, not acted on.
+	*/
+	async applyAppPayload(conversationId, envelope, { payload, message }, options) {
+		if ("topic" in payload && normalizeTopic(payload.topic)) this.scheduleTopicsRequest(conversationId);
+		this.learnDmPeer(conversationId, envelope.sender_handle);
+		await this.emit(message, envelope.sender_user_id, options);
+		if (payload.kind === "system" && !options.silent) await this.handleSystemPayload(conversationId, payload, {
+			deviceId: envelope.sender_device_id,
+			userId: envelope.sender_user_id
+		});
+		if (payload.kind === "file" && payload.byteSize <= 15 * 1024 * 1024) this.downloadFile(payload).catch(() => {});
 	}
 	/** Reaktion auf ein Systemereignis (derzeit nur „left"). */
-	async handleSystemPayload(conversationId, payload) {
+	async handleSystemPayload(conversationId, payload, sender) {
 		if (payload.event !== "left") return;
 		if (payload.sender === this.user.handle) {
 			await this.forgetConversation(conversationId);
@@ -26383,6 +28289,10 @@ var ChatClient = class ChatClient {
 			for (const deviceId of deviceIds) await this.sendCommitWithRebase(conversationId, async (session) => {
 				const member = groupMembers(session).find((m) => m.identity === deviceId);
 				if (!member) return null;
+				if (!this.deviceOfSender(session, deviceId, sender)) {
+					console.warn(`Left message in ${conversationId} names device ${deviceId}, which is not the sender's`);
+					return null;
+				}
 				const { session: newSession, commitB64 } = await removeFromGroup(session, member.leafIndex);
 				return {
 					session: newSession,
@@ -26390,6 +28300,75 @@ var ChatClient = class ChatClient {
 				};
 			});
 		}).catch((error) => console.warn("MLS-Aufräumen nach Gruppen-Austritt fehlgeschlagen:", error));
+	}
+	async removeOwnLeaves(conversationId, deviceIds) {
+		const session = this.sessions.get(conversationId);
+		if (!session) return;
+		await this.commitRemovals(conversationId, deviceIds.filter((id) => id !== this.deviceId && this.ownCertifiedLeaf(session, id)));
+	}
+	/** A leaf of `deviceId` whose cert this account's key signed. */
+	ownCertifiedLeaf(session, deviceId) {
+		const key = this.certifiedAccountKey ?? this.pinnedAccountKeys.get(this.user.id);
+		return groupLeaves(session).some((leaf) => leaf.identity === deviceId && this.certifiedBy(leaf, key));
+	}
+	/**
+	* Whether the leaf takes part in the sync between own devices: its cert verifies against the
+	* account key this device got with its own cert. A remembered key does not count: the server
+	* supplies it and can swap in one of its own.
+	*/
+	selfSyncCertified(leaf) {
+		return this.certifiedBy(leaf, this.certifiedAccountKey);
+	}
+	/**
+	* Throws before anything is encrypted for the self conversation while a device in it lacks a cert
+	* of this account's key. The server can found it anew with a device of its own: it would read the
+	* state, the history offer with its backup code, the gap offers and anything else sent there.
+	*/
+	refuseUncertifiedSelf(conversationId, session) {
+		if (conversationId !== this.selfConversationAnchor) return;
+		const ownLeaf = ownLeafSignatureKey(session);
+		if (groupLeaves(session).every((leaf) => leaf.signaturePublicKeyB64 === ownLeaf || this.selfSyncCertified(leaf))) return;
+		this.selfPrune ??= this.pruneGoneSelfLeaves(conversationId).catch((error) => console.warn("Devices the account no longer has stay in the self conversation:", error)).finally(() => {
+			this.selfPrune = void 0;
+		});
+		throw new Error("Self conversation holds a device the account key did not certify, nothing is sent");
+	}
+	/**
+	* Removes the leaves without a cert of this account's key from the self conversation whose device
+	* the account no longer has (logged in anew, revoked), then sends the state held back. A device
+	* the server still lists stays: it holds the sync back until it logs in with ELIZA. Trusting the
+	* list costs nothing here, it can only keep a device in, never a removed one.
+	*/
+	async pruneGoneSelfLeaves(conversationId) {
+		if (this.certifiedAccountKey === void 0) return;
+		const { devices } = await listDevices(this.config, this.deviceToken);
+		const active = new Set(devices.filter((device) => !device.revoked).map((device) => device.id));
+		const session = this.sessions.get(conversationId);
+		if (!session) return;
+		const ownLeaf = ownLeafSignatureKey(session);
+		const gone = groupLeaves(session).filter((leaf) => leaf.signaturePublicKeyB64 !== ownLeaf && !this.selfSyncCertified(leaf) && !active.has(leaf.identity)).map((leaf) => leaf.signaturePublicKeyB64);
+		if (gone.length === 0) return;
+		await this.enqueue(conversationId, async () => {
+			for (const key of gone) await this.sendCommitWithRebase(conversationId, async (current) => {
+				const leafIndex = leafIndexOfKey(current, key);
+				return leafIndex === void 0 ? null : removeFromGroup(current, leafIndex);
+			});
+		});
+		this.queueStateFlush();
+	}
+	/** Whether `key`, this account's, signed the leaf's cert. */
+	certifiedBy(leaf, key) {
+		return key !== void 0 && leaf.cert !== void 0 && leaf.cert.userId === this.user.id && verifyDeviceCert(leaf.cert, key, leaf.identity, leaf.signaturePublicKeyB64);
+	}
+	/**
+	* Any member can send a left message: it removes the sending device, and devices whose leaf the
+	* sender's account key certified (its account device), never another member's.
+	*/
+	deviceOfSender(session, deviceId, sender) {
+		if (deviceId === sender.deviceId) return true;
+		const key = sender.userId === void 0 ? void 0 : this.pinnedAccountKeys.get(sender.userId);
+		if (!key) return false;
+		return groupLeaves(session).some((leaf) => leaf.identity === deviceId && leaf.cert !== void 0 && leaf.cert.userId === sender.userId && verifyDeviceCert(leaf.cert, key, deviceId, leaf.signaturePublicKeyB64));
 	}
 	/** Tritt über einen Einladungslink bei; die Aufnahme (Welcome) folgt vom Admin. */
 	async joinViaInvite(token) {
@@ -26695,8 +28674,7 @@ var ChatClient = class ChatClient {
 		if (verified.length === 0) return;
 		const wantsBackfill = backfill || await this.dmPeerAbsent(conversationId, handle).catch(() => false);
 		this.enqueue(conversationId, async () => {
-			const type = this.convTypes.get(conversationId) ?? "";
-			const refoundableType = ["dm", "self"].includes(type);
+			const refoundableType = this.refoundable(conversationId);
 			let current = this.sessions.get(conversationId);
 			if (current && refoundableType) {
 				const channel = await this.joinConversationChannel(conversationId);
@@ -26805,11 +28783,16 @@ var ChatClient = class ChatClient {
 		if (!session) return false;
 		return this.groupWithoutPeer(session);
 	}
-	/** In einer DM gibt es nur zwei Nutzer: alles, was nicht zu den eigenen Geräten gehört, ist der Partner. */
-	async groupWithoutPeer(session) {
+	/**
+	* In einer DM gibt es nur zwei Nutzer: alles, was nicht zu den eigenen Geräten gehört, ist der Partner.
+	* `alsoOwn`: an account device other than the stored one (the vault's, during a takeover).
+	*/
+	async groupWithoutPeer(session, alsoOwn = []) {
 		const { devices } = await listDevices(this.config, this.deviceToken);
-		const mine = new Set(devices.map((d) => d.id));
+		const mine = /* @__PURE__ */ new Set([...devices.map((d) => d.id), ...alsoOwn]);
 		mine.add(this.deviceId);
+		const accountDevice = await this.storage.getSetting(ACCOUNT_DEVICE_SETTING);
+		if (accountDevice) mine.add(accountDevice);
 		return groupMembers(session).every((m) => mine.has(m.identity));
 	}
 	/**
@@ -26849,7 +28832,15 @@ var ChatClient = class ChatClient {
 		if (!session) return;
 		if (this.alreadyProcessed(envelope)) return;
 		const membersBefore = groupMembers(session).length;
-		const { session: newSession } = await processEnvelope(session, envelope.ciphertext);
+		let processed;
+		try {
+			processed = await processEnvelope(session, envelope.ciphertext);
+		} catch (error) {
+			await this.notePassedCommit(envelope.conversation_id, envelope.seq, true);
+			throw error;
+		}
+		await this.notePassedCommit(envelope.conversation_id, envelope.seq, false);
+		const newSession = processed.session;
 		await this.storeSession(envelope.conversation_id, newSession, envelope.seq, Date.parse(envelope.inserted_at) || Date.now());
 		this.markProcessed(envelope);
 		if (groupMembers(newSession).length > membersBefore) this.introduceAvatar(envelope.conversation_id);
@@ -26858,13 +28849,24 @@ var ChatClient = class ChatClient {
 		const session = this.sessions.get(envelope.conversation_id);
 		if (!session) return;
 		if (this.alreadyProcessed(envelope)) return;
-		const { session: newSession, text } = await processEnvelope(session, envelope.ciphertext);
+		const { session: newSession, text, sender } = await processEnvelope(session, envelope.ciphertext);
 		await this.storeSession(envelope.conversation_id, newSession, envelope.seq);
 		this.markProcessed(envelope);
 		if (text === void 0) return;
+		await this.applyControlPayload(envelope.conversation_id, envelope, text, {
+			silent: false,
+			session: newSession,
+			sender
+		});
+	}
+	/**
+	* Everything after decrypting a control. `silent`: a past control applied after the fact (account
+	* device takeover): its history lines without listeners or auto-backup, and nothing that answers
+	* or syncs (self-conversation sync, avatar and topics requests).
+	*/
+	async applyControlPayload(conversationId, envelope, text, options) {
 		const payload = JSON.parse(text);
 		const sender = envelope.sender_device_id;
-		const conversationId = envelope.conversation_id;
 		if (envelope.sender_handle) payload.sender = envelope.sender_handle;
 		if ([
 			"state",
@@ -26874,8 +28876,11 @@ var ChatClient = class ChatClient {
 			"gap_request",
 			"gap_offer"
 		].includes(payload.kind ?? "")) {
-			if (this.convTypes.get(conversationId) !== "self") return;
+			if (options.silent) return;
+			const sendingLeaf = options.silent === false ? options.sender : void 0;
+			if (conversationId !== await this.selfAnchor()) return;
 			if (envelope.sender_handle !== this.user.handle) return;
+			if (!sendingLeaf || !this.selfSyncCertified(sendingLeaf)) return;
 			if (payload.kind === "state") await this.receiveStateEntries(payload.entries ?? []);
 			else if (payload.kind === "state_request") this.resendAppState();
 			else if (payload.kind === "history_request") {
@@ -26914,10 +28919,11 @@ var ChatClient = class ChatClient {
 				ts: item.ts ?? fallbackTs,
 				topic: item.topic,
 				markdown: item.markdown
-			}, envelope.sender_user_id);
+			}, envelope.sender_user_id, options);
 			return;
 		}
 		if (payload.kind === "avatar_request") {
+			if (options.silent) return;
 			await this.answerAvatarRequest(conversationId, payload.users, payload.group === true, Date.parse(envelope.inserted_at) || Date.now());
 			return;
 		}
@@ -26954,7 +28960,7 @@ var ChatClient = class ChatClient {
 			return;
 		}
 		if (payload.kind === "title") {
-			if (typeof payload.title === "string" && payload.title.trim()) await this.applyTitle(conversationId, envelope.seq, payload.title.trim(), payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now());
+			if (typeof payload.title === "string" && payload.title.trim()) await this.applyTitle(conversationId, envelope.seq, payload.title.trim(), payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
 			return;
 		}
 		if (payload.kind === "topic_meta") {
@@ -26963,7 +28969,7 @@ var ChatClient = class ChatClient {
 			return;
 		}
 		if (payload.kind === "topics_request") {
-			await this.receiveTopicsRequest(envelope, newSession);
+			if (options.silent === false) await this.receiveTopicsRequest(envelope, options.session);
 			return;
 		}
 		if (payload.kind === "topics_mode") {
@@ -26971,7 +28977,7 @@ var ChatClient = class ChatClient {
 				on: payload.on,
 				seq: envelope.seq
 			});
-			if (mode && await this.applyTopicsMode(conversationId, mode)) await this.emitTopicsModeLine(conversationId, mode, payload.sender, sender, envelope.inserted_at);
+			if (mode && await this.applyTopicsMode(conversationId, mode)) await this.emitTopicsModeLine(conversationId, mode, payload.sender, sender, envelope.inserted_at, false, options.silent);
 			return;
 		}
 		if (payload.kind === "group_state") {
@@ -27005,7 +29011,7 @@ var ChatClient = class ChatClient {
 			return;
 		}
 		if (payload.kind === "announcement") {
-			if (typeof payload.on === "boolean") await this.applyAnnouncement(conversationId, envelope.seq, payload.on, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now());
+			if (typeof payload.on === "boolean") await this.applyAnnouncement(conversationId, envelope.seq, payload.on, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
 			return;
 		}
 		if (payload.kind === "live_update") {
@@ -27017,15 +29023,15 @@ var ChatClient = class ChatClient {
 			return;
 		}
 		if (payload.kind === "unpin") {
-			await this.applyPin(conversationId, envelope.seq, null, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now());
+			await this.applyPin(conversationId, envelope.seq, null, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
 			return;
 		}
 		if (payload.kind === "description") {
-			if (typeof payload.description === "string") await this.applyDescription(conversationId, envelope.seq, payload.description.trim(), payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now());
+			if (typeof payload.description === "string") await this.applyDescription(conversationId, envelope.seq, payload.description.trim(), payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
 			return;
 		}
 		if (payload.kind === "timer") {
-			if (typeof payload.seconds === "number" && payload.seconds >= 0) await this.applyTimer(conversationId, envelope.seq, payload.seconds, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now());
+			if (typeof payload.seconds === "number" && payload.seconds >= 0) await this.applyTimer(conversationId, envelope.seq, payload.seconds, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
 			return;
 		}
 		if (!payload.target_seq) return;
@@ -27034,7 +29040,7 @@ var ChatClient = class ChatClient {
 				if (Array.isArray(payload.selected)) await this.applyPollVote(conversationId, payload.target_seq, payload.sender ?? sender, payload.selected);
 				break;
 			case "pin":
-				await this.applyPin(conversationId, envelope.seq, payload.target_seq, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now());
+				await this.applyPin(conversationId, envelope.seq, payload.target_seq, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
 				break;
 			case "reaction":
 				if (payload.emoji) await this.applyReaction(conversationId, payload.target_seq, payload.emoji, sender);
@@ -27340,13 +29346,26 @@ var ChatClient = class ChatClient {
 	async reviewWithMembers(conversationId, seq, ts, members, type) {
 		const session = this.sessions.get(conversationId);
 		if (!session) return;
+		const group = {
+			leaves: groupLeaves(session),
+			ownDeviceId: this.deviceId,
+			ownLeafKeyB64: ownLeafSignatureKey(session)
+		};
+		await this.reviewLeavesWithMembers(conversationId, group, seq, ts, members, type);
+		this.pendingTrustReviews.delete(conversationId);
+		await this.persistDeviceTrust();
+	}
+	/**
+	* Reviews leaves of the chat against the members' account keys (deviceTrust.ts) and writes the
+	* notices into the timeline at `seq`. Adopts the result in memory only once they are stored; the
+	* caller persists it.
+	*/
+	async reviewLeavesWithMembers(conversationId, group, seq, ts, members, type) {
 		const reviewed = this.reviewedLeaves.get(conversationId) ?? /* @__PURE__ */ new Set();
 		const pinned = new Map(this.pinnedAccountKeys);
 		const result = reviewLeaves({
-			leaves: groupLeaves(session),
+			...group,
 			reviewed,
-			ownDeviceId: this.deviceId,
-			ownLeafKeyB64: ownLeafSignatureKey(session),
 			ownUserId: this.user.id,
 			members,
 			pinned,
@@ -27359,8 +29378,49 @@ var ChatClient = class ChatClient {
 		for (const [userId, key] of result.pinned) if (pinned.get(userId) !== key) this.pinnedAccountKeys.set(userId, key);
 		this.acknowledgedAccountKeys.set(conversationId, result.acknowledged);
 		this.reviewedLeaves.set(conversationId, /* @__PURE__ */ new Set([...reviewed, ...result.reviewed]));
-		this.pendingTrustReviews.delete(conversationId);
-		await this.persistDeviceTrust();
+	}
+	/**
+	* The account device's groups get the review this device gives its own (reviewDevices): leaves it
+	* has not reviewed in the chat against the members' account keys, the notice at the welcome or
+	* commit that brought them, at seq 0 for the group as the takeover found it. In the usual case it
+	* is the same group as this device's, reviewed already: no second notice, no member list. Returns
+	* the conversations not reviewed (no member list, self conversation not anchored yet).
+	*/
+	async reviewTakenOverGroups(groups, accountDeviceId) {
+		const identityKeyB64 = (await this.loadDeviceIdentity().catch((error) => {
+			console.warn("Device identity unreadable, the own leaf is known from the own group only:", error);
+		}))?.publicKeyB64;
+		const failed = [];
+		for (const [conversationId, states] of Object.entries(groups)) try {
+			await this.enqueue(conversationId, () => this.reviewTakenOverGroup(conversationId, states, accountDeviceId, identityKeyB64));
+		} catch (error) {
+			console.warn(`Account device's group in ${conversationId} not reviewed, its messages wait:`, error);
+			failed.push(conversationId);
+		}
+		return failed;
+	}
+	async reviewTakenOverGroup(conversationId, states, accountDeviceId, identityKeyB64) {
+		const session = this.sessions.get(conversationId);
+		const ownKeys = /* @__PURE__ */ new Set();
+		if (session) ownKeys.add(ownLeafSignatureKey(session));
+		if (identityKeyB64) ownKeys.add(identityKeyB64);
+		const unseen = (state) => state.leaves.filter((leaf) => !this.reviewedLeaves.get(conversationId)?.has(leaf.signaturePublicKeyB64) && !(leaf.identity === this.deviceId && ownKeys.has(leaf.signaturePublicKeyB64)) && !(leaf.identity === accountDeviceId && leaf.signaturePublicKeyB64 === state.ownLeafKeyB64));
+		if (!states.some((state) => unseen(state).length > 0)) return;
+		const listed = await this.listMembers(conversationId, { timeoutMs: REVIEW_MEMBER_LIST_TIMEOUT_MS });
+		if (this.awaitsSelfAnchor(conversationId, listed.type)) throw new Error("Self conversation not anchored yet");
+		const members = trustMembers(listed.members);
+		for (const state of states) {
+			const leaves = unseen(state);
+			if (leaves.length === 0) continue;
+			const group = {
+				leaves,
+				ownDeviceId: accountDeviceId,
+				ownLeafKeyB64: state.ownLeafKeyB64
+			};
+			const ts = state.envelope && Date.parse(state.envelope.inserted_at) || Date.now();
+			await this.reviewLeavesWithMembers(conversationId, group, state.envelope?.seq ?? 0, ts, members, listed.type);
+			await this.persistDeviceTrust();
+		}
 	}
 	/**
 	* Without the member list only a cert that verifies against a key acknowledged in this chat
@@ -27400,7 +29460,7 @@ var ChatClient = class ChatClient {
 	*/
 	awaitsSelfAnchor(conversationId, listedType) {
 		if (this.selfConversationAnchor !== void 0) return false;
-		return listedType === "self" || this.convTypes.get(conversationId) === "self" || this.selfConversationId === conversationId;
+		return listedType === "self" || this.convTypes.get(conversationId) === "self";
 	}
 	/**
 	* The people allowed in the self conversation (this user) or in a direct chat (this user and the
@@ -27567,19 +29627,19 @@ var ChatClient = class ChatClient {
 		return raw ? JSON.parse(raw) : void 0;
 	}
 	/** Signs the device key with the account key; without `key` a new one is generated. */
-	async certifyDevice(account, key) {
+	async certifyDevice(account, key, deviceId = this.deviceId) {
 		const { signKeyB64, publicKeyB64 } = key ?? await generateDeviceSigningKey();
 		return {
 			signKeyB64,
 			publicKeyB64,
-			cert: signDeviceCert(account, this.user.id, this.deviceId, publicKeyB64),
+			cert: signDeviceCert(account, this.user.id, deviceId, publicKeyB64),
 			accountKeyB64: account.publicKeyB64
 		};
 	}
-	accountKeyPort() {
+	accountKeyPort(token = this.deviceToken) {
 		return {
-			get: () => getAccountKey(this.config, this.deviceToken),
-			put: (body) => putAccountKey(this.config, this.deviceToken, body)
+			get: () => getAccountKey(this.config, token),
+			put: (body) => putAccountKey(this.config, token, body)
 		};
 	}
 	/** The instance's stored SSO key; a recovery code of the user's own does not count. */
@@ -27597,7 +29657,10 @@ var ChatClient = class ChatClient {
 		try {
 			const account = await ensureAccountKey(this.accountKeyPort(), backupKey, { mayReplace });
 			if (!account) console.warn(ESCROW_CLOSED_WARNING);
-			return account ? await this.certifyDevice(account) : void 0;
+			return account ? {
+				identity: await this.certifyDevice(account),
+				account
+			} : void 0;
 		} catch (error) {
 			console.warn("Device not certified with the account key:", error);
 			return;
@@ -27628,6 +29691,80 @@ var ChatClient = class ChatClient {
 	async adoptLoginBackupKey(backupKey) {
 		await adoptSsoBackupKey(this.storage, backupKey);
 		await this.ensureDeviceIdentity(backupKey, true).catch((error) => console.warn("Device not certified with the account key:", error));
+		if (backupKey) this.accountDeviceAfterLogin(backupKey);
+	}
+	async accountDeviceAfterLogin(backupKey) {
+		await this.ensureAccountDevice(backupKey, () => ensureAccountKey(this.accountKeyPort(), backupKey, { mayReplace: false }).catch((error) => {
+			console.warn("Account key not opened for the account device:", error);
+			return null;
+		}));
+	}
+	/** Set once the server refused to create one (switch off): this client asks no more. */
+	accountDevicesDisabled = false;
+	/**
+	* At an ELIZA login: makes sure the account has an account device whose vault opens with the
+	* backup key of this login. Returns its id, or null while there is none to use: switched off on
+	* the server, another device is setting it up, or a request failed. The login goes on either
+	* way, the next one tries again. `accountKey` is asked only when a new one is to be certified.
+	*/
+	async ensureAccountDevice(backupKey, accountKey) {
+		if (this.botSigningKeyB64 || this.accountDevicesDisabled) return null;
+		try {
+			let now = Date.now();
+			const existing = await getAccountDevice(this.config, this.deviceToken, { onServerTime: (ms) => now = ms });
+			if (existing) {
+				if (await this.storage.getSetting("account_device_id") === existing.device_id) return existing.device_id;
+				const state = await this.rememberAccountDevice(backupKey, existing.device_id);
+				if (state === "usable") return existing.device_id;
+				if (state === "unreadable") return null;
+				if (!abandonedSetup(existing.inserted_at, now)) return null;
+			}
+			const account = await accountKey();
+			if (!account) return null;
+			if (existing) await deleteDevice(this.config, this.deviceToken, existing.device_id);
+			return await this.setUpAccountDevice(backupKey, account);
+		} catch (error) {
+			if (error instanceof AccountDevicesDisabledError) this.accountDevicesDisabled = true;
+			else console.warn("Account device not set up:", error);
+			return null;
+		}
+	}
+	/**
+	* Key packages go up only after the vault holding their private parts is committed: the server
+	* hands out packages of every active device, and the heal of missing devices adds the account
+	* device to existing conversations as soon as it has some, announced or not.
+	*/
+	async setUpAccountDevice(backupKey, account) {
+		const identityKey = toBase64(crypto.getRandomValues(/* @__PURE__ */ new Uint8Array(32)));
+		const { device_id: deviceId, created } = await createAccountDevice(this.config, this.deviceToken, identityKey);
+		if (!created) return null;
+		const identity = await this.certifyDevice(account, void 0, deviceId);
+		const packages = await generateKeyPackages(deviceId, 11, {
+			key: identity,
+			cert: identity.cert
+		});
+		const lease = await acquireVaultLease(this.config, this.deviceToken);
+		if (!lease) {
+			console.warn("Account device created, but another device holds its vault");
+			return null;
+		}
+		let version;
+		try {
+			version = lease.version + 1;
+			const blob = await sealVault(backupKey, firstAccountVault(version, deviceId, identity, packages));
+			const upload = await beginVaultUpload(this.config, this.deviceToken, lease.lease, blob.length);
+			if (upload.version !== version) throw new Error(`Vault upload is version ${upload.version}, expected ${version}`);
+			await uploadVault(upload.upload_url, blob);
+			if (await commitVault(this.config, this.deviceToken, lease.lease, version) === "stale") throw new Error(`Vault version ${version} is stale`);
+			await uploadAccountDeviceKeyPackages(this.config, this.deviceToken, packages.slice(0, 10).map((p) => p.publicB64), packages[10].publicB64);
+			await announceAccountDevice(this.config, this.deviceToken);
+		} finally {
+			await releaseVaultLease(this.config, this.deviceToken, lease.lease).catch((error) => console.warn("Vault lease not released:", error));
+		}
+		await this.storage.setSetting(ACCOUNT_DEVICE_SETTING, deviceId);
+		const seen = Number(await this.storage.getSetting("account_vault_seen")) || 0;
+		await this.storage.setSetting(ACCOUNT_VAULT_SEEN_SETTING, String(Math.max(seen, version)));
+		return deviceId;
 	}
 	/**
 	* Certifies this device with the account key. true if the identity is new or signed again;
@@ -27719,8 +29856,9 @@ var ChatClient = class ChatClient {
 		await this.storage.setSetting(DEVICE_IDENTITY_SETTING, JSON.stringify(identity));
 		this.certifiedAccountKey = identity.accountKeyB64;
 	}
-	async emit(message, senderUserId) {
-		const timer = this.expireTimers.get(message.conversationId) ?? 0;
+	/** `expireTimer`: the timer in effect at a past message's seq (takeover), instead of the current one. */
+	async emit(message, senderUserId, options = {}) {
+		const timer = options.expireTimer ?? this.expireTimers.get(message.conversationId) ?? 0;
 		const expiresAt = timer > 0 && !message.system ? (message.ts ?? Date.now()) + timer * 1e3 : void 0;
 		await this.storage.saveMessage({
 			conversationId: message.conversationId,
@@ -27749,9 +29887,9 @@ var ChatClient = class ChatClient {
 			caption: message.caption,
 			expiresAt
 		});
-		for (const listener of this.messageListeners) listener(message);
+		if (!options.silent) for (const listener of this.messageListeners) listener(message);
 		this.askForUnknownSender(message);
-		this.maybeAutoBackup();
+		if (!options.silent) this.maybeAutoBackup();
 	}
 };
 //#endregion

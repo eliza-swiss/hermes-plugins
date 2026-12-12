@@ -86,6 +86,7 @@ from .prompts import (
     SLASH_LABELS,
     Card,
     CardStore,
+    ModelPicker,
     button_label,
     clarify_choice_text,
     fit_text,
@@ -96,6 +97,8 @@ logger = logging.getLogger(__name__)
 
 PLATFORM = "eliza-chat"
 MAX_MESSAGE_LENGTH = 4000
+MODEL_PICKER_TIMEOUT = 600
+MODEL_PICKER_ERROR = "Modellauswahl fehlgeschlagen. Bitte erneut /model senden."
 PLUGIN_DIR = Path(__file__).resolve().parent
 # Beim Entpacken des Pakets liegt die Bridge neben dem Plugin
 BUNDLED_BRIDGE = PLUGIN_DIR / "bridge" / "bridge.mjs"
@@ -1040,6 +1043,69 @@ class ElizaChatAdapter(BasePlatformAdapter):
         )
         return await self._send_card(card, buttons)
 
+    async def send_model_picker(
+        self, chat_id: str, providers: list, current_model: str, current_provider: str,
+        session_key: str, on_model_selected, metadata=None,
+    ) -> SendResult:
+        """Hermes bietet /model als Text an, wenn wir keine Auswahl senden können."""
+        available = [p for p in providers if p.get("slug") and p.get("models")]
+        if not available:
+            return SendResult(success=False, error="Keine Modelle zur Auswahl")
+        picker = ModelPicker(available, current_model, current_provider, on_model_selected)
+        text, labels = picker.page_content()
+        card = Card(
+            kind="model", chat_id=chat_id, topic=self._topic_of(metadata),
+            session_key=session_key, ref_id=session_key, text=text, labels=labels, picker=picker,
+        )
+        previous = self._cards.pop_by_ref(session_key, "model")
+        if previous:
+            seq, old = previous
+            await self._close_card(old.chat_id, seq, "Modellauswahl durch /model ersetzt.")
+        return await self._send_model_card(card)
+
+    async def _send_model_card(self, card: Card) -> SendResult:
+        buttons = [{"id": key, "label": label, "style": "normal"} for key, label in card.labels.items()]
+        return await self._send_card(card, buttons)
+
+    async def _resolve_model(self, seq: int, card: Card, button: str) -> None:
+        """Die Karte ist bereits entnommen. Nur angebotene Knöpfe gelangen hierher."""
+        picker = card.picker
+        if picker is None or time.monotonic() - picker.started > MODEL_PICKER_TIMEOUT:
+            await self._close_card(card.chat_id, seq, "Modellauswahl abgelaufen. Bitte erneut /model senden.")
+            return
+        if button == "cancel":
+            await self._close_card(card.chat_id, seq, "Modellauswahl abgebrochen.")
+            return
+
+        if button.startswith("m") or button == "confirm":
+            provider = picker.providers[picker.provider_index]
+            slug = provider["slug"]
+            warning = None
+            if button == "confirm":
+                model = picker.pending_model
+            else:
+                from hermes_cli.model_selection_guards import combined_selection_warning
+
+                model = provider["models"][int(button[1:])]
+                # Wie bei Hermes' Telegram-Auswahl: Der Preisabruf kann das Netz brauchen.
+                warning = await asyncio.to_thread(combined_selection_warning, model, provider=slug)
+            if warning is None:
+                result = await picker.on_model_selected(card.chat_id, model, slug)
+                # Auch Fehler beim Wechsel kommen als Text von Hermes.
+                await self._close_card(card.chat_id, seq, fit_text(self.format_message(result)))
+                return
+            picker.pending_model = model
+            card.text = fit_text(self.format_message(
+                f"⚠ {warning.title}\n{model} ({slug})\n\n{warning.message}"
+            ))
+            card.labels = {"confirm": "Trotzdem wechseln", "cancel": "Abbrechen"}
+        else:
+            picker.navigate(button)
+            card.text, card.labels = picker.page_content()
+
+        sent = await self._send_model_card(card)
+        await self._close_card(card.chat_id, seq, "Modellauswahl fortgesetzt." if sent.success else MODEL_PICKER_ERROR)
+
     async def send_slash_confirm(
         self,
         chat_id: str,
@@ -1111,6 +1177,9 @@ class ElizaChatAdapter(BasePlatformAdapter):
         label = card.labels[button]
         result: Optional[str] = None
         try:
+            if card.kind == "model":
+                await self._resolve_model(seq, card, button)
+                return
             if card.kind == "approval":
                 outcome = self._resolve_approval(card, button, label)
             elif card.kind == "clarify":
@@ -1119,7 +1188,7 @@ class ElizaChatAdapter(BasePlatformAdapter):
                 outcome, result = await self._resolve_slash(card, button, label)
         except Exception:  # noqa: BLE001
             logger.exception("eliza-chat: Knopf-Antwort auf Karte %s nicht aufgelöst", seq)
-            outcome = OUTCOME_EXPIRED
+            outcome = MODEL_PICKER_ERROR if card.kind == "model" else OUTCOME_EXPIRED
         await self._close_card(card.chat_id, seq, with_outcome(card.text, outcome))
         if result:
             # Ergebnis des Befehls als neue Nachricht im Thema der Karte
