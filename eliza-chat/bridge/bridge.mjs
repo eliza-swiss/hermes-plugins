@@ -34343,6 +34343,26 @@ var Bridge = class {
 			this.deps.log("Meldung fehlgeschlagen:", err instanceof Error ? err.stack ?? err.message : err);
 		});
 	}
+	/** Nur die Referenz kommt vom Absender. Text und Autorschaft stammen aus dem lokalen Verlauf. */
+	async resolveQuote(client, m) {
+		const seq = m.replyTo;
+		if (seq == null || !Number.isSafeInteger(seq) || seq <= 0 || seq >= m.seq) return;
+		const storage = await this.accountStorage();
+		if (!storage) return;
+		const target = (await storage.loadMessages(m.conversationId)).find((r) => r.conversationId === m.conversationId && r.seq === seq);
+		if (!target || target.deleted || target.system || target.viewOnce || target.poll || target.contact || target.live) return;
+		if (target.expiresAt != null && target.expiresAt <= Date.now()) return;
+		if (normalizeTopic(target.topic) !== normalizeTopic(m.topic)) return;
+		if (!target.own && target.senderHandle !== client.botOwner?.handle) return;
+		const text = target.file ? target.caption : target.text;
+		if (!text?.trim()) return;
+		return {
+			seq,
+			text,
+			own: target.own,
+			senderHandle: target.senderHandle
+		};
+	}
 	/** Meldet eine Nachricht des Besitzers genau einmal (seq über dem Cursor), in Ankunftsreihenfolge. */
 	report(client, m, gen) {
 		this.enqueue(() => this.reportNow(client, m, gen));
@@ -34371,6 +34391,11 @@ var Bridge = class {
 		} else if (unsupported) {
 			text = "";
 			extra = { unsupported };
+		}
+		if (m.replyTo && !unsupported && !extra.fileError) {
+			const quote = await this.resolveQuote(client, m).catch(() => void 0);
+			if (gen !== this.generation) return;
+			if (quote) extra.quote = quote;
 		}
 		const topic = normalizeTopic(m.topic);
 		const topicTitle = topic ? this.topicTitleFor(client, m.conversationId, topic) : void 0;

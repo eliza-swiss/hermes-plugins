@@ -76,6 +76,7 @@ from gateway.platforms.base import (
 from gateway.platforms.event import clean_attachment_filename
 from gateway.platforms.helpers import strip_markdown
 
+from . import menu
 from .prompts import (
     CARD_INVALID,
     CLARIFY_OTHER_ID,
@@ -86,6 +87,7 @@ from .prompts import (
     SLASH_LABELS,
     Card,
     CardStore,
+    ChoicePicker,
     ModelPicker,
     button_label,
     clarify_choice_text,
@@ -97,7 +99,7 @@ logger = logging.getLogger(__name__)
 
 PLATFORM = "eliza-chat"
 MAX_MESSAGE_LENGTH = 4000
-MODEL_PICKER_TIMEOUT = 600
+PICKER_TIMEOUT = 600
 MODEL_PICKER_ERROR = "Modellauswahl fehlgeschlagen. Bitte erneut /model senden."
 PLUGIN_DIR = Path(__file__).resolve().parent
 # Beim Entpacken des Pakets liegt die Bridge neben dem Plugin
@@ -1043,6 +1045,191 @@ class ElizaChatAdapter(BasePlatformAdapter):
         )
         return await self._send_card(card, buttons)
 
+    def set_message_handler(self, handler) -> None:
+        """Erst Hermes prüfen und antworten lassen. Listen bei Erfolg um Knöpfe ergänzen."""
+        if handler is None:
+            return super().set_message_handler(None)
+
+        async def with_menu(event):
+            view = (event.metadata or {}).get("eliza_menu")
+            reply = await handler(event)
+            if not view or not isinstance(reply, str) or not reply:
+                return reply
+            try:
+                if await self._show_menu(event, view, reply):
+                    return None
+            except Exception:  # Die Originalantwort bleibt bei Fehlern verfügbar.
+                logger.exception("eliza-chat: Menü nicht verfügbar")
+            return reply
+
+        # BasePlatformAdapter erkennt die gemeinsame Laufzeit am Besitzer des Handlers.
+        with_menu.__self__ = getattr(handler, "__self__", None)
+        super().set_message_handler(with_menu)
+
+    async def _show_menu(self, event, view: str, reply: str) -> bool:
+        from gateway.slash_access import policy_for_runner_source
+
+        source = event.source
+        policy = policy_for_runner_source(self.gateway_runner, source)
+
+        # quick_commands können die gleichnamigen Hermes-Befehle ersetzen.
+        quick = getattr(getattr(self.gateway_runner, "config", None), "quick_commands", None) or {}
+
+        def allowed(command):
+            return command not in quick and policy.can_run(source.user_id, command)
+
+        if not allowed(event.get_command()):
+            return False
+        session = self._event_session_key(event)
+        title = self.format_message(reply)
+        if view == "main":
+            choices = menu.MAIN
+            title = "Hermes · Menü\n\n" + title
+            runner = self.gateway_runner
+            if allowed("reasoning") and runner is not None:
+                # Die Detailanzeige ist optional. Ein Hermes-Update darf bei geänderter
+                # Konfigurations-API nicht das gesamte Menü ausser Betrieb setzen.
+                try:
+                    with self._in_profile():
+                        route = runner._session_model_override(session) or {}
+                        config = runner._resolve_session_reasoning_config(
+                            source=source, session_key=session, model=route.get("model", "")
+                        )
+                    effort = "Standard" if config is None else (
+                        config.get("effort", "medium") if config.get("enabled", True) else "aus"
+                    )
+                    title += f"\nDenkintensität · {effort}"
+                except Exception:
+                    logger.debug("eliza-chat: Denkintensität nicht verfügbar", exc_info=True)
+        elif view == "settings":
+            title, choices = "Weitere Einstellungen", menu.SETTINGS
+        elif view == "info":
+            choices = menu.INFO
+        elif view == "skills":
+            query = event.metadata.get("eliza_search", "")
+            with self._in_profile():
+                choices = await asyncio.to_thread(menu.skill_options, query, allowed)
+            title = "Skill starten · Suchen mit /menu skills <Suchwort>"
+            if not choices:
+                title += "\nKeine passenden Skills gefunden."
+                choices = menu.options(("/menu", "← Hauptmenü"))
+        elif view == "voice":
+            title += "\nDie Einstellung gilt für den ganzen Chat."
+            choices = menu.VOICE
+        elif view == "busy":
+            title += "\nDie Einstellung gilt für das ganze Profil."
+            choices = menu.BUSY
+        else:
+            choices = menu.listing_options(view, reply)
+            if view == "personality":
+                title = "Persönlichkeit für das ganze Profil wählen"
+            else:
+                title = "Frühere Sitzung in diesem Thema fortsetzen"
+
+        def visible(item):
+            command = item["value"].split()[0][1:]
+            if item["value"] == "/menu info":
+                return any(allowed(name) for name in ("usage", "context", "insights"))
+            if item["value"] == "/menu settings":
+                return any(allowed(name) for name in ("personality", "busy", "help"))
+            return allowed("status" if command == "menu" else command)
+
+        choices = [c for c in choices if visible(c)]
+        if not choices:
+            return False
+        result = await self._send_choices(
+            source.chat_id, source.thread_id, session, title, choices, None, cancel=view != "main"
+        )
+        return result.success
+
+    async def send_update_prompt(
+        self, chat_id: str, prompt: str, default: str = "", session_key: str = "", metadata=None,
+    ) -> SendResult:
+        """Nur die konkrete, noch offene Update-Frage beantworten. Sonst greift Hermes' Textweg."""
+        runner = self.gateway_runner
+        path = runner._update_paths().prompt
+
+        def prompt_id():
+            try:
+                data = json.loads(path.read_text(encoding="utf-8-sig"))
+                if data.get("prompt") == prompt and data.get("default", "") == default:
+                    return data.get("id")
+            except (OSError, ValueError):
+                return None
+
+        ref = prompt_id()
+        if not ref or not callable(getattr(runner, "_hm_update_prompt_reply", None)):
+            # Der Update-Watcher prüft nur auf eine Exception, nicht auf SendResult.success.
+            raise RuntimeError("Keine eindeutige Hermes-Update-Frage")
+
+        async def answer(chat, value):
+            if prompt_id() != ref:
+                return OUTCOME_EXPIRED
+            # Hermes prüft die Sitzung und schliesst die offene Frage selbst. Keine
+            # Ja/Nein-Nachricht an den Agenten, wenn die Frage inzwischen erledigt ist.
+            return runner._hm_update_prompt_reply(MessageEvent(text=value), session_key) or OUTCOME_EXPIRED
+
+        title = f"Hermes-Update\n\n{prompt}"
+        if default:
+            title += f"\nStandard · {default}"
+        result = await self._send_choices(
+            chat_id, self._topic_of(metadata), session_key, title,
+            menu.options(("y", "Ja"), ("n", "Nein")), answer, cancel=False,
+        )
+        if not result.success:
+            raise RuntimeError("Update-Frage konnte nicht gesendet werden")
+        return result
+
+    async def send_choice_picker(
+        self, chat_id: str, title: str, choices: list, session_key: str,
+        on_choice_selected, metadata=None,
+    ) -> SendResult:
+        """Gemeinsame Auswahl für /reasoning, /fast und Angebote bei erreichtem Nutzungslimit."""
+        from agent.i18n import t
+
+        if not callable(on_choice_selected):
+            return SendResult(success=False, error="Keine Auswahlaktion")
+        if title == t("gateway.usage_limit.picker_title"):
+            title += "\nMit der Auswahl wechselst du das Modell für diese Sitzung und wiederholst die Anfrage."
+        return await self._send_choices(
+            chat_id, self._topic_of(metadata), session_key, self.format_message(title), choices, on_choice_selected
+        )
+
+    async def _send_choices(
+        self, chat_id, topic, session_key, title, choices, callback, *, cancel=True
+    ) -> SendResult:
+        if not choices or any(not item.get("value") for item in choices):
+            return SendResult(success=False, error="Keine Auswahl verfügbar")
+        picker = ChoicePicker(title, choices, callback, cancel=cancel)
+        text, labels = picker.page_content()
+        card = Card(kind="choice", chat_id=chat_id, topic=topic, session_key=session_key,
+                    text=text, labels=labels, choice=picker)
+        return await self._send_picker_card(card)
+
+    async def _resolve_choice(self, seq: int, card: Card, button: str) -> str:
+        picker = card.choice
+        if picker is None or time.monotonic() - picker.started > PICKER_TIMEOUT:
+            return OUTCOME_EXPIRED
+        if button == "cancel":
+            return "Auswahl abgebrochen."
+        if button in ("next", "prev"):
+            picker.page += 1 if button == "next" else -1
+            card.text, card.labels = picker.page_content()
+            sent = await self._send_picker_card(card)
+            return "Auswahl fortgesetzt." if sent.success else "Seite konnte nicht geladen werden."
+        choice = picker.choices[int(button[1:])]
+        if picker.on_choice_selected is None:
+            # Die einzige Eingabe des Clients ist der geprüfte Knopfindex. Die seq der
+            # einmaligen Karte dient als eindeutiger Bezug für die Antwort im selben Thema.
+            self._on_event({
+                "event": "message", "conversationId": card.chat_id, "seq": seq,
+                "senderHandle": self._owner, "topic": card.topic, "text": choice["value"],
+            })
+            return f"✓ {card.labels[button]}"
+        with self._in_profile():
+            result = await picker.on_choice_selected(card.chat_id, str(choice["value"]))
+        return fit_text(self.format_message(result)) if result else OUTCOME_EXPIRED
+
     async def send_model_picker(
         self, chat_id: str, providers: list, current_model: str, current_provider: str,
         session_key: str, on_model_selected, metadata=None,
@@ -1061,16 +1248,16 @@ class ElizaChatAdapter(BasePlatformAdapter):
         if previous:
             seq, old = previous
             await self._close_card(old.chat_id, seq, "Modellauswahl durch /model ersetzt.")
-        return await self._send_model_card(card)
+        return await self._send_picker_card(card)
 
-    async def _send_model_card(self, card: Card) -> SendResult:
+    async def _send_picker_card(self, card: Card) -> SendResult:
         buttons = [{"id": key, "label": label, "style": "normal"} for key, label in card.labels.items()]
         return await self._send_card(card, buttons)
 
     async def _resolve_model(self, seq: int, card: Card, button: str) -> None:
         """Die Karte ist bereits entnommen. Nur angebotene Knöpfe gelangen hierher."""
         picker = card.picker
-        if picker is None or time.monotonic() - picker.started > MODEL_PICKER_TIMEOUT:
+        if picker is None or time.monotonic() - picker.started > PICKER_TIMEOUT:
             await self._close_card(card.chat_id, seq, "Modellauswahl abgelaufen. Bitte erneut /model senden.")
             return
         if button == "cancel":
@@ -1103,7 +1290,7 @@ class ElizaChatAdapter(BasePlatformAdapter):
             picker.navigate(button)
             card.text, card.labels = picker.page_content()
 
-        sent = await self._send_model_card(card)
+        sent = await self._send_picker_card(card)
         await self._close_card(card.chat_id, seq, "Modellauswahl fortgesetzt." if sent.success else MODEL_PICKER_ERROR)
 
     async def send_slash_confirm(
@@ -1177,6 +1364,9 @@ class ElizaChatAdapter(BasePlatformAdapter):
         label = card.labels[button]
         result: Optional[str] = None
         try:
+            if card.kind == "choice":
+                await self._close_card(card.chat_id, seq, await self._resolve_choice(seq, card, button))
+                return
             if card.kind == "model":
                 await self._resolve_model(seq, card, button)
                 return
@@ -1188,6 +1378,9 @@ class ElizaChatAdapter(BasePlatformAdapter):
                 outcome, result = await self._resolve_slash(card, button, label)
         except Exception:  # noqa: BLE001
             logger.exception("eliza-chat: Knopf-Antwort auf Karte %s nicht aufgelöst", seq)
+            if card.kind == "choice":
+                await self._close_card(card.chat_id, seq, "Auswahl fehlgeschlagen. Bitte erneut versuchen.")
+                return
             outcome = MODEL_PICKER_ERROR if card.kind == "model" else OUTCOME_EXPIRED
         await self._close_card(card.chat_id, seq, with_outcome(card.text, outcome))
         if result:
@@ -1299,8 +1492,30 @@ class ElizaChatAdapter(BasePlatformAdapter):
             chat_topic=msg.get("topicTitle") or None,
             message_id=str(msg.get("seq")),
         )
+        text = msg.get("text") or ""
+        metadata = {}
+        quick = getattr(getattr(self.gateway_runner, "config", None), "quick_commands", None) or {}
+        if not media:
+            # /menu ist ein lokaler Alias für /status. Die Antwort kommt vom Gateway
+            # und enthält das tatsächliche Modell und den Kontext des aktuellen Themas.
+            parts = text.strip().split(maxsplit=2)
+            if parts and parts[0].lower() == "/menu" and "menu" not in quick and "status" not in quick:
+                view = parts[1].lower() if len(parts) > 1 else "main"
+                metadata["eliza_menu"] = view if view in ("skills", "settings", "info") else "main"
+                if view == "skills" and len(parts) > 2:
+                    metadata["eliza_search"] = parts[2]
+                text = "/status"
+            elif text.strip().lower() in ("/voice status", "/busy", "/personality", "/sessions", "/sessions full"):
+                metadata["eliza_menu"] = parts[0][1:].lower()
+        quote = msg.get("quote") or {}
         return MessageEvent(
-            text=msg.get("text") or "",  # bei Dateien die Bildunterschrift
+            reply_to_message_id=str(quote["seq"]) if quote else None,
+            reply_to_text=quote.get("text"),
+            reply_to_author_id=quote.get("senderHandle"),
+            reply_to_author_name=quote.get("senderHandle"),
+            reply_to_is_own_message=bool(quote.get("own")),
+            metadata=metadata,
+            text=text,  # bei Dateien die Bildunterschrift
             message_type=media.pop("message_type", MessageType.TEXT),
             source=source,
             raw_message=msg,

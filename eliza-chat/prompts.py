@@ -1,4 +1,4 @@
-"""Knopf-Karten (Stufe 3): Freigaben, Rückfragen und Bestätigungen von Hermes.
+"""Knopf-Karten für Hermes und das ELIZA-Menü.
 
 Das Plugin sendet eine Rückfrage als Karte mit Knöpfen (``send_actions``) und merkt sie sich
 unter ihrer ``seq``. Die erste Antwort des Besitzers (``action_reply``) nimmt die Karte aus dem
@@ -76,6 +76,46 @@ def button_label(text: str) -> str:
         kept.append(char)
         used += width
     return "".join(kept) + ELLIPSIS
+
+
+@dataclass
+class ChoicePicker:
+    """Hermes liefert Werte und Callback. Der Chat kennt nur Indizes der sichtbaren Seite."""
+
+    title: str
+    choices: list[dict]
+    # Menübefehle gehen über den normalen Nachrichteneingang, ohne Hermes-Callback.
+    on_choice_selected: Optional[Callable[[str, str], Awaitable[str]]]
+    cancel: bool = True
+    page: int = 0
+    started: float = field(default_factory=time.monotonic)
+
+    def page_content(self) -> tuple[str, dict[str, str]]:
+        size = MAX_BUTTONS - int(self.cancel)
+        if len(self.choices) > size:
+            size -= 2
+        pages = (len(self.choices) + size - 1) // size
+        start = self.page * size
+        title = self.title
+        if pages > 1:
+            title += f" ({self.page + 1}/{pages})"
+        labels = {}
+        for index, choice in enumerate(self.choices[start:start + size], start):
+            label = str(choice.get("label") or choice["value"])
+            if choice.get("is_current"):
+                label = "✓ " + label
+            if utf16_len(label) > BUTTON_LABEL_LIMIT:
+                # Hinweise zu Kosten und ähnlich beginnende lange Namen lesbar lassen.
+                title += f"\n{index + 1}. {label}"
+                label = f"{index + 1}. {label}"
+            labels[f"c{index}"] = button_label(label)
+        if self.page:
+            labels["prev"] = "← Vorherige Seite"
+        if self.page + 1 < pages:
+            labels["next"] = "Nächste Seite →"
+        if self.cancel:
+            labels["cancel"] = "Abbrechen"
+        return fit_text(title), labels
 
 
 @dataclass
@@ -163,7 +203,7 @@ class ModelPicker:
 class Card:
     """Eine offene Karte: was sie fragt und wie eine Antwort in Hermes aufgelöst wird."""
 
-    kind: Literal["approval", "clarify", "slash", "model"]
+    kind: Literal["approval", "clarify", "slash", "model", "choice"]
     chat_id: str
     topic: Optional[str]
     text: str  # wie gesendet (Klartext, gekürzt)
@@ -172,6 +212,7 @@ class Card:
     request_id: Optional[str] = None  # Freigabe: genau diese Anfrage in tools.approval
     ref_id: Optional[str] = None  # Rückfrage: clarify_id; Bestätigung: confirm_id, Modell: session_key
     picker: Optional[ModelPicker] = None
+    choice: Optional[ChoicePicker] = None
 
 
 class CardStore:

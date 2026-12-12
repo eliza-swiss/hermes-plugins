@@ -296,6 +296,37 @@ Die Themen kennt nur der verschlüsselte Inhalt der Nachrichten; der Chat-Server
   dasselbe wie `eliza-chat:<conv>` («Allgemein»); `eliza-chat:<conv>:all` und ungültige Themen
   lehnt das Plugin als Ziel ab («Alle Nachrichten» ist nur eine Ansicht der Apps).
 
+## Hermes-Menü
+
+Sende `/menu` im gewünschten Thema. Du siehst den aktuellen Hermes-Status mit Modell und
+Kontextverbrauch, soweit bekannt, und kannst direkt eine Funktion wählen. Für das Menü braucht
+dein Konto Zugriff auf `/status`. Hermes prüft die Befehle auch beim Antippen. Nach zehn Minuten
+läuft die Auswahl ab.
+
+| Menüpunkt | Wirkung |
+|---|---|
+| Modell wählen | Öffnet `/model --session` für dieses Thema |
+| Denkintensität | Öffnet die Auswahl von `/reasoning` mit den Einstellungen von Hermes |
+| Geschwindigkeit | Zeigt die Optionen von `/fast` bei unterstützten Modellen. Beschleunigte Verarbeitung kann mehr kosten |
+| Sprachausgabe | Zeigt den Sprachmodus. Die Auswahl gilt für den ganzen Chat |
+| Verbrauch und Status | Führt zu Verbrauch, Limits, Kontextfenster und Nutzungsstatistik |
+| Skills | Startet mit einem Tipp einen für diesen Chat verfügbaren Skill. Mit `/menu skills <Suchwort>` kannst du die Liste filtern |
+| Sitzungen | Zeigt frühere Sitzungen aus `/sessions full`, die du mit `/resume` fortsetzen kannst |
+| Weitere Einstellungen | Persönlichkeit, Umgang mit Nachrichten während einer laufenden Aufgabe und Hilfe. Persönlichkeit und Verhalten gelten für das Profil |
+
+Die Textbefehle bleiben erhalten. `/voice` schaltet den Modus direkt um. Mit `/voice status`
+siehst du die Auswahl. `/skills` bleibt für die Freigabe von Skill-Änderungen reserviert.
+Bei erreichten Nous-Limits kann Hermes Ersatzmodelle anbieten. Mit der Auswahl wechselst du
+das Modell für die Sitzung und lässt Hermes die abgewiesene Anfrage erneut versuchen.
+Rückfragen eines laufenden Hermes-Updates kannst du mit Ja oder Nein beantworten.
+
+## Auf eine Nachricht antworten
+
+Wenn du in ELIZA Chat auf eine Nachricht antwortest, bekommt Hermes den zitierten Text aus dem
+lokalen Verlauf des Bots mit. Bei Dateien zählt die Bildunterschrift. Die Nachricht muss noch
+im selben Thema verfügbar sein. Gelöschte und abgelaufene Nachrichten, Einmalansichten und
+Systemmeldungen werden nicht zitiert. Fehlt das Zitat, erhält Hermes deine Antwort trotzdem.
+
 ## Modell auswählen
 
 Sende `/model` im gewünschten Thema. Wähle zuerst den Anbieter und dann das Modell. Bei nur
@@ -391,3 +422,8 @@ nur der Kopplungscode.
 
 Aktualisiere das Plugin wie unter «Plugin aktualisieren» und starte das Gateway neu. Danach
 kannst du mit `/model` das Modell über Knöpfe auswählen. Die bestehende Kopplung bleibt erhalten.
+
+**Update auf 0.9.0 (Hermes-Menü und Zitate)**
+
+Aktualisiere das Plugin wie unter «Plugin aktualisieren» und starte das Gateway neu.
+Sende im Chat `/menu`. Für das Update von 0.8.0 kannst du die bestehende Kopplung behalten.
