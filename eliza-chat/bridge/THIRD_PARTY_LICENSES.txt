@@ -31,7 +31,7 @@ SOFTWARE.
 
 ------------------------------------------------------------------------------
 
-@hpke/core@1.8.0
+@hpke/core@1.9.0
 License: MIT
 
 MIT License
@@ -285,7 +285,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ------------------------------------------------------------------------------
 
-ts-mls@1.6.2
+ts-mls@1.6.4
 License: MIT
 
 MIT License

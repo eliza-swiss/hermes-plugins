@@ -1,4 +1,4 @@
-import { $ as hexToBytes$1, A as add5H, B as shrSH, D as add3L, E as add3H, H as split, I as rotrBH, J as bytesToHex$2, L as rotrBL, O as add4H, Q as createView$2, R as rotrSH, S as memoized, T as add, U as abytes$2, V as shrSL, W as aexists$2, X as concatBytes, Y as clean$2, Z as createHasher$2, a as normalizeZ, b as copyBytes$1, d as mod$2, et as isBytes$2, f as pow2$1, j as add5L, k as add4L, l as isNegativeLE, m as abool, n as createKeygen$1, nt as randomBytes$1, o as wNAF, p as aInRange$1, q as aoutput$2, rt as rotr$2, t as createCurveFields, tt as oidNist$2, w as validateObject$1, y as bytesToNumberLE$1, z as rotrSL } from "./assets/curve-53MNkQVU.js";
+import { $ as hexToBytes$1, A as add5H$1, B as shrSH$1, D as add3L$1, E as add3H$1, H as split$1, I as rotrBH$1, J as bytesToHex$2, L as rotrBL$1, O as add4H$1, Q as createView$2, R as rotrSH$1, S as memoized, T as add$1, U as abytes$2, V as shrSL$1, W as aexists$2, X as concatBytes, Y as clean$2, Z as createHasher$2, a as normalizeZ, b as copyBytes$1, d as mod$2, et as isBytes$2, f as pow2$1, j as add5L$1, k as add4L$1, l as isNegativeLE, m as abool, n as createKeygen$1, nt as randomBytes$1, o as wNAF, p as aInRange$1, q as aoutput$2, rt as rotr$2, t as createCurveFields, tt as oidNist$2, w as validateObject$1, y as bytesToNumberLE$1, z as rotrSL$1 } from "./assets/curve-53MNkQVU.js";
 import { createRequire } from "node:module";
 import { createInterface } from "node:readline";
 import { chmod, mkdir, readFile, readdir, stat, unlink, writeFile } from "node:fs/promises";
@@ -768,7 +768,12 @@ var en_default = {
 	"Angemeldet bei {domain} als": "Signed in at {domain} as",
 	"Dieses Gerät wird eingerichtet": "Setting up this device",
 	"Gerade sichert ein anderes Gerät. Versuche es in ein paar Minuten nochmals.": "Another device is backing up right now. Try again in a few minutes.",
-	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "This device was offline too long and needs to be renewed, but you have reached the maximum number of devices. Revoke a device you no longer use, then open the chat again."
+	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "This device was offline too long and needs to be renewed, but you have reached the maximum number of devices. Revoke a device you no longer use, then open the chat again.",
+	"Diese Version von ELIZA Chat ist veraltet. Bitte aktualisiere die App.": "This version of ELIZA Chat is outdated. Please update the app.",
+	"Diese Version von ELIZA Chat ist veraltet. Bitte lade die Seite neu.": "This version of ELIZA Chat is outdated. Please reload the page.",
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Aktualisiere die App auf diesem Gerät.": "Your backup comes from a newer version of ELIZA Chat. Update the app on this device.",
+	"Diese Nachricht braucht eine neuere Version von ELIZA Chat.": "This message needs a newer version of ELIZA Chat.",
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Your backup comes from a newer version of ELIZA Chat. Please reload the page."
 };
 var fr_default = {
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Il manque encore ton historique antérieur sur cet appareil. Si tu révoques l’autre appareil maintenant, il risque d’être perdu.",
@@ -1491,7 +1496,12 @@ var fr_default = {
 	"Angemeldet bei {domain} als": "Connecté sur {domain} en tant que",
 	"Dieses Gerät wird eingerichtet": "Configuration de cet appareil",
 	"Gerade sichert ein anderes Gerät. Versuche es in ein paar Minuten nochmals.": "Un autre appareil effectue une sauvegarde en ce moment. Réessaie dans quelques minutes.",
-	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "Cet appareil est resté hors ligne trop longtemps et doit être renouvelé, mais tu as atteint le nombre maximal d'appareils. Révoque un appareil que tu n'utilises plus, puis rouvre le chat."
+	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "Cet appareil est resté hors ligne trop longtemps et doit être renouvelé, mais tu as atteint le nombre maximal d'appareils. Révoque un appareil que tu n'utilises plus, puis rouvre le chat.",
+	"Diese Version von ELIZA Chat ist veraltet. Bitte aktualisiere die App.": "Cette version d’ELIZA Chat est obsolète. Mets l’app à jour.",
+	"Diese Version von ELIZA Chat ist veraltet. Bitte lade die Seite neu.": "Cette version d’ELIZA Chat est obsolète. Recharge la page.",
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Aktualisiere die App auf diesem Gerät.": "Ta sauvegarde provient d’une version plus récente d’ELIZA Chat. Mets l’app à jour sur cet appareil.",
+	"Diese Nachricht braucht eine neuere Version von ELIZA Chat.": "Ce message nécessite une version plus récente d’ELIZA Chat.",
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Ta sauvegarde provient d’une version plus récente d’ELIZA Chat. Recharge la page."
 };
 var it_default = {
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Su questo dispositivo manca ancora la tua cronologia precedente. Se revochi ora l’altro dispositivo, potrebbe andare persa.",
@@ -2214,7 +2224,12 @@ var it_default = {
 	"Angemeldet bei {domain} als": "Accesso su {domain} come",
 	"Dieses Gerät wird eingerichtet": "Configurazione di questo dispositivo",
 	"Gerade sichert ein anderes Gerät. Versuche es in ein paar Minuten nochmals.": "Un altro dispositivo sta eseguendo un backup in questo momento. Riprova tra qualche minuto.",
-	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "Questo dispositivo è rimasto offline troppo a lungo e deve essere rinnovato, ma hai raggiunto il numero massimo di dispositivi. Revoca un dispositivo che non usi più, poi riapri la chat."
+	"Dieses Gerät war zu lange offline und muss erneuert werden, du hast aber die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, und öffne den Chat dann neu.": "Questo dispositivo è rimasto offline troppo a lungo e deve essere rinnovato, ma hai raggiunto il numero massimo di dispositivi. Revoca un dispositivo che non usi più, poi riapri la chat.",
+	"Diese Version von ELIZA Chat ist veraltet. Bitte aktualisiere die App.": "Questa versione di ELIZA Chat è obsoleta. Aggiorna l’app.",
+	"Diese Version von ELIZA Chat ist veraltet. Bitte lade die Seite neu.": "Questa versione di ELIZA Chat è obsoleta. Ricarica la pagina.",
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Aktualisiere die App auf diesem Gerät.": "Il tuo backup proviene da una versione più recente di ELIZA Chat. Aggiorna l’app su questo dispositivo.",
+	"Diese Nachricht braucht eine neuere Version von ELIZA Chat.": "Questo messaggio richiede una versione più recente di ELIZA Chat.",
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Il tuo backup proviene da una versione più recente di ELIZA Chat. Ricarica la pagina."
 };
 //#endregion
 //#region ../core/src/i18n/i18n.ts
@@ -2310,6 +2325,17 @@ var TenantSuspendedError = class extends ConnectionUnavailableError {
 	}
 };
 /**
+* The server no longer accepts this app version (CLIENT_PROTOCOL below its minimum). A subclass so
+* that every start path keeps the account and local data, as on a failed connection: after the
+* update the same device continues.
+*/
+var ClientOutdatedError = class extends ConnectionUnavailableError {
+	constructor() {
+		super(426, t("Diese Version von ELIZA Chat ist veraltet. Bitte aktualisiere die App."), "client_outdated");
+		this.name = "ClientOutdatedError";
+	}
+};
+/**
 * The same request may succeed later unchanged: the server was unreachable or failed, or the
 * start asks for a retry. A login token stays usable, so the UI keeps it instead of signing out.
 */
@@ -2389,6 +2415,7 @@ async function fetchJson(config, method, path, body, token, signal, options) {
 			method,
 			headers: {
 				"content-type": "application/json",
+				"x-chat-protocol": String(2),
 				...token ? { authorization: `Bearer ${token}` } : {}
 			},
 			body: body === void 0 ? void 0 : JSON.stringify(body),
@@ -2402,6 +2429,7 @@ async function fetchJson(config, method, path, body, token, signal, options) {
 	if (!response.ok) {
 		const code = typeof payload?.error === "string" ? payload.error : void 0;
 		if (response.status === 403 && code === "tenant_suspended") throw new TenantSuspendedError();
+		if (response.status === 426 && code === "client_outdated") throw new ClientOutdatedError();
 		if (response.status === 401 && code === "unauthorized" && token) config.onUnauthorized?.();
 		throw new ApiError(describeError$1(response.status, payload), response.status, code);
 	}
@@ -2583,7 +2611,8 @@ function isUnauthorizedError(error) {
 /**
 * Weist der Server diesen Token nachweislich ab? Nur `isUnauthorizedError` gilt als
 * Beweis; alles andere, auch Netzfehler, 5xx und Zeitüberschreitung, nicht. Ein
-* gesperrter Mandant wirft TenantSuspendedError: Der Token ist dann nicht das Problem.
+* gesperrter Mandant wirft TenantSuspendedError, eine veraltete App ClientOutdatedError:
+* Der Token ist dann nicht das Problem.
 */
 async function isTokenRejected(config, token) {
 	let timer;
@@ -2594,7 +2623,7 @@ async function isTokenRejected(config, token) {
 		await Promise.race([listDevices(config, token), timeout]);
 		return false;
 	} catch (e) {
-		if (e instanceof TenantSuspendedError) throw e;
+		if (e instanceof TenantSuspendedError || e instanceof ClientOutdatedError) throw e;
 		return isUnauthorizedError(e);
 	} finally {
 		clearTimeout(timer);
@@ -4377,7 +4406,13 @@ var CONNECT_TIMEOUT_MS = 15e3;
 */
 function connectTransport(socketUrl, deviceToken, deviceId, webSocket) {
 	const socket = new Socket(socketUrl, {
-		params: typeof deviceToken === "function" ? () => ({ token: deviceToken() }) : { token: deviceToken },
+		params: typeof deviceToken === "function" ? () => ({
+			token: deviceToken(),
+			chat_protocol: 2
+		}) : {
+			token: deviceToken,
+			chat_protocol: 2
+		},
 		...webSocket ? { transport: webSocket } : {}
 	});
 	socket.connect();
@@ -4802,6 +4837,71 @@ var SHA256_IV$2 = /* @__PURE__ */ Uint32Array.from([
 	528734635,
 	1541459225
 ]);
+/** Initial SHA512 state from RFC 6234 §6.3: eight RFC 64-bit `H(0)` words stored as sixteen
+* big-endian 32-bit halves. Derived from the fractional parts of the square roots of the first
+* eight prime numbers. Exported as a shared table; callers must treat it as read-only because
+* constructors copy halves from it by index. */
+var SHA512_IV$1 = /* @__PURE__ */ Uint32Array.from([
+	1779033703,
+	4089235720,
+	3144134277,
+	2227873595,
+	1013904242,
+	4271175723,
+	2773480762,
+	1595750129,
+	1359893119,
+	2917565137,
+	2600822924,
+	725511199,
+	528734635,
+	4215389547,
+	1541459225,
+	327033209
+]);
+//#endregion
+//#region ../../node_modules/@noble/hashes/_u64.js
+var U32_MASK64 = /* @__PURE__ */ BigInt(2 ** 32 - 1);
+var _32n = /* @__PURE__ */ BigInt(32);
+function fromBig(n, le = false) {
+	if (le) return {
+		h: Number(n & U32_MASK64),
+		l: Number(n >> _32n & U32_MASK64)
+	};
+	return {
+		h: Number(n >> _32n & U32_MASK64) | 0,
+		l: Number(n & U32_MASK64) | 0
+	};
+}
+function split(lst, le = false) {
+	const len = lst.length;
+	let Ah = new Uint32Array(len);
+	let Al = new Uint32Array(len);
+	for (let i = 0; i < len; i++) {
+		const { h, l } = fromBig(lst[i], le);
+		[Ah[i], Al[i]] = [h, l];
+	}
+	return [Ah, Al];
+}
+var shrSH = (h, _l, s) => h >>> s;
+var shrSL = (h, l, s) => h << 32 - s | l >>> s;
+var rotrSH = (h, l, s) => h >>> s | l << 32 - s;
+var rotrSL = (h, l, s) => h << 32 - s | l >>> s;
+var rotrBH = (h, l, s) => h << 64 - s | l >>> s - 32;
+var rotrBL = (h, l, s) => h >>> s - 32 | l << 64 - s;
+function add(Ah, Al, Bh, Bl) {
+	const l = (Al >>> 0) + (Bl >>> 0);
+	return {
+		h: Ah + Bh + (l / 2 ** 32 | 0) | 0,
+		l: l | 0
+	};
+}
+var add3L = (Al, Bl, Cl) => (Al >>> 0) + (Bl >>> 0) + (Cl >>> 0);
+var add3H = (low, Ah, Bh, Ch) => Ah + Bh + Ch + (low / 2 ** 32 | 0) | 0;
+var add4L = (Al, Bl, Cl, Dl) => (Al >>> 0) + (Bl >>> 0) + (Cl >>> 0) + (Dl >>> 0);
+var add4H = (low, Ah, Bh, Ch, Dh) => Ah + Bh + Ch + Dh + (low / 2 ** 32 | 0) | 0;
+var add5L = (Al, Bl, Cl, Dl, El) => (Al >>> 0) + (Bl >>> 0) + (Cl >>> 0) + (Dl >>> 0) + (El >>> 0);
+var add5H = (low, Ah, Bh, Ch, Dh, Eh) => Ah + Bh + Ch + Dh + Eh + (low / 2 ** 32 | 0) | 0;
 //#endregion
 //#region ../../node_modules/@noble/hashes/sha2.js
 /**
@@ -4966,6 +5066,224 @@ var _SHA256$2 = class extends SHA2_32B$2 {
 		super(32);
 	}
 };
+var K512$1 = /* @__PURE__ */ (() => split([
+	"0x428a2f98d728ae22",
+	"0x7137449123ef65cd",
+	"0xb5c0fbcfec4d3b2f",
+	"0xe9b5dba58189dbbc",
+	"0x3956c25bf348b538",
+	"0x59f111f1b605d019",
+	"0x923f82a4af194f9b",
+	"0xab1c5ed5da6d8118",
+	"0xd807aa98a3030242",
+	"0x12835b0145706fbe",
+	"0x243185be4ee4b28c",
+	"0x550c7dc3d5ffb4e2",
+	"0x72be5d74f27b896f",
+	"0x80deb1fe3b1696b1",
+	"0x9bdc06a725c71235",
+	"0xc19bf174cf692694",
+	"0xe49b69c19ef14ad2",
+	"0xefbe4786384f25e3",
+	"0x0fc19dc68b8cd5b5",
+	"0x240ca1cc77ac9c65",
+	"0x2de92c6f592b0275",
+	"0x4a7484aa6ea6e483",
+	"0x5cb0a9dcbd41fbd4",
+	"0x76f988da831153b5",
+	"0x983e5152ee66dfab",
+	"0xa831c66d2db43210",
+	"0xb00327c898fb213f",
+	"0xbf597fc7beef0ee4",
+	"0xc6e00bf33da88fc2",
+	"0xd5a79147930aa725",
+	"0x06ca6351e003826f",
+	"0x142929670a0e6e70",
+	"0x27b70a8546d22ffc",
+	"0x2e1b21385c26c926",
+	"0x4d2c6dfc5ac42aed",
+	"0x53380d139d95b3df",
+	"0x650a73548baf63de",
+	"0x766a0abb3c77b2a8",
+	"0x81c2c92e47edaee6",
+	"0x92722c851482353b",
+	"0xa2bfe8a14cf10364",
+	"0xa81a664bbc423001",
+	"0xc24b8b70d0f89791",
+	"0xc76c51a30654be30",
+	"0xd192e819d6ef5218",
+	"0xd69906245565a910",
+	"0xf40e35855771202a",
+	"0x106aa07032bbd1b8",
+	"0x19a4c116b8d2d0c8",
+	"0x1e376c085141ab53",
+	"0x2748774cdf8eeb99",
+	"0x34b0bcb5e19b48a8",
+	"0x391c0cb3c5c95a63",
+	"0x4ed8aa4ae3418acb",
+	"0x5b9cca4f7763e373",
+	"0x682e6ff3d6b2b8a3",
+	"0x748f82ee5defb2fc",
+	"0x78a5636f43172f60",
+	"0x84c87814a1f0ab72",
+	"0x8cc702081a6439ec",
+	"0x90befffa23631e28",
+	"0xa4506cebde82bde9",
+	"0xbef9a3f7b2c67915",
+	"0xc67178f2e372532b",
+	"0xca273eceea26619c",
+	"0xd186b8c721c0c207",
+	"0xeada7dd6cde0eb1e",
+	"0xf57d4f7fee6ed178",
+	"0x06f067aa72176fba",
+	"0x0a637dc5a2c898a6",
+	"0x113f9804bef90dae",
+	"0x1b710b35131c471b",
+	"0x28db77f523047d84",
+	"0x32caab7b40c72493",
+	"0x3c9ebe0a15c9bebc",
+	"0x431d67c49c100d4c",
+	"0x4cc5d4becb3e42b6",
+	"0x597f299cfc657e2a",
+	"0x5fcb6fab3ad6faec",
+	"0x6c44198c4a475817"
+].map((n) => BigInt(n))))();
+var SHA512_Kh$1 = /* @__PURE__ */ (() => K512$1[0])();
+var SHA512_Kl$1 = /* @__PURE__ */ (() => K512$1[1])();
+var SHA512_W_H$1 = /* @__PURE__ */ new Uint32Array(80);
+var SHA512_W_L$1 = /* @__PURE__ */ new Uint32Array(80);
+/** Internal SHA-384 / SHA-512 compression engine from RFC 6234 §6.4. */
+var SHA2_64B$1 = class extends HashMD$2 {
+	constructor(outputLen) {
+		super(128, outputLen, 16, false);
+	}
+	get() {
+		const { Ah, Al, Bh, Bl, Ch, Cl, Dh, Dl, Eh, El, Fh, Fl, Gh, Gl, Hh, Hl } = this;
+		return [
+			Ah,
+			Al,
+			Bh,
+			Bl,
+			Ch,
+			Cl,
+			Dh,
+			Dl,
+			Eh,
+			El,
+			Fh,
+			Fl,
+			Gh,
+			Gl,
+			Hh,
+			Hl
+		];
+	}
+	set(Ah, Al, Bh, Bl, Ch, Cl, Dh, Dl, Eh, El, Fh, Fl, Gh, Gl, Hh, Hl) {
+		this.Ah = Ah | 0;
+		this.Al = Al | 0;
+		this.Bh = Bh | 0;
+		this.Bl = Bl | 0;
+		this.Ch = Ch | 0;
+		this.Cl = Cl | 0;
+		this.Dh = Dh | 0;
+		this.Dl = Dl | 0;
+		this.Eh = Eh | 0;
+		this.El = El | 0;
+		this.Fh = Fh | 0;
+		this.Fl = Fl | 0;
+		this.Gh = Gh | 0;
+		this.Gl = Gl | 0;
+		this.Hh = Hh | 0;
+		this.Hl = Hl | 0;
+	}
+	process(view, offset) {
+		for (let i = 0; i < 16; i++, offset += 4) {
+			SHA512_W_H$1[i] = view.getUint32(offset);
+			SHA512_W_L$1[i] = view.getUint32(offset += 4);
+		}
+		for (let i = 16; i < 80; i++) {
+			const W15h = SHA512_W_H$1[i - 15] | 0;
+			const W15l = SHA512_W_L$1[i - 15] | 0;
+			const s0h = rotrSH(W15h, W15l, 1) ^ rotrSH(W15h, W15l, 8) ^ shrSH(W15h, W15l, 7);
+			const s0l = rotrSL(W15h, W15l, 1) ^ rotrSL(W15h, W15l, 8) ^ shrSL(W15h, W15l, 7);
+			const W2h = SHA512_W_H$1[i - 2] | 0;
+			const W2l = SHA512_W_L$1[i - 2] | 0;
+			const s1h = rotrSH(W2h, W2l, 19) ^ rotrBH(W2h, W2l, 61) ^ shrSH(W2h, W2l, 6);
+			const SUMl = add4L(s0l, rotrSL(W2h, W2l, 19) ^ rotrBL(W2h, W2l, 61) ^ shrSL(W2h, W2l, 6), SHA512_W_L$1[i - 7], SHA512_W_L$1[i - 16]);
+			SHA512_W_H$1[i] = add4H(SUMl, s0h, s1h, SHA512_W_H$1[i - 7], SHA512_W_H$1[i - 16]) | 0;
+			SHA512_W_L$1[i] = SUMl | 0;
+		}
+		let { Ah, Al, Bh, Bl, Ch, Cl, Dh, Dl, Eh, El, Fh, Fl, Gh, Gl, Hh, Hl } = this;
+		for (let i = 0; i < 80; i++) {
+			const sigma1h = rotrSH(Eh, El, 14) ^ rotrSH(Eh, El, 18) ^ rotrBH(Eh, El, 41);
+			const sigma1l = rotrSL(Eh, El, 14) ^ rotrSL(Eh, El, 18) ^ rotrBL(Eh, El, 41);
+			const CHIh = Eh & Fh ^ ~Eh & Gh;
+			const CHIl = El & Fl ^ ~El & Gl;
+			const T1ll = add5L(Hl, sigma1l, CHIl, SHA512_Kl$1[i], SHA512_W_L$1[i]);
+			const T1h = add5H(T1ll, Hh, sigma1h, CHIh, SHA512_Kh$1[i], SHA512_W_H$1[i]);
+			const T1l = T1ll | 0;
+			const sigma0h = rotrSH(Ah, Al, 28) ^ rotrBH(Ah, Al, 34) ^ rotrBH(Ah, Al, 39);
+			const sigma0l = rotrSL(Ah, Al, 28) ^ rotrBL(Ah, Al, 34) ^ rotrBL(Ah, Al, 39);
+			const MAJh = Ah & Bh ^ Ah & Ch ^ Bh & Ch;
+			const MAJl = Al & Bl ^ Al & Cl ^ Bl & Cl;
+			Hh = Gh | 0;
+			Hl = Gl | 0;
+			Gh = Fh | 0;
+			Gl = Fl | 0;
+			Fh = Eh | 0;
+			Fl = El | 0;
+			({h: Eh, l: El} = add(Dh | 0, Dl | 0, T1h | 0, T1l | 0));
+			Dh = Ch | 0;
+			Dl = Cl | 0;
+			Ch = Bh | 0;
+			Cl = Bl | 0;
+			Bh = Ah | 0;
+			Bl = Al | 0;
+			const All = add3L(T1l, sigma0l, MAJl);
+			Ah = add3H(All, T1h, sigma0h, MAJh);
+			Al = All | 0;
+		}
+		({h: Ah, l: Al} = add(this.Ah | 0, this.Al | 0, Ah | 0, Al | 0));
+		({h: Bh, l: Bl} = add(this.Bh | 0, this.Bl | 0, Bh | 0, Bl | 0));
+		({h: Ch, l: Cl} = add(this.Ch | 0, this.Cl | 0, Ch | 0, Cl | 0));
+		({h: Dh, l: Dl} = add(this.Dh | 0, this.Dl | 0, Dh | 0, Dl | 0));
+		({h: Eh, l: El} = add(this.Eh | 0, this.El | 0, Eh | 0, El | 0));
+		({h: Fh, l: Fl} = add(this.Fh | 0, this.Fl | 0, Fh | 0, Fl | 0));
+		({h: Gh, l: Gl} = add(this.Gh | 0, this.Gl | 0, Gh | 0, Gl | 0));
+		({h: Hh, l: Hl} = add(this.Hh | 0, this.Hl | 0, Hh | 0, Hl | 0));
+		this.set(Ah, Al, Bh, Bl, Ch, Cl, Dh, Dl, Eh, El, Fh, Fl, Gh, Gl, Hh, Hl);
+	}
+	roundClean() {
+		clean$1(SHA512_W_H$1, SHA512_W_L$1);
+	}
+	destroy() {
+		this.destroyed = true;
+		clean$1(this.buffer);
+		this.set(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+	}
+};
+/** Internal SHA-512 hash class grounded in RFC 6234 §6.3 and §6.4. */
+var _SHA512$1 = class extends SHA2_64B$1 {
+	Ah = SHA512_IV$1[0] | 0;
+	Al = SHA512_IV$1[1] | 0;
+	Bh = SHA512_IV$1[2] | 0;
+	Bl = SHA512_IV$1[3] | 0;
+	Ch = SHA512_IV$1[4] | 0;
+	Cl = SHA512_IV$1[5] | 0;
+	Dh = SHA512_IV$1[6] | 0;
+	Dl = SHA512_IV$1[7] | 0;
+	Eh = SHA512_IV$1[8] | 0;
+	El = SHA512_IV$1[9] | 0;
+	Fh = SHA512_IV$1[10] | 0;
+	Fl = SHA512_IV$1[11] | 0;
+	Gh = SHA512_IV$1[12] | 0;
+	Gl = SHA512_IV$1[13] | 0;
+	Hh = SHA512_IV$1[14] | 0;
+	Hl = SHA512_IV$1[15] | 0;
+	constructor() {
+		super(64);
+	}
+};
 /**
 * SHA2-256 hash function from RFC 4634. In JS it's the fastest: even faster than Blake3. Some info:
 *
@@ -4982,6 +5300,17 @@ var _SHA256$2 = class extends SHA2_32B$2 {
 * ```
 */
 var sha256$3 = /* @__PURE__ */ createHasher$1(() => new _SHA256$2(), /* @__PURE__ */ oidNist$1(1));
+/**
+* SHA2-512 hash function from RFC 4634.
+* @param msg - message bytes to hash
+* @returns Digest bytes.
+* @example
+* Hash a message with SHA2-512.
+* ```ts
+* sha512(new Uint8Array([97, 98, 99]));
+* ```
+*/
+var sha512$1 = /* @__PURE__ */ createHasher$1(() => new _SHA512$1(), /* @__PURE__ */ oidNist$1(3));
 //#endregion
 //#region ../core/src/lib/storage.ts
 function memoryStorage() {
@@ -7121,14 +7450,16 @@ var decodeUpdatePath = mapDecoders([decodeLeafNodeCommit, decodeVarLenType(decod
 	leafNode,
 	nodes
 }));
-async function createUpdatePath(originalTree, senderLeafIndex, groupContext, signaturePrivateKey, cs) {
+async function createUpdatePath(originalTree, senderLeafIndex, groupContext, signaturePrivateKey, cs, excludeNodes = []) {
 	const originalLeafNode = originalTree[leafToNodeIndex(senderLeafIndex)];
 	if (originalLeafNode === void 0 || originalLeafNode.nodeType === "parent") throw new InternalError("Expected non-blank leaf node");
 	const pathSecret = cs.rng.randomBytes(cs.kdf.size);
 	const leafNodeSecret = await deriveSecret(pathSecret, "node", cs.kdf);
 	const leafKeypair = await cs.hpke.deriveKeyPair(leafNodeSecret);
 	const fdp = filteredDirectPathAndCopathResolution(senderLeafIndex, originalTree);
-	const [ps, updatedTree] = await applyInitialTreeUpdate(fdp, pathSecret, senderLeafIndex, originalTree.slice(), cs);
+	const copy = originalTree.slice();
+	blankStructuralDirectPath(copy, senderLeafIndex);
+	const [ps, updatedTree] = await applyInitialTreeUpdate(fdp, pathSecret, senderLeafIndex, copy, cs, new Set(excludeNodes));
 	const treeWithHashes = await insertParentHashes(fdp, updatedTree, cs);
 	const leafParentHash = await calculateParentHash(treeWithHashes, leafToNodeIndex(senderLeafIndex), cs.hash);
 	const updatedLeafNode = await signLeafNodeCommit({
@@ -7197,7 +7528,7 @@ async function insertParentHashes(fdp, tree, cs) {
 * Inserts new public keys from a single secret in the update path and returns the resulting tree along with the secrets along the path
 * Note that the path secrets are returned root to leaf
 */
-async function applyInitialTreeUpdate(fdp, pathSecret, senderLeafIndex, tree, cs) {
+async function applyInitialTreeUpdate(fdp, pathSecret, senderLeafIndex, tree, cs, excludeNodes = /* @__PURE__ */ new Set()) {
 	return await fdp.reduce(async (acc, { nodeIndex, resolution }) => {
 		const [pathSecrets, tree] = await acc;
 		const lastPathSecret = pathSecrets[0];
@@ -7215,13 +7546,16 @@ async function applyInitialTreeUpdate(fdp, pathSecret, senderLeafIndex, tree, cs
 		return [[{
 			nodeIndex,
 			secret: nextPathSecret,
-			sendTo: resolution
+			sendTo: excludeNodes.size === 0 ? resolution : resolution.filter((nodeIndex) => !excludeNodes.has(nodeIndex))
 		}, ...pathSecrets], tree];
 	}, Promise.resolve([[{
 		secret: pathSecret,
 		nodeIndex: leafToNodeIndex(senderLeafIndex),
 		sendTo: []
 	}], tree]));
+}
+function blankStructuralDirectPath(tree, senderLeafIndex) {
+	for (const nodeIndex of directPath(leafToNodeIndex(senderLeafIndex), leafWidth(tree.length))) tree[nodeIndex] = void 0;
 }
 async function applyUpdatePath(tree, senderLeafIndex, path, h, isExternal = false) {
 	if (!isExternal) {
@@ -7238,6 +7572,7 @@ async function applyUpdatePath(tree, senderLeafIndex, path, h, isExternal = fals
 		leaf: path.leafNode
 	};
 	const reverseFilteredDirectPath = filteredDirectPath(senderLeafIndex, tree).reverse();
+	blankStructuralDirectPath(copy, senderLeafIndex);
 	const reverseUpdatePath = path.nodes.slice().reverse();
 	if (reverseUpdatePath.length !== reverseFilteredDirectPath.length) throw new ValidationError("Invalid length of UpdatePath");
 	for (const [level, nodeIndex] of reverseFilteredDirectPath.entries()) {
@@ -8092,6 +8427,12 @@ function pathToPathSecrets(pathSecrets) {
 		[cur.nodeIndex]: cur.secret
 	}), {});
 }
+async function getCommitSecret(tree, nodeIndex, pathSecret, kdf) {
+	const rootIndex = root(leafWidth(tree.length));
+	const rootSecret = (await pathToRoot(tree, nodeIndex, pathSecret, kdf))[rootIndex];
+	if (rootSecret === void 0) throw new InternalError("Could not find secret for root");
+	return deriveSecret(rootSecret, "path", kdf);
+}
 async function pathToRoot(tree, nodeIndex, pathSecret, kdf) {
 	const rootIndex = root(leafWidth(tree.length));
 	let currentIndex = nodeIndex;
@@ -8516,7 +8857,7 @@ async function applyProposals(state, proposals, committerLeafIndex, pskSearch, s
 		const [mutatedTree, addedLeafNodes] = await applyTreeMutations(state.ratchetTree, grouped, state.groupContext, sentByClient, state.clientConfig.authService, state.clientConfig.lifetimeConfig, cs.signature);
 		const [updatedPskSecret, pskIds] = await accumulatePskSecret(grouped.psk.map((p) => p.proposal.psk.preSharedKeyId), pskSearch, cs, zeroes);
 		const selfRemoved = mutatedTree[leafToNodeIndex(toLeafIndex(state.privatePath.leafIndex))] === void 0;
-		const needsUpdatePath = allProposals.length === 0 || Object.values(grouped.update).length > 1 || Object.values(grouped.remove).length > 1;
+		const needsUpdatePath = allProposals.length === 0 || Object.values(grouped.update).length > 0 || Object.values(grouped.remove).length > 0;
 		return {
 			tree: mutatedTree,
 			pskSecret: updatedPskSecret,
@@ -8981,7 +9322,8 @@ async function createCommit(context, options) {
 	const res = await applyProposals(state, allProposals, toLeafIndex(state.privatePath.leafIndex), pskIndex, true, cipherSuite);
 	if (res.additionalResult.kind === "externalCommit") throw new UsageError("Cannot create externalCommit as a member");
 	const suspendedPendingReinit = res.additionalResult.kind === "reinit" ? res.additionalResult.reinit : void 0;
-	const [tree, updatePath, pathSecrets, newPrivateKey] = res.needsUpdatePath ? await createUpdatePath(res.tree, toLeafIndex(state.privatePath.leafIndex), state.groupContext, state.signaturePrivateKey, cipherSuite) : [
+	const excludeNodes = res.additionalResult.kind === "memberCommit" ? res.additionalResult.addedLeafNodes.map(([leafIndex]) => leafToNodeIndex(leafIndex)) : [];
+	const [tree, updatePath, pathSecrets, newPrivateKey] = res.needsUpdatePath ? await createUpdatePath(res.tree, toLeafIndex(state.privatePath.leafIndex), state.groupContext, state.signaturePrivateKey, cipherSuite, excludeNodes) : [
 		res.tree,
 		void 0,
 		[],
@@ -8994,7 +9336,7 @@ async function createCommit(context, options) {
 	};
 	const privateKeys = mergePrivateKeyPaths(newPrivateKey !== void 0 ? updateLeafKey(state.privatePath, await cipherSuite.hpke.exportPrivateKey(newPrivateKey)) : state.privatePath, await toPrivateKeyPath(pathToPathSecrets(pathSecrets), state.privatePath.leafIndex, cipherSuite));
 	const lastPathSecret = pathSecrets.at(-1);
-	const commitSecret = lastPathSecret === void 0 ? new Uint8Array(cipherSuite.kdf.size) : await deriveSecret(lastPathSecret.secret, "path", cipherSuite.kdf);
+	const commitSecret = lastPathSecret === void 0 ? new Uint8Array(cipherSuite.kdf.size) : await getCommitSecret(tree, toNodeIndex(lastPathSecret.nodeIndex), lastPathSecret.secret, cipherSuite.kdf);
 	const { signature, framedContent } = await createContentCommitSignature(state.groupContext, wireformat, {
 		proposals: allProposals,
 		path: updatePath
@@ -9234,6 +9576,16 @@ async function processCommit(state, content, wireformat, pskSearch, callback, cs
 		throwIfDefined(await validateLeafNodeCredentialAndKeyUniqueness(result.tree, content.content.commit.path.leafNode, committerLeafIndex));
 	}
 	if (result.needsUpdatePath && content.content.commit.path === void 0) throw new ValidationError("Update path is required");
+	if (result.selfRemoved) return {
+		newState: {
+			...state,
+			ratchetTree: result.tree,
+			unappliedProposals: {},
+			groupActiveState: { kind: "removedFromGroup" }
+		},
+		actionTaken: action,
+		consumed: []
+	};
 	const groupContextWithExtensions = result.additionalResult.kind === "memberCommit" && result.additionalResult.extensions.length > 0 ? {
 		...state.groupContext,
 		extensions: result.additionalResult.extensions
@@ -11782,25 +12134,25 @@ var AesGcmContext = class extends NativeAlgorithm {
 			writable: true,
 			value: void 0
 		});
-		this._rawKey = key;
+		this._rawKey = toArrayBuffer(key);
 	}
 	async seal(iv, data, aad) {
 		await this._setupKey();
 		const alg = {
 			name: "AES-GCM",
-			iv,
-			additionalData: aad
+			iv: toArrayBuffer(iv),
+			additionalData: toArrayBuffer(aad)
 		};
-		return await this._api.encrypt(alg, this._key, data);
+		return await this._api.encrypt(alg, this._key, toArrayBuffer(data));
 	}
 	async open(iv, data, aad) {
 		await this._setupKey();
 		const alg = {
 			name: "AES-GCM",
-			iv,
-			additionalData: aad
+			iv: toArrayBuffer(iv),
+			additionalData: toArrayBuffer(aad)
 		};
-		return await this._api.decrypt(alg, this._key, data);
+		return await this._api.decrypt(alg, this._key, toArrayBuffer(data));
 	}
 	async _setupKey() {
 		if (this._key !== void 0) return;
@@ -11973,9 +12325,10 @@ var ExporterContextImpl = class {
 		return await emitNotSupported();
 	}
 	async export(exporterContext, len) {
-		if (exporterContext.byteLength > 8192) throw new InvalidParamError("Too long exporter context");
+		const rawExporterContext = toArrayBuffer(exporterContext);
+		if (rawExporterContext.byteLength > 8192) throw new InvalidParamError("Too long exporter context");
 		try {
-			return await this._kdf.labeledExpand(this.exporterSecret, LABEL_SEC, new Uint8Array(exporterContext), len);
+			return await this._kdf.labeledExpand(this.exporterSecret, LABEL_SEC, new Uint8Array(rawExporterContext), len);
 		} catch (e) {
 			throw new ExportError(e);
 		}
@@ -12104,7 +12457,7 @@ var RecipientContextImpl = class extends EncryptionContextImpl {
 		const release = await __classPrivateFieldGet$1(this, _RecipientContextImpl_mutex, "f").lock();
 		let pt;
 		try {
-			pt = await this._ctx.key.open(this.computeNonce(this._ctx), data, aad);
+			pt = await this._ctx.key.open(this.computeNonce(this._ctx), toArrayBuffer(data), toArrayBuffer(aad));
 		} catch (e) {
 			throw new OpenError(e);
 		} finally {
@@ -12146,7 +12499,7 @@ var SenderContextImpl = class extends EncryptionContextImpl {
 		const release = await __classPrivateFieldGet(this, _SenderContextImpl_mutex, "f").lock();
 		let ct;
 		try {
-			ct = await this._ctx.key.seal(this.computeNonce(this._ctx), data, aad);
+			ct = await this._ctx.key.seal(this.computeNonce(this._ctx), toArrayBuffer(data), toArrayBuffer(aad));
 		} catch (e) {
 			throw new SealError(e);
 		} finally {
@@ -12423,15 +12776,15 @@ var CipherSuiteNative = class extends NativeAlgorithm {
 		return await (await this.createRecipientContext(params)).open(ct, aad);
 	}
 	async _keySchedule(mode, sharedSecret, params) {
-		const pskId = params.psk === void 0 ? EMPTY : new Uint8Array(params.psk.id);
+		const pskId = params.psk === void 0 ? EMPTY : toUint8Array(params.psk.id);
 		const pskIdHash = await this._kdf.labeledExtract(EMPTY, LABEL_PSK_ID_HASH, pskId);
-		const info = params.info === void 0 ? EMPTY : new Uint8Array(params.info);
+		const info = params.info === void 0 ? EMPTY : toUint8Array(params.info);
 		const infoHash = await this._kdf.labeledExtract(EMPTY, LABEL_INFO_HASH, info);
 		const keyScheduleContext = new Uint8Array(1 + pskIdHash.byteLength + infoHash.byteLength);
 		keyScheduleContext.set(new Uint8Array([mode]), 0);
 		keyScheduleContext.set(new Uint8Array(pskIdHash), 1);
 		keyScheduleContext.set(new Uint8Array(infoHash), 1 + pskIdHash.byteLength);
-		const psk = params.psk === void 0 ? EMPTY : new Uint8Array(params.psk.key);
+		const psk = params.psk === void 0 ? EMPTY : toUint8Array(params.psk.key);
 		const ikm = this._kdf.buildLabeledIkm(LABEL_SECRET, psk);
 		const exporterSecretInfo = this._kdf.buildLabeledInfo(LABEL_EXP, keyScheduleContext, this._kdf.hashSize);
 		const exporterSecret = await this._kdf.extractAndExpand(sharedSecret, ikm, exporterSecretInfo, this._kdf.hashSize);
@@ -12893,7 +13246,7 @@ var X25519$1 = class extends NativeAlgorithm {
 	async deserializePublicKey(key) {
 		await this._setup();
 		try {
-			return await this._importRawKey(key, true);
+			return await this._importRawKey(toArrayBuffer(key), true);
 		} catch (e) {
 			throw new DeserializeError(e);
 		}
@@ -12911,7 +13264,7 @@ var X25519$1 = class extends NativeAlgorithm {
 	async deserializePrivateKey(key) {
 		await this._setup();
 		try {
-			return await this._importRawKey(key, false);
+			return await this._importRawKey(toArrayBuffer(key), false);
 		} catch (e) {
 			throw new DeserializeError(e);
 		}
@@ -12937,7 +13290,8 @@ var X25519$1 = class extends NativeAlgorithm {
 	async deriveKeyPair(ikm) {
 		await this._setup();
 		try {
-			const dkpPrk = await this._hkdf.labeledExtract(EMPTY, LABEL_DKP_PRK, new Uint8Array(ikm));
+			const rawIkm = toArrayBuffer(ikm);
+			const dkpPrk = await this._hkdf.labeledExtract(EMPTY, LABEL_DKP_PRK, new Uint8Array(rawIkm));
 			const rawSk = await this._hkdf.labeledExpand(dkpPrk, LABEL_SK, EMPTY, this._nSk);
 			const rawSkBytes = new Uint8Array(rawSk);
 			const sk = await this._deserializePkcs8Key(rawSkBytes);
@@ -13970,7 +14324,7 @@ var _SHA256 = class extends SHA2_32B {
 		super(32);
 	}
 };
-var K512 = /* @__PURE__ */ (() => split([
+var K512 = /* @__PURE__ */ (() => split$1([
 	"0x428a2f98d728ae22",
 	"0x7137449123ef65cd",
 	"0xb5c0fbcfec4d3b2f",
@@ -14108,26 +14462,26 @@ var SHA2_64B = class extends HashMD {
 		for (let i = 16; i < 80; i++) {
 			const W15h = SHA512_W_H[i - 15] | 0;
 			const W15l = SHA512_W_L[i - 15] | 0;
-			const s0h = rotrSH(W15h, W15l, 1) ^ rotrSH(W15h, W15l, 8) ^ shrSH(W15h, W15l, 7);
-			const s0l = rotrSL(W15h, W15l, 1) ^ rotrSL(W15h, W15l, 8) ^ shrSL(W15h, W15l, 7);
+			const s0h = rotrSH$1(W15h, W15l, 1) ^ rotrSH$1(W15h, W15l, 8) ^ shrSH$1(W15h, W15l, 7);
+			const s0l = rotrSL$1(W15h, W15l, 1) ^ rotrSL$1(W15h, W15l, 8) ^ shrSL$1(W15h, W15l, 7);
 			const W2h = SHA512_W_H[i - 2] | 0;
 			const W2l = SHA512_W_L[i - 2] | 0;
-			const s1h = rotrSH(W2h, W2l, 19) ^ rotrBH(W2h, W2l, 61) ^ shrSH(W2h, W2l, 6);
-			const SUMl = add4L(s0l, rotrSL(W2h, W2l, 19) ^ rotrBL(W2h, W2l, 61) ^ shrSL(W2h, W2l, 6), SHA512_W_L[i - 7], SHA512_W_L[i - 16]);
-			SHA512_W_H[i] = add4H(SUMl, s0h, s1h, SHA512_W_H[i - 7], SHA512_W_H[i - 16]) | 0;
+			const s1h = rotrSH$1(W2h, W2l, 19) ^ rotrBH$1(W2h, W2l, 61) ^ shrSH$1(W2h, W2l, 6);
+			const SUMl = add4L$1(s0l, rotrSL$1(W2h, W2l, 19) ^ rotrBL$1(W2h, W2l, 61) ^ shrSL$1(W2h, W2l, 6), SHA512_W_L[i - 7], SHA512_W_L[i - 16]);
+			SHA512_W_H[i] = add4H$1(SUMl, s0h, s1h, SHA512_W_H[i - 7], SHA512_W_H[i - 16]) | 0;
 			SHA512_W_L[i] = SUMl | 0;
 		}
 		let { Ah, Al, Bh, Bl, Ch, Cl, Dh, Dl, Eh, El, Fh, Fl, Gh, Gl, Hh, Hl } = this;
 		for (let i = 0; i < 80; i++) {
-			const sigma1h = rotrSH(Eh, El, 14) ^ rotrSH(Eh, El, 18) ^ rotrBH(Eh, El, 41);
-			const sigma1l = rotrSL(Eh, El, 14) ^ rotrSL(Eh, El, 18) ^ rotrBL(Eh, El, 41);
+			const sigma1h = rotrSH$1(Eh, El, 14) ^ rotrSH$1(Eh, El, 18) ^ rotrBH$1(Eh, El, 41);
+			const sigma1l = rotrSL$1(Eh, El, 14) ^ rotrSL$1(Eh, El, 18) ^ rotrBL$1(Eh, El, 41);
 			const CHIh = Eh & Fh ^ ~Eh & Gh;
 			const CHIl = El & Fl ^ ~El & Gl;
-			const T1ll = add5L(Hl, sigma1l, CHIl, SHA512_Kl[i], SHA512_W_L[i]);
-			const T1h = add5H(T1ll, Hh, sigma1h, CHIh, SHA512_Kh[i], SHA512_W_H[i]);
+			const T1ll = add5L$1(Hl, sigma1l, CHIl, SHA512_Kl[i], SHA512_W_L[i]);
+			const T1h = add5H$1(T1ll, Hh, sigma1h, CHIh, SHA512_Kh[i], SHA512_W_H[i]);
 			const T1l = T1ll | 0;
-			const sigma0h = rotrSH(Ah, Al, 28) ^ rotrBH(Ah, Al, 34) ^ rotrBH(Ah, Al, 39);
-			const sigma0l = rotrSL(Ah, Al, 28) ^ rotrBL(Ah, Al, 34) ^ rotrBL(Ah, Al, 39);
+			const sigma0h = rotrSH$1(Ah, Al, 28) ^ rotrBH$1(Ah, Al, 34) ^ rotrBH$1(Ah, Al, 39);
+			const sigma0l = rotrSL$1(Ah, Al, 28) ^ rotrBL$1(Ah, Al, 34) ^ rotrBL$1(Ah, Al, 39);
 			const MAJh = Ah & Bh ^ Ah & Ch ^ Bh & Ch;
 			const MAJl = Al & Bl ^ Al & Cl ^ Bl & Cl;
 			Hh = Gh | 0;
@@ -14136,25 +14490,25 @@ var SHA2_64B = class extends HashMD {
 			Gl = Fl | 0;
 			Fh = Eh | 0;
 			Fl = El | 0;
-			({h: Eh, l: El} = add(Dh | 0, Dl | 0, T1h | 0, T1l | 0));
+			({h: Eh, l: El} = add$1(Dh | 0, Dl | 0, T1h | 0, T1l | 0));
 			Dh = Ch | 0;
 			Dl = Cl | 0;
 			Ch = Bh | 0;
 			Cl = Bl | 0;
 			Bh = Ah | 0;
 			Bl = Al | 0;
-			const All = add3L(T1l, sigma0l, MAJl);
-			Ah = add3H(All, T1h, sigma0h, MAJh);
+			const All = add3L$1(T1l, sigma0l, MAJl);
+			Ah = add3H$1(All, T1h, sigma0h, MAJh);
 			Al = All | 0;
 		}
-		({h: Ah, l: Al} = add(this.Ah | 0, this.Al | 0, Ah | 0, Al | 0));
-		({h: Bh, l: Bl} = add(this.Bh | 0, this.Bl | 0, Bh | 0, Bl | 0));
-		({h: Ch, l: Cl} = add(this.Ch | 0, this.Cl | 0, Ch | 0, Cl | 0));
-		({h: Dh, l: Dl} = add(this.Dh | 0, this.Dl | 0, Dh | 0, Dl | 0));
-		({h: Eh, l: El} = add(this.Eh | 0, this.El | 0, Eh | 0, El | 0));
-		({h: Fh, l: Fl} = add(this.Fh | 0, this.Fl | 0, Fh | 0, Fl | 0));
-		({h: Gh, l: Gl} = add(this.Gh | 0, this.Gl | 0, Gh | 0, Gl | 0));
-		({h: Hh, l: Hl} = add(this.Hh | 0, this.Hl | 0, Hh | 0, Hl | 0));
+		({h: Ah, l: Al} = add$1(this.Ah | 0, this.Al | 0, Ah | 0, Al | 0));
+		({h: Bh, l: Bl} = add$1(this.Bh | 0, this.Bl | 0, Bh | 0, Bl | 0));
+		({h: Ch, l: Cl} = add$1(this.Ch | 0, this.Cl | 0, Ch | 0, Cl | 0));
+		({h: Dh, l: Dl} = add$1(this.Dh | 0, this.Dl | 0, Dh | 0, Dl | 0));
+		({h: Eh, l: El} = add$1(this.Eh | 0, this.El | 0, Eh | 0, El | 0));
+		({h: Fh, l: Fl} = add$1(this.Fh | 0, this.Fl | 0, Fh | 0, Fl | 0));
+		({h: Gh, l: Gl} = add$1(this.Gh | 0, this.Gl | 0, Gh | 0, Gl | 0));
+		({h: Hh, l: Hl} = add$1(this.Hh | 0, this.Hl | 0, Hh | 0, Hl | 0));
 		this.set(Ah, Al, Bh, Bl, Ch, Cl, Dh, Dl, Eh, El, Fh, Fl, Gh, Gl, Hh, Hl);
 	}
 	roundClean() {
@@ -14737,8 +15091,11 @@ var KEY_CHECK_CONTEXT = new TextEncoder().encode("eliza-chat/backup-key-check/v1
 function backupKeyCheck(recoveryCode) {
 	return sha256$3(new Uint8Array([...KEY_CHECK_CONTEXT, ...keyBytesFromCode(recoveryCode)])).slice(0, 16);
 }
-/** Verschlüsselt Backup-Daten → iv || ciphertext (ein opaker Blob). */
-async function encryptBackup(recoveryCode, plaintext) {
+/**
+* iv || ciphertext under the backup key, without a format tag. For the account vault (its own
+* header), the account key escrow and the pairing seal: older apps read these without a tag.
+*/
+async function encryptWithBackupKey(recoveryCode, plaintext) {
 	const key = await importKey(recoveryCode);
 	const iv = crypto.getRandomValues(new Uint8Array(IV_BYTES$2));
 	const ciphertext = new Uint8Array(await crypto.subtle.encrypt({
@@ -14750,8 +15107,8 @@ async function encryptBackup(recoveryCode, plaintext) {
 	blob.set(ciphertext, IV_BYTES$2);
 	return blob;
 }
-/** Entschlüsselt einen Backup-Blob; wirft bei falschem Code (GCM-Tag). */
-async function decryptBackup(recoveryCode, blob) {
+/** Opens what encryptWithBackupKey sealed; throws on a wrong code (GCM tag). */
+async function decryptWithBackupKey(recoveryCode, blob) {
 	if (blob.length <= IV_BYTES$2) throw new Error("Backup-Blob zu kurz");
 	const key = await importKey(recoveryCode);
 	const iv = blob.slice(0, IV_BYTES$2);
@@ -14761,6 +15118,49 @@ async function decryptBackup(recoveryCode, blob) {
 		iv
 	}, key, ciphertext.slice().buffer);
 	return new Uint8Array(plaintext);
+}
+/**
+* Written by a newer app with this account's key (a later container or bundle version). Never
+* counted as merged and never replaced: the next backup of this device would overwrite it with
+* older data.
+*/
+var NewerBackupError = class extends Error {
+	version;
+	constructor(version) {
+		super(t("Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Aktualisiere die App auf diesem Gerät."));
+		this.name = "NewerBackupError";
+		this.version = version;
+	}
+	toString() {
+		return this.message;
+	}
+};
+var CONTAINER_PREFIX = "eliza-chat-backup/";
+var PREFIX_BYTES = new TextEncoder().encode(CONTAINER_PREFIX);
+var MAX_VERSION_DIGITS = 6;
+var NEWLINE = 10;
+/** The account backup: `eliza-chat-backup/1` and a newline, then iv || ciphertext. */
+async function encryptBackup(recoveryCode, plaintext) {
+	const tag = new TextEncoder().encode(`${CONTAINER_PREFIX}1\n`);
+	const sealed = await encryptWithBackupKey(recoveryCode, plaintext);
+	const blob = new Uint8Array(tag.length + sealed.length);
+	blob.set(tag, 0);
+	blob.set(sealed, tag.length);
+	return blob;
+}
+/**
+* Opens a tagged backup and, from before the tag, an untagged one. A higher container version
+* throws NewerBackupError; a wrong code, a damaged blob or a malformed tag throw a plain error.
+*/
+async function decryptBackup(recoveryCode, blob) {
+	if (!PREFIX_BYTES.every((byte, i) => blob[i] === byte)) return decryptWithBackupKey(recoveryCode, blob);
+	const end = blob.subarray(0, PREFIX_BYTES.length + MAX_VERSION_DIGITS + 1).indexOf(NEWLINE, PREFIX_BYTES.length);
+	const digits = end === -1 ? "" : new TextDecoder().decode(blob.subarray(PREFIX_BYTES.length, end));
+	if (!/^[0-9]+$/.test(digits)) throw new Error("Backup container tag unreadable");
+	const version = Number(digits);
+	if (version > 1) throw new NewerBackupError(version);
+	if (version !== 1) throw new Error(`Backup container version ${version} unknown`);
+	return decryptWithBackupKey(recoveryCode, blob.subarray(end + 1));
 }
 //#endregion
 //#region ../core/src/crypto/deviceCert.ts
@@ -14836,7 +15236,7 @@ async function sealAccountKey(backupKey, account) {
 		public_key: account.publicKeyB64,
 		secret_key: account.secretKeyB64
 	});
-	return toBase64(await encryptBackup(backupKey, encoder$1.encode(json)));
+	return toBase64(await encryptWithBackupKey(backupKey, encoder$1.encode(json)));
 }
 /** The escrow does not decrypt with this backup key. Other errors of openAccountKey mean it decrypted. */
 var EscrowClosedError = class extends Error {};
@@ -14847,7 +15247,7 @@ var EscrowClosedError = class extends Error {};
 async function openAccountKey(backupKey, escrowB64) {
 	let plain;
 	try {
-		plain = await decryptBackup(backupKey, fromBase64(escrowB64));
+		plain = await decryptWithBackupKey(backupKey, fromBase64(escrowB64));
 	} catch (cause) {
 		throw new EscrowClosedError("Account key escrow does not open with this backup key", { cause });
 	}
@@ -15403,24 +15803,36 @@ async function removeFromGroup(session, leafIndex) {
 		commitB64: toBase64(encodeMlsMessage(result.commit))
 	};
 }
+var SAFETY_NUMBER_LABEL = "eliza-chat/safety-number/v2\n";
+var SAFETY_NUMBER_GROUPS = 12;
+var SAFETY_NUMBER_CHUNK_BYTES = 5;
 /** Die Ziffernformel der Safety Number über beliebige Teile (Reihenfolge egal). */
 async function safetyNumberFromParts(parts) {
-	const material = new TextEncoder().encode([...parts].sort().join("|"));
-	const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", material));
+	const digest = sha512$1(new TextEncoder().encode(SAFETY_NUMBER_LABEL + JSON.stringify([...parts].sort())));
 	const groups = [];
-	for (let i = 0; i < 12; i++) {
-		const offset = i * 4 % (digest.length - 4);
-		const value = digest[offset] << 24 | digest[offset + 1] << 16 | digest[offset + 2] << 8 | digest[offset + 3];
-		groups.push(String(Math.abs(value) % 1e5).padStart(5, "0"));
+	for (let i = 0; i < SAFETY_NUMBER_GROUPS; i++) {
+		let value = 0;
+		for (const byte of digest.subarray(i * SAFETY_NUMBER_CHUNK_BYTES, (i + 1) * SAFETY_NUMBER_CHUNK_BYTES)) value = value * 256 + byte;
+		groups.push(String(value % 1e5).padStart(5, "0"));
 	}
 	return groups.join(" ");
 }
+var SESSION_STATE_TAG = "tsmls1";
 /** Serialisiert den Gruppen-State (→ IndexedDB/sessionStorage). */
 function serializeSession(session) {
-	return toBase64(encodeGroupState(session.state));
+	return `${SESSION_STATE_TAG}:${toBase64(encodeGroupState(session.state))}`;
 }
-function deserializeSession(b64) {
-	const decoded = decodeGroupState(fromBase64(b64), 0)?.[0];
+/** A group state stored by a newer app: this one must be updated, the state stays as it is. */
+var UnknownGroupStateFormatError = class extends Error {
+	constructor(tag) {
+		super(`Unknown group state format "${tag}", needs a newer app`);
+		this.name = "UnknownGroupStateFormatError";
+	}
+};
+function deserializeSession(stored) {
+	const separator = stored.indexOf(":");
+	if (separator !== -1 && stored.slice(0, separator) !== SESSION_STATE_TAG) throw new UnknownGroupStateFormatError(stored.slice(0, separator));
+	const decoded = decodeGroupState(fromBase64(stored.slice(separator + 1)), 0)?.[0];
 	if (!decoded) throw new Error("GroupState nicht dekodierbar");
 	return { state: {
 		...decoded,
@@ -15503,7 +15915,7 @@ var VAULT_TAG = "eliza-chat/account-vault/v1\n";
 var VAULT_MAGIC = new TextEncoder().encode("eliza-chat-vault/2");
 var HEADER_BYTES = VAULT_MAGIC.length + 16;
 async function sealVault(backupKey, vault) {
-	const sealed = await encryptBackup(backupKey, new TextEncoder().encode(VAULT_TAG + JSON.stringify(vault)));
+	const sealed = await encryptWithBackupKey(backupKey, new TextEncoder().encode(VAULT_TAG + JSON.stringify(vault)));
 	return new Uint8Array([
 		...VAULT_MAGIC,
 		...backupKeyCheck(backupKey),
@@ -15535,7 +15947,7 @@ async function openVault(backupKey, blob, expectedVersion) {
 	const keyMatches = sameBytes(blob.subarray(VAULT_MAGIC.length, HEADER_BYTES), backupKeyCheck(backupKey));
 	let plain;
 	try {
-		plain = await decryptBackup(backupKey, blob.slice(HEADER_BYTES));
+		plain = await decryptWithBackupKey(backupKey, blob.slice(HEADER_BYTES));
 	} catch (cause) {
 		if (!keyMatches) throw new VaultClosedError("Vault is sealed with another backup key", { cause });
 		throw new VaultUnreadableError("Vault does not decrypt with its own key: cut off or damaged", { cause });
@@ -18108,6 +18520,7 @@ function parseHistoryBundle(json) {
 			pinnedMessages: {}
 		};
 	}
+	if (typeof version === "number" && version > 2) throw new NewerBackupError(version);
 	if (version !== 2) throw new Error(`Unbekannte Backup-Version: ${String(version)}`);
 	const bundle = parsed;
 	return {
@@ -18420,6 +18833,12 @@ var TopicsAnswers = class {
 var answerKey = (conversationId, device) => `${conversationId}:${device}`;
 //#endregion
 //#region ../core/src/chat/historyRestore.ts
+/**
+* Vorschlag "Historie wiederherstellen" für frische Passwort-/SSO-Geräte:
+* Sie stecken in keiner MLS-Gruppe der Vergangenheit und bekommen die
+* Historie nur über Pairing oder Recovery-Code. Statt eines Hinweistexts
+* bietet die UI aktiv beides an; der Zustand lebt als Setting im Storage.
+*/
 var SUGGESTED_KEY = "history_restore_suggested";
 async function markHistoryRestoreSuggested(storage) {
 	await storage.setSetting(SUGGESTED_KEY, "1");
@@ -18498,6 +18917,7 @@ function shouldBackupOnHide(params) {
 /** Ob dieses Gerät den früheren Verlauf hat: "1" ja, "0" wieder offen nach langer Abwesenheit. */
 var BACKUP_MERGED_KEY = "backup_merged";
 var UNREADABLE_SINCE_KEY = "backup_unreadable_since";
+var NEWER_BACKUP_KEY = "backup_newer";
 var MISSING_SINCE_KEY = "backup_missing_since";
 var LAST_CATCH_UP_KEY = "last_catch_up_at";
 var UNREADABLE_WAIT_MS = 10080 * 6e4;
@@ -18505,6 +18925,26 @@ async function markBackupMerged(storage) {
 	await storage.setSetting(BACKUP_MERGED_KEY, "1");
 	await storage.setSetting(UNREADABLE_SINCE_KEY, "");
 	await storage.setSetting(MISSING_SINCE_KEY, "");
+	await storage.setSetting(NEWER_BACKUP_KEY, "");
+}
+var BACKUP_READER = `1/2`;
+/**
+* The account backup comes from a newer app. This app can neither merge nor replace it, so it does
+* not download it again until the slot changes or an update reads its format.
+*/
+async function noteNewerBackup(storage, updatedAt, version) {
+	const noted = {
+		updatedAt,
+		version,
+		reader: BACKUP_READER
+	};
+	await storage.setSetting(NEWER_BACKUP_KEY, JSON.stringify(noted));
+}
+async function knownNewerBackup(storage) {
+	const value = await storage.getSetting(NEWER_BACKUP_KEY);
+	if (!value) return void 0;
+	const noted = JSON.parse(value);
+	return noted.reader === BACKUP_READER ? noted : void 0;
 }
 async function markBackupNotMerged(storage) {
 	await storage.setSetting(BACKUP_MERGED_KEY, "0");
@@ -18590,11 +19030,11 @@ function sealingKey(secret) {
 	return bytesToHex$1(sha256$3(encoder.encode(KEY_CONTEXT + secret)));
 }
 async function sealForPairing(secret, backupKey) {
-	return toBase64(await encryptBackup(sealingKey(secret), encoder.encode(backupKey)));
+	return toBase64(await encryptWithBackupKey(sealingKey(secret), encoder.encode(backupKey)));
 }
 /** Throws if the secret does not match (GCM tag). */
 async function openFromPairing(secret, sealedB64) {
-	return decoder.decode(await decryptBackup(sealingKey(secret), fromBase64(sealedB64)));
+	return decoder.decode(await decryptWithBackupKey(sealingKey(secret), fromBase64(sealedB64)));
 }
 //#endregion
 //#region ../core/src/chat/gapSync.ts
@@ -23108,7 +23548,7 @@ var ChatClient = class ChatClient {
 	* - Kein Token gespeichert, Erneuern 404 oder 401 unauthorized: wie bisher. Ein
 	*   widerrufenes Gerät fällt bei der Socket-Prüfung durch und wird neu
 	*   registriert, ein Server ohne diese Route setzt das gültige Gerät fort.
-	* - Mandant gesperrt: TenantSuspendedError.
+	* - Mandant gesperrt: TenantSuspendedError. App veraltet: ClientOutdatedError.
 	* - Alles andere (Netzfehler, Zeitlimit, 408, andere 4xx, 429, 5xx, 200 ohne
 	*   gültigen Token, Speicherfehler) ist vorübergehend: mit dem gespeicherten
 	*   Token fortsetzen, denn ein Ausfall nur von /token darf niemanden mit
@@ -23147,7 +23587,7 @@ var ChatClient = class ChatClient {
 				throw e;
 			});
 		} catch (e) {
-			if (e instanceof TenantSuspendedError) throw e;
+			if (e instanceof TenantSuspendedError || e instanceof ClientOutdatedError) throw e;
 			if (isRenewalRefused(e)) return this.resumeStored(tenant, userId, onConnected);
 			if (await this.attemptResume(onConnected) === "resumed") return true;
 			throw new ConnectionUnavailableError(e instanceof ApiError ? e.status : 0);
@@ -23850,6 +24290,7 @@ var ChatClient = class ChatClient {
 	}
 	/** Best effort. Misslingt es, zählen die Nachrichten weiter als ungesichert. */
 	async autoBackup(code) {
+		if (await knownNewerBackup(this.storage)) return;
 		const pending = this.messagesSinceBackup;
 		this.messagesSinceBackup = 0;
 		try {
@@ -24065,23 +24506,24 @@ var ChatClient = class ChatClient {
 	}
 	/**
 	* Merges the account's backup into the local history; throws while an unreadable one may not be
-	* replaced. `source`: what the history listeners are told.
+	* replaced, and always for one a newer app wrote. `source`: what the history listeners are told.
 	*/
 	/**
 	* `required`: the account has a backup (account vault). Missing, it is replaced by a `final`
 	* backup, or a week after it was first found missing; until then this throws.
 	*/
 	async mergeServerBackup(code, final = false, source = "backup", required = false) {
-		const blob = await this.downloadBackup();
-		if (!blob && required) {
+		const backup = await this.downloadBackup();
+		if (!backup && required) {
 			if (!final && !await mayReplaceMissingBackup(this.storage)) throw new Error("Account backup missing, although the account vault was committed with one");
 			console.warn("Account backup missing although the account vault was committed with one, the next backup replaces it");
 		}
-		if (blob) {
+		if (backup) {
 			let bundle;
 			try {
-				bundle = parseHistoryBundle(new TextDecoder().decode(await decryptBackup(code, blob)));
+				bundle = await this.openBackup(code, backup);
 			} catch (error) {
+				if (error instanceof NewerBackupError) throw error;
 				if (!final && !await mayReplaceUnreadableBackup(this.storage)) throw error;
 				console.warn("Backup not readable with this device's key, the next backup replaces it:", error);
 				await markBackupMerged(this.storage);
@@ -24097,6 +24539,27 @@ var ChatClient = class ChatClient {
 			});
 		}
 		await markBackupMerged(this.storage);
+	}
+	/**
+	* Decrypts and parses a backup. One written by a newer app throws NewerBackupError; it is noted, so
+	* that it is not downloaded again while the slot holds it, and the app is told.
+	*/
+	async openBackup(code, backup) {
+		try {
+			return parseHistoryBundle(new TextDecoder().decode(await decryptBackup(code, backup.blob)));
+		} catch (error) {
+			if (error instanceof NewerBackupError) {
+				console.warn(`Account backup has format version ${error.version}, written by a newer app: this device needs an update, it neither merges nor replaces it`);
+				await noteNewerBackup(this.storage, backup.updatedAt, error.version);
+				for (const listener of this.newerBackupListeners) listener();
+			}
+			throw error;
+		}
+	}
+	/** The slot still holds the newer app's backup found before: throws without downloading it again. */
+	async refuseKnownNewerBackup(updatedAt) {
+		const known = await knownNewerBackup(this.storage);
+		if (known?.updatedAt === updatedAt) throw new NewerBackupError(known.version);
 	}
 	/** Fehlender Verlauf nach misslungener Wiederherstellung oder langer Abwesenheit. */
 	async completeHistory() {
@@ -24119,17 +24582,21 @@ var ChatClient = class ChatClient {
 	}
 	/** undefined = das Konto hat keine Sicherung. Alles andere, was schiefgeht, wirft. */
 	async downloadBackup() {
-		let downloadUrl;
+		let slot;
 		try {
-			downloadUrl = (await getBackupSlot(this.config, this.deviceToken)).download_url;
+			slot = await getBackupSlot(this.config, this.deviceToken);
 		} catch (error) {
 			if (error instanceof ApiError && error.status === 404) return void 0;
 			throw error;
 		}
-		const response = await fetch(downloadUrl);
+		await this.refuseKnownNewerBackup(slot.backup.updated_at);
+		const response = await fetch(slot.download_url);
 		if (response.status === 404) return void 0;
 		if (!response.ok) throw new Error(t("Backup-Download fehlgeschlagen: {status}", { status: response.status }));
-		return new Uint8Array(await response.arrayBuffer());
+		return {
+			blob: new Uint8Array(await response.arrayBuffer()),
+			updatedAt: slot.backup.updated_at
+		};
 	}
 	/** Für die Warnung, bevor das letzte andere Gerät entfernt wird. */
 	async backupStatus() {
@@ -24233,11 +24700,15 @@ var ChatClient = class ChatClient {
 	* Recovery-Code und importiert die Historie in die lokale Persistenz.
 	*/
 	async restoreBackup(recoveryCode) {
-		const { download_url } = await getBackupSlot(this.config, this.deviceToken);
+		const { backup, download_url } = await getBackupSlot(this.config, this.deviceToken);
+		await this.refuseKnownNewerBackup(backup.updated_at);
 		const response = await fetch(download_url);
 		if (!response.ok) throw new Error(t("Backup-Download fehlgeschlagen: {status}", { status: response.status }));
-		const plaintext = await decryptBackup(recoveryCode, new Uint8Array(await response.arrayBuffer()));
-		const bundle = parseHistoryBundle(new TextDecoder().decode(plaintext));
+		const blob = new Uint8Array(await response.arrayBuffer());
+		const bundle = await this.openBackup(recoveryCode, {
+			blob,
+			updatedAt: backup.updated_at
+		});
 		const imported = await this.importHistoryBundle(bundle);
 		await clearHistoryRestoreSuggestion(this.storage);
 		await markBackupMerged(this.storage);
@@ -24405,7 +24876,8 @@ var ChatClient = class ChatClient {
 			markdown: r.markdown,
 			actions: r.actions,
 			actionReply: r.actionReply,
-			caption: r.caption
+			caption: r.caption,
+			unsupported: r.unsupported
 		};
 	}
 	/** Startet eine DM: Konversation anlegen, Peer-Packages claimen, MLS-Gruppe gründen. */
@@ -25898,12 +26370,21 @@ var ChatClient = class ChatClient {
 		await this.flushStateUpdates();
 	}
 	historySyncListeners = [];
+	newerBackupListeners = [];
 	historySyncAttempt = 0;
 	lastHistoryRequestAt = 0;
 	lastHistoryServedAt = 0;
 	/** Feuert, wenn die Historie vom Altgerät oder nachträglich aus der Sicherung importiert wurde. */
 	onHistorySynced(listener) {
 		this.historySyncListeners.push(listener);
+	}
+	/** The account backup comes from a newer app: this device needs an update to read it. */
+	async newerBackupFound() {
+		return await knownNewerBackup(this.storage) !== void 0;
+	}
+	/** A backup from a newer app was found (newerBackupFound is true from then on). */
+	onNewerBackupFound(listener) {
+		this.newerBackupListeners.push(listener);
 	}
 	/** Steht der History-Import nach einer Kopplung noch aus? (UI-Hinweis) */
 	async historySyncPending() {
@@ -25979,7 +26460,7 @@ var ChatClient = class ChatClient {
 		});
 		if (adoption.adoptOfferCode && !await this.storage.getSetting("backup_recovery_code")) await this.storage.setSetting("backup_recovery_code", payload.code);
 		if (await this.storage.getSetting("history_sync_pending") !== "1") return;
-		const { download_url } = await getBackupSlot(this.config, this.deviceToken);
+		const { backup, download_url } = await getBackupSlot(this.config, this.deviceToken);
 		const response = await fetch(download_url);
 		if (!response.ok) return;
 		const blob = new Uint8Array(await response.arrayBuffer());
@@ -25988,8 +26469,19 @@ var ChatClient = class ChatClient {
 			this.startHistorySync();
 			return;
 		}
-		const plaintext = await decryptBackup(payload.code, blob);
-		const bundle = parseHistoryBundle(new TextDecoder().decode(plaintext));
+		let bundle;
+		try {
+			bundle = await this.openBackup(payload.code, {
+				blob,
+				updatedAt: backup.updated_at
+			});
+		} catch (error) {
+			if (error instanceof NewerBackupError) {
+				await this.storage.setSetting("history_sync_pending", "");
+				await this.storage.setSetting("history_sync_from", "");
+			}
+			throw error;
+		}
 		const imported = await this.importHistoryBundle(bundle);
 		await markBackupMerged(this.storage);
 		if (adoption.adoptOfferCode) await this.storage.setSetting("backup_recovery_code", payload.code);
@@ -27000,6 +27492,17 @@ var ChatClient = class ChatClient {
 				topic: normalizeTopic(topic)
 			};
 		}
+		if (payload.kind === "unsupported") return {
+			conversationId,
+			seq,
+			text: t("Diese Nachricht braucht eine neuere Version von ELIZA Chat."),
+			senderDeviceId,
+			senderHandle: payload.sender,
+			own,
+			ts,
+			unsupported: payload.payload,
+			topic: normalizeTopic(payload.topic)
+		};
 		if (payload.kind === "system") return {
 			conversationId,
 			seq,
@@ -27075,6 +27578,11 @@ var ChatClient = class ChatClient {
 		try {
 			const parsed = JSON.parse(plaintext);
 			if (parsed && (parsed.kind === "text" || parsed.kind === "file" || parsed.kind === "system" || parsed.kind === "poll" || parsed.kind === "contact" || parsed.kind === "live")) return parsed;
+			if (typeof parsed === "object" && parsed !== null && typeof parsed.kind === "string") return {
+				kind: "unsupported",
+				payload: plaintext,
+				topic: parsed.topic
+			};
 		} catch {}
 		return {
 			kind: "text",
@@ -27122,18 +27630,22 @@ var ChatClient = class ChatClient {
 		if (backupKey && login) await this.ensureAccountDevice(backupKey, async () => login.account);
 		let restored = false;
 		let backupUnreadable = false;
+		let newerBackup = false;
 		if (backupKey) {
 			const vaultVersion = await this.storage.getSetting("account_device_id") ? (await getAccountVault(this.config, this.deviceToken).catch(() => null))?.version : void 0;
 			try {
 				await this.restoreBackup(backupKey);
 				restored = true;
 			} catch (error) {
-				backupUnreadable = !backupMayStillCome(error);
-				this.retryRestore();
+				if (error instanceof NewerBackupError) newerBackup = true;
+				else {
+					backupUnreadable = !backupMayStillCome(error);
+					this.retryRestore();
+				}
 			}
 			if (restored && vaultVersion !== void 0) await this.storage.setSetting(ACCOUNT_VAULT_MERGED_SETTING, String(vaultVersion));
 		}
-		await this.setupFreshHistory(restored, backupUnreadable);
+		if (!newerBackup) await this.setupFreshHistory(restored, backupUnreadable);
 		await this.takeOverAccountDevice("read").catch((error) => console.warn("Account device not read at the login:", error));
 		if (restored) await this.reestablishOrphanedDms().catch(() => {});
 		this.fetchEarlyWelcomes();
@@ -27239,7 +27751,13 @@ var ChatClient = class ChatClient {
 		this.founderPackage = rehydrated.find((r) => r.kind === "founder")?.pkg ?? rehydrated[0]?.pkg;
 		this.stockPackages = rehydrated.filter((r) => r.kind === "stock").map((r) => r.pkg);
 		for (const record of await this.storage.loadSessions()) {
-			this.sessions.set(record.conversationId, deserializeSession(record.stateB64));
+			try {
+				this.sessions.set(record.conversationId, deserializeSession(record.stateB64));
+			} catch (error) {
+				if (!(error instanceof UnknownGroupStateFormatError)) throw error;
+				console.warn(`Group state of ${record.conversationId} stored by a newer app:`, error);
+				throw new ClientOutdatedError();
+			}
 			this.lastSeq.set(record.conversationId, record.lastSeq);
 			this.lastIncoming.set(record.conversationId, record.lastSeq);
 			if (record.safetyNumber) this.safetyNumbers.set(record.conversationId, record.safetyNumber);
@@ -28812,7 +29330,7 @@ var ChatClient = class ChatClient {
 	*/
 	async backfillDm(conversationId, after = 0) {
 		if (this.convTypes.get(conversationId) === "self") return;
-		const items = (await this.storage.loadMessages(conversationId)).filter((r) => r.seq > after).filter((r) => r.own && !r.deleted && !r.system && r.text).slice(-50).map((r) => ({
+		const items = (await this.storage.loadMessages(conversationId)).filter((r) => r.seq > after).filter((r) => r.own && !r.deleted && !r.system && !r.unsupported && r.text).slice(-50).map((r) => ({
 			seq: r.seq,
 			text: r.text,
 			ts: r.ts,
@@ -29094,6 +29612,7 @@ var ChatClient = class ChatClient {
 				actionReply: void 0,
 				caption: void 0,
 				markdown: void 0,
+				unsupported: void 0,
 				deleted: true
 			};
 		});
@@ -29885,6 +30404,7 @@ var ChatClient = class ChatClient {
 			actions: message.actions,
 			actionReply: message.actionReply,
 			caption: message.caption,
+			unsupported: message.unsupported,
 			expiresAt
 		});
 		if (!options.silent) for (const listener of this.messageListeners) listener(message);
@@ -34350,7 +34870,7 @@ var Bridge = class {
 		const storage = await this.accountStorage();
 		if (!storage) return;
 		const target = (await storage.loadMessages(m.conversationId)).find((r) => r.conversationId === m.conversationId && r.seq === seq);
-		if (!target || target.deleted || target.system || target.viewOnce || target.poll || target.contact || target.live) return;
+		if (!target || target.deleted || target.system || target.viewOnce || target.poll || target.contact || target.live || target.unsupported) return;
 		if (target.expiresAt != null && target.expiresAt <= Date.now()) return;
 		if (normalizeTopic(target.topic) !== normalizeTopic(m.topic)) return;
 		if (!target.own && target.senderHandle !== client.botOwner?.handle) return;
@@ -34375,7 +34895,7 @@ var Bridge = class {
 			this.deps.log("verworfen, fremder Absender:", m.senderHandle);
 			return;
 		}
-		const unsupported = m.poll ? "poll" : m.contact ? "contact" : m.live ? "live" : void 0;
+		const unsupported = m.poll ? "poll" : m.contact ? "contact" : m.live ? "live" : m.unsupported ? "unknown" : void 0;
 		if (!m.file && !unsupported && !m.text?.trim()) return;
 		if (this.pairedAt !== null && m.ts !== void 0 && m.ts < this.pairedAt - PAIRED_AT_TOLERANCE_MS) {
 			this.deps.log(`verworfen, vor der Kopplung: seq ${m.seq} in ${m.conversationId}`);

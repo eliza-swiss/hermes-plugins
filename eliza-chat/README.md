@@ -427,3 +427,19 @@ kannst du mit `/model` das Modell über Knöpfe auswählen. Die bestehende Koppl
 
 Aktualisiere das Plugin wie unter «Plugin aktualisieren» und starte das Gateway neu.
 Sende im Chat `/menu`. Für das Update von 0.8.0 kannst du die bestehende Kopplung behalten.
+
+**Update auf 0.10.0 (Neustart von ELIZA Chat am 15.12.2026)**
+
+ELIZA Chat wurde neu aufgesetzt und nimmt nur noch diese Version an; ältere Plugins bleiben offline
+(im Log «client_outdated»). Den alten Bot und sein Gerät gibt es nicht mehr. Deshalb einmal neu
+einrichten:
+
+1. In ELIZA Chat unter Einstellungen → Bots den Bot neu erstellen und «Anleitung kopieren».
+2. Plugin aktualisieren wie unter «Plugin aktualisieren», das Gateway dabei gestoppt lassen
+   (im Multiplexer: Schritte 3 und 4 bei laufendem Gateway, danach der ganze Neustart).
+3. Verzeichnis `$HERMES_HOME/eliza-chat/` löschen.
+4. Den neuen Code als `ELIZA_CHAT_PAIRING_CODE` eintragen und das Gateway starten.
+
+`ELIZA_CHAT_STORAGE_KEY` und die übrige `.env` bleiben. Der Direktchat ist neu, Verlauf und Themen
+von vorher gibt es nicht mehr. Den automatischen Heimkanal führt das Plugin selbst nach; Cron-Ziele
+mit einer Chat-ID (`eliza-chat:<conv>`) zeigen noch auf den alten Chat und sind anzupassen.
