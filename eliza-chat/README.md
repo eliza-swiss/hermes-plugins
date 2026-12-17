@@ -57,6 +57,34 @@ mit einem Gateway».
 Die Bridge speichert Gerätedaten unter `$HERMES_HOME/eliza-chat/`. Der Kopplungscode wird nur
 bei der ersten Kopplung verwendet; danach darfst du ihn aus der `.env` entfernen.
 
+## Vorschlag für die nächste Nachricht
+
+Mit `ELIZA_CHAT_SUGGESTIONS=1` in der `.env` deines Profils kannst du Vorschläge einschalten.
+Starte danach das Gateway neu. Standardmässig ist die Funktion aus. Zum Ausschalten setze
+den Wert auf `0` und starte das Gateway neu.
+
+Nach einer Textantwort kann Hermes im leeren Eingabefeld eine passende Folgefrage oder Bitte
+anzeigen. Übernimm sie mit Tab, per Klick oder auf dem Handy über das Häkchen. Du kannst den
+Text vor dem Senden ändern. Schreibst du selbst, verschwindet der Vorschlag. Im Chatverlauf
+erscheint er erst, wenn du ihn versendest.
+
+Für den Vorschlag fragt Hermes im Hintergrund ein Hilfsmodell ab. Das kann zusätzliche Kosten
+verursachen. Der konfigurierte Anbieter erhält bis zu 1200 Zeichen deiner letzten Textanfrage
+und bis zu 2400 Zeichen vom Ende der Antwort. Die Übertragung des Vorschlags im Chat ist
+Ende-zu-Ende-verschlüsselt. Bei Befehlen, fehlender Modellantwort oder Zeitüberschreitung
+bleibt das Eingabefeld wie gewohnt.
+
+Ohne eigene Modellwahl gilt die Hermes-Konfiguration für Hilfsmodelle. Für ein kleines Modell
+kannst du in `$HERMES_HOME/config.yaml` unter `auxiliary` einen eigenen Eintrag ergänzen.
+Ersetze beide Platzhalter durch einen in deinem Profil eingerichteten Anbieter und dessen Modell.
+
+```yaml
+auxiliary:
+  eliza_chat_suggestion:
+    provider: "<Anbieter>"
+    model: "<Modell>"
+```
+
 ## Von Hermes selbst einrichten lassen
 
 Hermes kann sich ELIZA Chat selbst einrichten, z. B. auf Zuruf über Telegram. Das Plugin bringt
@@ -430,7 +458,7 @@ Sende im Chat `/menu`. Für das Update von 0.8.0 kannst du die bestehende Kopplu
 
 **Update auf 0.10.0 (Neustart von ELIZA Chat am 15.12.2026)**
 
-ELIZA Chat wurde neu aufgesetzt und nimmt nur noch diese Version an; ältere Plugins bleiben offline
+ELIZA Chat wurde neu aufgesetzt und benötigt mindestens Version 0.10.0. Ältere Plugins bleiben offline
 (im Log «client_outdated»). Den alten Bot und sein Gerät gibt es nicht mehr. Deshalb einmal neu
 einrichten:
 
@@ -443,3 +471,9 @@ einrichten:
 `ELIZA_CHAT_STORAGE_KEY` und die übrige `.env` bleiben. Der Direktchat ist neu, Verlauf und Themen
 von vorher gibt es nicht mehr. Den automatischen Heimkanal führt das Plugin selbst nach; Cron-Ziele
 mit einer Chat-ID (`eliza-chat:<conv>`) zeigen noch auf den alten Chat und sind anzupassen.
+
+**Update auf 0.11.0 (Vorschläge im Eingabefeld)**
+
+Ab 0.10.0 bleibt die Kopplung erhalten. Aktualisiere das Plugin wie unter «Plugin aktualisieren».
+Schalte bei Bedarf vor dem Neustart die Funktion unter «Vorschlag für die nächste Nachricht»
+ein. Ältere Chat-Clients ignorieren Vorschläge.

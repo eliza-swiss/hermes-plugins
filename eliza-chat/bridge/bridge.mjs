@@ -48,6 +48,7 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 var __toCommonJS = (mod) => __hasOwnProp.call(mod, "module.exports") ? mod["module.exports"] : __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 var __require = /* #__PURE__ */ (() => createRequire(import.meta.url))();
 var en_default = {
+	"Vorschlag übernehmen": "Accept suggestion",
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "This device is still missing your earlier history. If you revoke the other device now, it may be lost.",
 	"Chat anheften": "Pin chat",
 	"Chat nicht mehr anheften": "Unpin chat",
@@ -467,6 +468,7 @@ var en_default = {
 	"Neue Nachricht": "New message",
 	"Neue Nachrichten verschwinden nach Ablauf auf allen Geräten.": "New messages disappear on all devices once the time is up.",
 	"Neuer Chat": "New chat",
+	"Einen neuen Chat beginnen": "Start a new chat",
 	"Neuer Code verschickt.": "New code sent.",
 	"Neuer Status": "New status",
 	"Neues Gerät koppeln: Code erzeugen": "Pair new device: generate code",
@@ -479,7 +481,6 @@ var en_default = {
 	"Niemanden gefunden. Prüfe die Schreibweise.": "No one found. Check the spelling.",
 	"Noch keine Nachrichten": "No messages yet",
 	"Noch keine Stimmen": "No votes yet",
-	"Noch keine Unterhaltungen. Starte oben eine, oder warte, bis dich jemand anschreibt.": "No conversations yet. Start one above, or wait for someone to message you.",
 	"Noch keine Unterhaltungen. Starte unten rechts mit + eine, oder warte, bis dich jemand anschreibt.": "No conversations yet. Start one with + at the bottom right, or wait for someone to message you.",
 	"Noch nichts markiert:": "Nothing starred yet:",
 	"Noch nichts. Tippe ein Emoji an.": "Nothing yet. Tap an emoji.",
@@ -678,6 +679,7 @@ var en_default = {
 	Allgemein: "General",
 	"Nachrichten in Themen gliedern.": "Organise messages into topics.",
 	"Neues Thema": "New topic",
+	"Thema in «{chat}» erstellen": "Create a topic in “{chat}”",
 	"{count} Thema": "{count} topic",
 	"{count} Themen": "{count} topics",
 	"Aktionen für {title}": "Actions for {title}",
@@ -776,6 +778,7 @@ var en_default = {
 	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Your backup comes from a newer version of ELIZA Chat. Please reload the page."
 };
 var fr_default = {
+	"Vorschlag übernehmen": "Accepter la suggestion",
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Il manque encore ton historique antérieur sur cet appareil. Si tu révoques l’autre appareil maintenant, il risque d’être perdu.",
 	"Chat anheften": "Épingler le chat",
 	"Chat nicht mehr anheften": "Désépingler le chat",
@@ -1195,6 +1198,7 @@ var fr_default = {
 	"Neue Nachricht": "Nouveau message",
 	"Neue Nachrichten verschwinden nach Ablauf auf allen Geräten.": "Les nouveaux messages disparaissent de tous les appareils une fois le délai écoulé.",
 	"Neuer Chat": "Nouveau chat",
+	"Einen neuen Chat beginnen": "Démarrer un nouveau chat",
 	"Neuer Code verschickt.": "Nouveau code envoyé.",
 	"Neuer Status": "Nouveau statut",
 	"Neues Gerät koppeln: Code erzeugen": "Associer un nouvel appareil : générer un code",
@@ -1207,7 +1211,6 @@ var fr_default = {
 	"Niemanden gefunden. Prüfe die Schreibweise.": "Aucune personne trouvée. Vérifie l'orthographe.",
 	"Noch keine Nachrichten": "Aucun message pour l'instant",
 	"Noch keine Stimmen": "Aucun vote pour l'instant",
-	"Noch keine Unterhaltungen. Starte oben eine, oder warte, bis dich jemand anschreibt.": "Aucune conversation pour l'instant. Commence-en une ci-dessus, ou attends que quelqu'un t'écrive.",
 	"Noch keine Unterhaltungen. Starte unten rechts mit + eine, oder warte, bis dich jemand anschreibt.": "Aucune conversation pour l'instant. Commence-en une avec + en bas à droite, ou attends que quelqu'un t'écrive.",
 	"Noch nichts markiert:": "Rien de marqué pour l'instant :",
 	"Noch nichts. Tippe ein Emoji an.": "Rien pour l'instant. Appuie sur un emoji.",
@@ -1406,6 +1409,7 @@ var fr_default = {
 	Allgemein: "Général",
 	"Nachrichten in Themen gliedern.": "Organiser les messages par sujet.",
 	"Neues Thema": "Nouveau sujet",
+	"Thema in «{chat}» erstellen": "Créer un sujet dans « {chat} »",
 	"{count} Thema": "{count} sujet",
 	"{count} Themen": "{count} sujets",
 	"Aktionen für {title}": "Actions pour {title}",
@@ -1504,6 +1508,7 @@ var fr_default = {
 	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Ta sauvegarde provient d’une version plus récente d’ELIZA Chat. Recharge la page."
 };
 var it_default = {
+	"Vorschlag übernehmen": "Accetta il suggerimento",
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Su questo dispositivo manca ancora la tua cronologia precedente. Se revochi ora l’altro dispositivo, potrebbe andare persa.",
 	"Chat anheften": "Fissa la chat",
 	"Chat nicht mehr anheften": "Rimuovi la chat dai fissati",
@@ -1923,6 +1928,7 @@ var it_default = {
 	"Neue Nachricht": "Nuovo messaggio",
 	"Neue Nachrichten verschwinden nach Ablauf auf allen Geräten.": "I nuovi messaggi scompaiono alla scadenza su tutti i dispositivi.",
 	"Neuer Chat": "Nuova chat",
+	"Einen neuen Chat beginnen": "Avvia una nuova chat",
 	"Neuer Code verschickt.": "Nuovo codice inviato.",
 	"Neuer Status": "Nuovo stato",
 	"Neues Gerät koppeln: Code erzeugen": "Collega nuovo dispositivo: genera codice",
@@ -1935,7 +1941,6 @@ var it_default = {
 	"Niemanden gefunden. Prüfe die Schreibweise.": "Nessuno trovato. Controlla l'ortografia.",
 	"Noch keine Nachrichten": "Ancora nessun messaggio",
 	"Noch keine Stimmen": "Ancora nessun voto",
-	"Noch keine Unterhaltungen. Starte oben eine, oder warte, bis dich jemand anschreibt.": "Ancora nessuna conversazione. Avviane una in alto o aspetta che qualcuno ti scriva.",
 	"Noch keine Unterhaltungen. Starte unten rechts mit + eine, oder warte, bis dich jemand anschreibt.": "Ancora nessuna conversazione. Avviane una con + in basso a destra o aspetta che qualcuno ti scriva.",
 	"Noch nichts markiert:": "Ancora nessun messaggio con stella:",
 	"Noch nichts. Tippe ein Emoji an.": "Ancora niente. Tocca un'emoji.",
@@ -2134,6 +2139,7 @@ var it_default = {
 	Allgemein: "Generale",
 	"Nachrichten in Themen gliedern.": "Organizza i messaggi in argomenti.",
 	"Neues Thema": "Nuovo argomento",
+	"Thema in «{chat}» erstellen": "Crea un argomento in «{chat}»",
 	"{count} Thema": "{count} argomento",
 	"{count} Themen": "{count} argomenti",
 	"Aktionen für {title}": "Azioni per {title}",
@@ -22499,6 +22505,9 @@ function completeAvatarRef(ref) {
 		sha256B64
 	};
 }
+function validSuggestion(text) {
+	return typeof text === "string" && text.length <= 200 && Array.from(text).length <= 100 && !!text.trim() && !text.trimStart().startsWith("/") && !/[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/u.test(text);
+}
 /** Spielraum beim Empfang: Wer knapp vor Ablauf bearbeitet, soll überall dasselbe sehen. */
 var EDIT_GRACE_MS = 36e5;
 var STATUS_TTL_MS = 24 * 3600 * 1e3;
@@ -25583,6 +25592,15 @@ var ChatClient = class ChatClient {
 		return () => {
 			this.actionReplyListeners = this.actionReplyListeners.filter((l) => l !== listener);
 		};
+	}
+	/** Nur eine verschlüsselte Kontrolle, ohne eigene Chatzeile oder Push-Vorschau. */
+	async sendSuggestion(conversationId, targetSeq, text) {
+		if (!validSuggestion(text)) throw new Error("invalid_suggestion");
+		await this.sendControl(conversationId, {
+			kind: "suggestion",
+			target_seq: targetSeq,
+			text
+		});
 	}
 	/** Antwort (Kontrollnachricht seq) eintragen, wenn acceptActionReply sie zulässt (by = Handle). */
 	async applyActionReply(conversationId, targetSeq, by, buttonId, seq) {
@@ -29563,6 +29581,18 @@ var ChatClient = class ChatClient {
 			case "reaction":
 				if (payload.emoji) await this.applyReaction(conversationId, payload.target_seq, payload.emoji, sender);
 				break;
+			case "suggestion": {
+				if (options.silent || !this.isOwnBotChat(conversationId) || !validSuggestion(payload.text)) return;
+				if (!envelope.sender_handle || envelope.sender_handle !== this.dmPeers.get(conversationId)) return;
+				const records = await this.storage.loadMessages(conversationId);
+				const target = records.find((r) => r.seq === payload.target_seq);
+				if (!target || target.own || target.deleted || target.senderDeviceId !== sender || target.actions) return;
+				if (records.some((r) => r.topic === target.topic && r.seq > target.seq)) return;
+				const message = this.messageFromRecord(target);
+				message.suggestedReply = payload.text.trim();
+				for (const listener of this.messageUpdateListeners) listener(message);
+				break;
+			}
 			case "action_reply":
 				if (typeof payload.button === "string" && typeof payload.sender === "string") await this.applyActionReply(conversationId, payload.target_seq, payload.sender, payload.button, envelope.seq);
 				break;
@@ -30603,6 +30633,15 @@ function parseCommand(line) {
 			replyTo: typeof raw.replyTo === "number" ? raw.replyTo : void 0,
 			topic: raw.topic ?? void 0
 		};
+		case "suggest":
+			if (typeof raw.seq !== "number" || !Number.isSafeInteger(raw.seq) || raw.seq <= 0) throw new Error("bad_command:seq");
+			return {
+				id,
+				cmd: "suggest",
+				conversationId: str(raw.conversationId, "conversationId"),
+				seq: raw.seq,
+				text: str(raw.text, "text")
+			};
 		case "edit":
 			if (typeof raw.seq !== "number") throw new Error("bad_command:seq");
 			return {
@@ -34624,6 +34663,9 @@ var Bridge = class {
 					...cmd.markdown ? { markdown: cmd.markdown } : {}
 				});
 				else await this.need().editMessage(cmd.conversationId, cmd.seq, cmd.text);
+				return {};
+			case "suggest":
+				await this.need().sendSuggestion(cmd.conversationId, cmd.seq, cmd.text);
 				return {};
 			case "typing":
 				this.need().notifyTyping(cmd.conversationId);
