@@ -78,7 +78,7 @@ from gateway.platforms.base import (
 from gateway.platforms.event import ProcessingOutcome, clean_attachment_filename
 from gateway.platforms.helpers import strip_markdown
 
-from . import menu
+from . import activity, menu
 from .prompts import (
     CARD_INVALID,
     CLARIFY_OTHER_ID,
@@ -826,6 +826,7 @@ class ElizaChatAdapter(BasePlatformAdapter):
         self._mark_disconnected()
 
     async def on_processing_start(self, event: MessageEvent) -> None:
+        activity.begin(self, event)
         if self._suggestion_context is None or event.source.chat_id != self._dm:
             return
         topic = event.source.thread_id or None
@@ -837,6 +838,7 @@ class ElizaChatAdapter(BasePlatformAdapter):
         self._turn.set(SuggestionTurn(topic, text[:1200]) if eligible else None)
 
     async def on_processing_complete(self, event: MessageEvent, outcome: ProcessingOutcome) -> None:
+        activity.finish(success=outcome == ProcessingOutcome.SUCCESS)
         turn = self._turn.get()
         self._turn.set(None)
         if not turn or not turn.seq or not turn.answer or outcome != ProcessingOutcome.SUCCESS or self._closing:
@@ -1771,6 +1773,7 @@ def _entry_fields() -> Optional[set]:
 
 
 def register(ctx) -> None:
+    activity.register(ctx)
     # Neuere Felder nur übergeben, wenn Hermes sie kennt (sonst TypeError in register_platform)
     fields = _entry_fields()
     optional: Dict[str, Any] = {}

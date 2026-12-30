@@ -48,6 +48,53 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 var __toCommonJS = (mod) => __hasOwnProp.call(mod, "module.exports") ? mod["module.exports"] : __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 var __require = /* #__PURE__ */ (() => createRequire(import.meta.url))();
 var en_default = {
+	"{count} Unteragent": "{count} subagent",
+	"{count} Unteragenten": "{count} subagents",
+	"In Arbeit": "In progress",
+	Abgeschlossen: "Completed",
+	Fehlgeschlagen: "Failed",
+	"Unteragent {number}": "Subagent {number}",
+	"Der andere Tab sendet noch. Warte, bis der Versand abgeschlossen ist.": "The other tab is still sending. Wait for it to finish.",
+	"Im anderen Tab gibt es einen Entwurf. Sende oder verwirf ihn dort, um den Chat zu übernehmen.": "There’s a draft in the other tab. Send or discard it there to take over the chat.",
+	"Der Chat ist in einem anderen Tab geöffnet.": "Chat is open in another tab.",
+	"Im anderen Tab läuft ein Anruf. Du kannst den Chat danach übernehmen.": "A call is in progress in the other tab. You can take over the chat after the call.",
+	"Schliesse den anderen Chat-Tab, um hier fortzufahren.": "Close the other chat tab to continue here.",
+	Alle: "All",
+	Chatfilter: "Chat filters",
+	"Chats und Nachrichten suchen": "Search chats and messages",
+	Gruppen: "Groups",
+	Hauptnavigation: "Main navigation",
+	Kanäle: "Channels",
+	"Keine Chats für diesen Filter.": "No chats match this filter.",
+	Markierte: "Starred",
+	Nachrichten: "Messages",
+	"Neue Gruppe": "New group",
+	"Starte mit dem Plus oben einen neuen Chat.": "Use the plus button above to start a new chat.",
+	"Weitere Chataktionen": "More chat actions",
+	Mehr: "More",
+	Ungelesen: "Unread",
+	Gelesen: "Read",
+	Lösen: "Unpin",
+	Zurückholen: "Unarchive",
+	"8 Stunden": "8 hours",
+	"1 Woche": "1 week",
+	Immer: "Always",
+	"Du kannst höchstens drei Chats anheften.": "You can pin up to three chats.",
+	"{name} nutzt den Chat nicht mehr": "{name} no longer uses chat",
+	"{name} sieht deine Nachrichten beim ersten Öffnen des Chats.": "{name} will see your messages when they first open the chat.",
+	"Der Verlauf bleibt auf diesem Gerät.": "The chat history stays on this device.",
+	"Du hast die Gruppe verlassen": "You left the group",
+	"Du kannst den Chat im Menü löschen.": "You can delete the chat from the menu.",
+	"Du kannst schon schreiben": "You can start messaging now",
+	"Gerät noch nicht freigeschaltet": "Device not yet enabled",
+	"Halte den Chat in der Chatliste gedrückt und wähle «Chat löschen».": "Press and hold the chat in the chat list, then select “Delete chat”.",
+	"Nur Admins können hier schreiben.": "Only admins can post here.",
+	"Nur der Kanalbetreiber kann hier schreiben.": "Only the channel owner can post here.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis {name} den Chat öffnet.": "Open the chat on another device or wait until {name} opens the chat.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis ein Gruppenmitglied den Chat öffnet.": "Open the chat on another device or wait for a group member to open it.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis jemand aus der Unterhaltung den Chat öffnet.": "Open the chat on another device or wait until someone in the conversation opens the chat.",
+	"Öffne den Chat auf einem anderen Gerät.": "Open the chat on another device.",
+	"Öffne den Kanal auf einem anderen Gerät oder warte, bis ein anderes Mitglied den Kanal öffnet.": "Open the channel on another device or wait for another member to open it.",
 	"Vorschlag übernehmen": "Accept suggestion",
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "This device is still missing your earlier history. If you revoke the other device now, it may be lost.",
 	"Chat anheften": "Pin chat",
@@ -145,7 +192,6 @@ var en_default = {
 	Anhängen: "Attach",
 	Anheften: "Pin",
 	"Anheftung lösen": "Unpin",
-	"Ankündigungs-Kanal erstellen (nur du schreibst)": "Create announcement channel (only you post)",
 	"Ankündigungsgruppe: Mitglieder lesen und reagieren nur.": "Announcement group: members can only read and react.",
 	"Anmeldung fehlgeschlagen oder abgelaufen. Bitte melde dich neu an.": "Sign-in failed or expired. Sign in again.",
 	Annehmen: "Accept",
@@ -173,7 +219,6 @@ var en_default = {
 	"Aus dem Archiv geholt": "Unarchived",
 	"Aus dem Archiv holen": "Unarchive",
 	Ausgehend: "Outgoing",
-	"Ausschnitt übernehmen": "Apply crop",
 	"Auswahl beenden": "Exit selection",
 	Auswählen: "Select",
 	"Avatar-Upload fehlgeschlagen: {status}": "Avatar upload failed: {status}",
@@ -185,9 +230,7 @@ var en_default = {
 	Bearbeiten: "Edit",
 	bearbeitet: "edited",
 	Beenden: "End",
-	"Beginne einen Chat zu zweit": "Start a one-to-one chat",
 	Beitreten: "Join",
-	"Beitritt angefragt: Ein Admin nimmt dich gleich in die Gruppe auf.": "Join requested: an admin will add you to the group shortly.",
 	Benachrichtigungen: "Notifications",
 	"Benachrichtigungen aktivieren": "Enable notifications",
 	"Benachrichtigungen aktiviert": "Notifications enabled",
@@ -199,7 +242,6 @@ var en_default = {
 	Bestätigen: "Confirm",
 	"Bestehendes Gerät: Geräte-Panel → „Neues Gerät koppeln\". Kein Passwort nötig.": "Existing device: Devices panel → “Pair new device”. No password needed.",
 	Betreiber: "Owner",
-	"Bild bearbeiten": "Edit image",
 	"Bild konnte nicht entschlüsselt werden": "Could not decrypt image",
 	"Die Datei ist zu gross für die App (höchstens {max} MB). Öffne den Chat im Browser, um sie herunterzuladen.": "The file is too large for the app ({max} MB at most). Open the chat in the browser to download it.",
 	"Bild konnte nicht verarbeitet werden": "Could not process image",
@@ -217,6 +259,7 @@ var en_default = {
 	"Chat wird geladen": "Loading chat",
 	"Chat-Anmeldung nicht verfügbar. Bitte im eigenen Tab öffnen.": "Chat sign-in not available. Open it in a separate tab.",
 	"Chat-Optionen": "Chat options",
+	"Thema-Optionen": "Topic options",
 	Chats: "Chats",
 	Code: "Code",
 	"Code anfordern": "Request code",
@@ -262,19 +305,20 @@ var en_default = {
 	"Dieser Browser unterstützt keine Push-Benachrichtigungen.": "This browser does not support push notifications.",
 	"Dieser Zugang ist gesperrt. Wende dich an deine Administration.": "This account is locked. Contact your administrators.",
 	"dieses Gerät": "this device",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät oder warte, bis jemand aus der Unterhaltung den Chat öffnet.": "This device is being enabled for the chat. Open the chat on another device or wait until someone in the conversation opens the chat.",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät oder warte, bis {name} den Chat öffnet.": "This device is being enabled for the chat. Open the chat on another device or wait until {name} opens the chat.",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät.": "This device is being enabled for the chat. Open the chat on another device.",
 	"Dieses Profil ist bereits in einem anderen Tab aktiv. Schliesse den anderen Tab: Dieser übernimmt automatisch.": "This profile is already active in another tab. Close the other tab and this one will take over automatically.",
 	Dokument: "Document",
 	Du: "You",
 	"Du bist angemeldet als": "You are signed in as",
-	"Du bist der Gruppe beigetreten": "You joined the group",
+	"Du bist über den Einladungslink beigetreten.": "You joined via the invitation link.",
+	"Du hast {members} zur Gruppe hinzugefügt.": "You added {members} to the group.",
+	"{who} hat dich zur Gruppe hinzugefügt.": "{who} added you to the group.",
+	"{who} hat {members} zur Gruppe hinzugefügt.": "{who} added {members} to the group.",
+	"{who} hat dich und {name} zur Gruppe hinzugefügt.": "{who} added you and {name} to the group.",
+	"{who} hat dich, {names} und {last} zur Gruppe hinzugefügt.": "{who} added you, {names} and {last} to the group.",
+	"{names} und {last}": "{names} and {last}",
 	"Du hast {name} blockiert.": "You blocked {name}.",
 	"Du hast die maximale Anzahl Geräte erreicht. Widerrufe ein altes Gerät, um dich anzumelden.": "You have reached the maximum number of devices. Revoke an old device to sign in.",
 	"Du hast die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, um dich hier anzumelden.": "You have reached the maximum number of devices. Revoke a device you no longer use to sign in here.",
-	"Du hast diese Gruppe verlassen. Der Verlauf bleibt auf diesem Gerät.": "You left this group. The history stays on this device.",
-	"Du hast einen Einladungs-Code erhalten": "You received an invite code",
 	"Du meldest dich mit deinem gewohnten ELIZA-Konto an.": "You sign in with your usual ELIZA account.",
 	Dunkel: "Dark",
 	"E-Mail hinterlegen": "Add email",
@@ -289,21 +333,26 @@ var en_default = {
 	"{who} hat Themen ausgeschaltet": "{who} turned off topics",
 	"Ein Mitglied": "A member",
 	"Ein widerrufenes Gerät wird sofort abgemeldet und erhält keine Nachrichten mehr.": "A revoked device is signed out immediately and no longer receives messages.",
-	"Eine Gruppe gründen": "Create a group",
 	"Eine Stimme": "Single choice",
-	"Einer Person schreiben": "Message someone",
 	Eingehend: "Incoming",
 	"Eingehender Sprachanruf": "Incoming voice call",
 	"Eingehender Videoanruf": "Incoming video call",
 	"Einladung einlösen": "Redeem invite",
 	"Einladung ungültig oder widerrufen: {error}": "Invite invalid or revoked: {error}",
-	"Einladungs-Code einfügen …": "Paste invite code…",
 	Einladungslink: "Invite link",
 	"Einladungslink erstellen": "Create invite link",
 	Einmalansicht: "View once",
 	"Einmalansicht gesendet": "View-once message sent",
 	"Einmalansicht: verschwindet beim Empfänger nach dem Öffnen": "View once: disappears for the recipient after opening",
 	Einstellungen: "Settings",
+	Profil: "Profile",
+	"Verknüpfte Geräte": "Linked devices",
+	"Zurück zu den Einstellungen": "Back to settings",
+	Suchen: "Search",
+	"Einstellungen durchsuchen": "Search settings",
+	"Wenn du Lesebestätigungen ausschaltest, siehst du keine blauen Häkchen mehr. Andere sehen dann auch nicht, ob du ihre Nachrichten gelesen hast.": "If you turn off read receipts, you won’t see blue ticks. Others won’t see whether you’ve read their messages either.",
+	"Alle Geräte teilen sich ein verschlüsseltes Backup und denselben Recovery-Code. Beim Koppeln eines neuen Geräts wird dein Chatverlauf automatisch übertragen.": "All your devices share one encrypted backup and the same recovery code. Your chat history transfers automatically when you pair a new device.",
+	"Beim Abmelden werden deine lokalen Schlüssel und der entschlüsselte Chatverlauf auf diesem Gerät gelöscht.": "Signing out deletes your local keys and decrypted chat history from this device.",
 	"ELIZA Chat: Export „{title}\" vom {date}": "ELIZA Chat: export “{title}” from {date}",
 	"ELIZA Mobile": "ELIZA Mobile",
 	"ELIZA im Browser": "ELIZA in the browser",
@@ -322,7 +371,6 @@ var en_default = {
 	"Mikrofon gewechselt: {name}": "Switched microphone: {name}",
 	"Mikrofon wählen": "Choose microphone",
 	"noch nicht im Chat": "not in the chat yet",
-	"{name} hat den Chat noch nie geöffnet und sieht deine Nachrichten beim ersten Öffnen.": "{name} hasn't opened the chat yet and will see your messages the first time they do.",
 	"ELIZA-Anmeldung fehlgeschlagen ({error}).": "ELIZA sign-in failed ({error}).",
 	"Emoji einfügen": "Insert emoji",
 	"Emoji suchen": "Search emoji",
@@ -354,7 +402,6 @@ var en_default = {
 	"Fotos & Videos": "Photos & videos",
 	"Frage stellen …": "Ask a question…",
 	"Freigabe beenden": "Stop sharing",
-	"Füge hier den Einladungs-Code ein, den du erhalten hast.": "Paste the invite code you received here.",
 	"Funktioniert nur mit bestätigter E-Mail-Adresse. Das neue Passwort gibt Kontozugriff; die Chat-Historie kommt aus dem Backup (Recovery-Code).": "Only works with a confirmed email address. The new password gives access to the account; the chat history comes from the backup (recovery code).",
 	"Für alle löschen": "Delete for everyone",
 	"Für alle löschen (nur eigene)": "Delete for everyone (own messages only)",
@@ -382,7 +429,7 @@ var en_default = {
 	"Gruppenbild ändern": "Change group photo",
 	Gruppeninfo: "Group info",
 	"Handle (z. B. alice)": "Handle (e.g. alice)",
-	"Handles der neuen Mitglieder (kommagetrennt):": "Handles of the new members (comma-separated):",
+	Hinzufügen: "Add",
 	Hell: "Light",
 	Herunterladen: "Download",
 	Heute: "Today",
@@ -390,6 +437,7 @@ var en_default = {
 	"Höchstens 63 Zeichen.": "At most 63 characters.",
 	"Holt das Profil sofort in diesen Tab und stoppt den anderen.": "Moves the profile to this tab immediately and stops the other one.",
 	"im Nachrichtenmenü.": "in the message menu.",
+	"Diese Beschriftung lässt sich nicht bearbeiten.": "This caption cannot be edited.",
 	"Nachrichten lassen sich nur 24 Stunden lang bearbeiten.": "Messages can only be edited for 24 hours.",
 	"Ändern und neu senden": "Edit and resend",
 	"Diese Nachricht für alle löschen?": "Delete this message for everyone?",
@@ -431,7 +479,6 @@ var en_default = {
 	Leeren: "Clear",
 	"Leerer Status": "Empty status",
 	Lesebestätigungen: "Read receipts",
-	"Link anzeigen/erstellen …": "Show/create link…",
 	"Live-Standort": "Live location",
 	"Live-Standort (15 min)": "Live location (15 min)",
 	"Live-Standort beenden": "Stop live location",
@@ -454,6 +501,8 @@ var en_default = {
 	Mitglieder: "Members",
 	"Mitglieder hinzufügen": "Add members",
 	Nachricht: "Message",
+	"Nachricht bearbeiten": "Edit message",
+	"Die Nachricht wurde inzwischen geändert oder gelöscht.": "The message has been edited or deleted.",
 	"Nachricht bearbeiten:": "Edit message:",
 	"Nachricht gelöscht": "Message deleted",
 	"Nachricht weitergeleitet": "Message forwarded",
@@ -462,7 +511,6 @@ var en_default = {
 	"Nachrichten sind Ende-zu-Ende-verschlüsselt. Tippe, um mehr zu erfahren.": "Messages are end-to-end encrypted. Tap to learn more.",
 	"Nächster Status": "Next status",
 	"Name der Gruppe (für alle Mitglieder, verschlüsselt):": "Group name (for all members, encrypted):",
-	"Name eingeben …": "Enter name…",
 	"Neu laden": "Reload",
 	"Neue Handles werden automatisch registriert.": "New handles are registered automatically.",
 	"Neue Nachricht": "New message",
@@ -478,7 +526,6 @@ var en_default = {
 	"Nicht mehr angeheftet": "Unpinned",
 	"Nicht mehr anheften": "Unpin",
 	"Nichts gefunden. Andere Suchbegriffe probieren.": "Nothing found. Try different search terms.",
-	"Niemanden gefunden. Prüfe die Schreibweise.": "No one found. Check the spelling.",
 	"Noch keine Nachrichten": "No messages yet",
 	"Noch keine Stimmen": "No votes yet",
 	"Noch keine Unterhaltungen. Starte unten rechts mit + eine, oder warte, bis dich jemand anschreibt.": "No conversations yet. Start one with + at the bottom right, or wait for someone to message you.",
@@ -488,9 +535,7 @@ var en_default = {
 	"Noch von niemandem gesehen.": "Not seen by anyone yet.",
 	"Nochmal prüfen": "Check again",
 	"Nochmal versuchen": "Try again",
-	"Nur Admins können in dieser Gruppe schreiben.": "Only admins can send messages in this group.",
 	"Nur Admins senden": "Only admins can send",
-	"Nur der Kanal-Betreiber kann hier senden.": "Only the channel owner can send messages here.",
 	"Nur Kleinbuchstaben, Ziffern und . _ - erlaubt, Beginn mit Buchstabe oder Ziffer.": "Only lowercase letters, digits and . _ - are allowed; must start with a letter or digit.",
 	Objekte: "Objects",
 	oder: "or",
@@ -515,7 +560,6 @@ var en_default = {
 	Rückkamera: "Back camera",
 	Schliessen: "Close",
 	"Schliessen (tilgt das Medium)": "Close (deletes the media)",
-	"Schreibe mit mehreren Personen gemeinsam": "Chat with several people at once",
 	"Selbstlöschende Nachrichten": "Disappearing messages",
 	"Selbstlöschende Nachrichten aktiviert": "Disappearing messages turned on",
 	"Selbstlöschende Nachrichten deaktiviert": "Disappearing messages turned off",
@@ -547,13 +591,12 @@ var en_default = {
 	"Stummschaltung aufgehoben": "Unmuted",
 	"Stummschaltung aufheben": "Unmute",
 	"Suche den aktiven Tab …": "Looking for the active tab…",
-	"Suche Personen und tippe sie an, um sie hinzuzufügen.": "Search for people and tap them to add them.",
+	"Suche fehlgeschlagen. Bitte versuche es erneut.": "Search failed. Please try again.",
 	"Suche schliessen": "Close search",
 	Suchergebnisse: "Search results",
 	Symbole: "Symbols",
 	System: "System",
 	"Tiere & Natur": "Animals & nature",
-	"Tippe den Namen ein und wähle die Person aus.": "Type the name and select the person.",
 	"Tippe, um zu posten. 24 Stunden sichtbar.": "Tap to post. Visible for 24 hours.",
 	"Tippen zum Entfernen": "Tap to remove",
 	tippt: "is typing",
@@ -586,7 +629,6 @@ var en_default = {
 	"Verpasster Anruf": "Missed call",
 	Verschlüsselung: "Encryption",
 	"verschwindet nach dem Schliessen": "disappears after closing",
-	Verwerfen: "Discard",
 	Video: "Video",
 	"Video ansehen": "Watch video",
 	"Video aufnehmen": "Record video",
@@ -602,7 +644,6 @@ var en_default = {
 	"Wähle eine Option.": "Choose one option.",
 	"Wähle links eine Unterhaltung, oder starte eine neue.": "Choose a conversation on the left, or start a new one.",
 	"Was gibt's Neues?": "What's new?",
-	"Was möchtest du tun?": "What would you like to do?",
 	Weiter: "Next",
 	"Weiter als {name}": "Continue as {name}",
 	"Weiter anmelden": "Continue signing in",
@@ -637,7 +678,6 @@ var en_default = {
 	"Gruppe verlassen und gelöscht": "Left and deleted group",
 	"Gruppe verlassen und löschen": "Leave and delete group",
 	"Gruppe verlassen und löschen? Die Nachrichten verschwinden auf deinen Geräten, die anderen behalten ihren Verlauf.": "Leave and delete group? The messages disappear from your devices; everyone else keeps their history.",
-	"{name} nutzt den Chat nicht mehr. Du kannst den Chat löschen.": "{name} no longer uses the chat. You can delete this chat.",
 	Melden: "Report",
 	"Nachricht melden": "Report message",
 	"Die Meldung geht an die zuständige Stelle deiner Organisation. Mitgeschickt werden Absender, Zeitpunkt und der Text dieser Nachricht, Anhänge nicht.": "The report goes to the responsible contact in your organisation. It includes the sender, the time and the text of this message, but no attachments.",
@@ -711,21 +751,21 @@ var en_default = {
 	"{name} wirklich aus dem Kanal entfernen?": "Really remove {name} from the channel?",
 	"Art des Bots": "Bot type",
 	Bot: "Bot",
-	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Really delete bot «{name}»? Its paired device will be disconnected and it will no longer post in channels.",
-	"Danach im Chat einen Kanal öffnen und den Bot in der Kanalinfo hinzufügen.": "Then open a channel in the chat and add the bot in the channel info.",
+	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen und Gruppen schreibt er danach nicht mehr.": "Really delete bot «{name}»? Its paired device will be disconnected and it will no longer post in channels or groups.",
+	"Öffne danach die Kanal- oder Gruppeninfo im Chat und füge den Bot hinzu.": "Then open the channel or group info in the chat and add the bot.",
 	"Das gekoppelte Hermes-Gerät wird getrennt.": "The paired Hermes device will be disconnected.",
 	"Der Code ist einmal verwendbar und gültig bis {time}.": "The code can be used once and is valid until {time}.",
 	"Dienst-Bot": "Service bot",
-	"Dienst-Bot (schreibt nur in Kanäle)": "Service bot (only posts in channels)",
+	"Dienst-Bot (Kanäle und Gruppen)": "Service bot (channels and groups)",
 	"Dienst-Bot {name} hinzufügen": "Add service bot {name}",
 	"Ein Dienst-Bot ist Mitglied. Was du hier schreibst, kann auch der Server lesen, auf dem er läuft.": "A service bot is a member. The server it runs on can also read what you write here.",
-	"Feste ID des Kanals für Nachrichten aus Skripten. Sie ändert sich beim Umbenennen nicht.": "Permanent channel ID for messages from scripts. It does not change when the channel is renamed.",
+	"Die ID für Nachrichten aus Skripten bleibt beim Umbenennen gleich.": "The ID for messages from scripts stays the same after a rename.",
 	"ID für Skripte kopieren": "Copy ID for scripts",
 	"In ELIZA bei den Chat-Einstellungen eingeben. ELIZA koppelt damit den Dienst-Bot.": "Enter it in ELIZA in the chat settings. ELIZA uses it to pair the service bot.",
 	"Kopplungscode: {code}": "Pairing code: {code}",
 	"Persönlicher Bot": "Personal bot",
 	"Persönlicher Bot (z.B. Hermes)": "Personal bot (e.g. Hermes)",
-	"Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Its paired device will be disconnected and it will no longer post in channels.",
+	"Sein gekoppeltes Gerät wird getrennt, in Kanälen und Gruppen schreibt er danach nicht mehr.": "Its paired device will be disconnected and it will no longer post in channels or groups.",
 	"Emoji auswählen": "Choose emoji",
 	"Symbol entfernen": "Remove icon",
 	"{who} hat den Kanal in „{title}\" umbenannt": "{who} renamed the channel to “{title}”",
@@ -742,7 +782,15 @@ var en_default = {
 	"Das Gerät ist gekoppelt, aber noch nicht bestätigt, weil der Server den Schlüssel nicht mitgeschickt hat. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "The device is paired but not yet confirmed, because the server did not send the key along. Sign out and sign in again with ELIZA on this device to confirm it.",
 	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "This device is not confirmed and is not added to new chats. Sign out and sign in again with ELIZA on this device to confirm it.",
 	"Hast du den Bot {name} gerade selbst neu gekoppelt, ist das erwartet.": "If you just paired the bot {name} again yourself, this is expected.",
-	"Ein Gerät von {name} ist nicht bestätigt.": "A device of {name} is not confirmed.",
+	Sicherheitsnummer: "Safety number",
+	"Vergleicht diese Nummer persönlich oder telefonisch. Sie sollte bei allen Gruppenmitgliedern gleich sein.": "Compare this number in person or by phone. It should match for everyone in the group.",
+	"Der Gerätestatus ist zurzeit nicht verfügbar.": "Device status is currently unavailable.",
+	"In dieser Gruppe ist noch kein weiteres Gerät aktiv.": "No other devices are active in this group yet.",
+	"ELIZA hat alle anderen Geräte in dieser Gruppe bestätigt.": "ELIZA verified all other devices in this group.",
+	"ELIZA konnte ein Gerät von {name} nicht bestätigen.": "ELIZA could not verify a device belonging to {name}.",
+	"ELIZA konnte Geräte von {people} nicht bestätigen.": "ELIZA could not verify devices belonging to {people}.",
+	"Frag {name} persönlich oder telefonisch, ob das Gerät dazugehört. Eine ältere App kann der Grund sein. Es könnte aber auch jemand Fremdes mitlesen.": "Ask {name} in person or by phone if they recognise the device. An older app could be the reason. Someone else could also be reading your messages.",
+	"Frag {people} persönlich oder telefonisch, ob sie die Geräte kennen. Eine ältere App kann der Grund sein. Es könnte aber auch jemand Fremdes mitlesen.": "Ask {people} in person or by phone if they recognise the devices. An older app could be the reason. Someone else could also be reading your messages.",
 	"Ein Gerät deines Kontos ist nicht bestätigt.": "A device on your account is not confirmed.",
 	"Ein unbekanntes Gerät ist in diesem Chat.": "An unknown device is in this chat.",
 	"Die Sicherheitsnummer von {name} hat sich geändert.": "{name}'s safety number has changed.",
@@ -753,7 +801,6 @@ var en_default = {
 	"{name} hat eine neue Sicherheitsnummer. Das passiert, wenn {name} das ELIZA-Konto neu eingerichtet hat oder wenn jemand mitlesen will. Vergleicht die Sicherheitsnummer auf einem anderen Weg, etwa persönlich oder am Telefon.": "{name} has a new safety number. This happens when {name} set up the ELIZA account again, or when someone is trying to listen in. Compare the safety number through another channel, for example in person or by phone.",
 	"In diesem Chat ist ein Gerät deines Kontos, das nicht mit deinem ELIZA-Konto bestätigt ist. Meist ist es ein Gerät, das du vor dem Update angemeldet hast: Melde dich dort ab und mit ELIZA wieder an. Kennst du das Gerät nicht, widerrufe es in den Einstellungen und wende dich an deine ELIZA-Administration.": "This chat has a device on your account that is not confirmed with your ELIZA account. Usually it is a device you signed in on before the update: sign out there and sign in again with ELIZA. If you do not know the device, revoke it in the settings and contact your ELIZA administration.",
 	"In diesem Chat ist ein Gerät, das sich keiner Person im Chat zuordnen lässt. Wer es eingerichtet hat, kann mitlesen. Schreib hier nichts Vertrauliches und wende dich an deine ELIZA-Administration.": "This chat has a device that cannot be linked to anyone in the chat. Whoever set it up can read along. Do not write anything confidential here and contact your ELIZA administration.",
-	"In diesem Chat ist ein Gerät von {name}, das nicht mit dem ELIZA-Konto bestätigt ist. Meist ist es ein älteres Gerät oder eine alte App-Version. Es kann aber auch ein fremdes Gerät sein, das mitlesen will. Frag {name} auf einem anderen Weg, etwa persönlich oder am Telefon, ob das Gerät dazugehört.": "This chat has a device of {name} that is not confirmed with the ELIZA account. Usually it is an older device or an old app version. But it can also be someone else’s device trying to listen in. Ask {name} through another channel, for example in person or by phone, whether the device belongs to them.",
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Aktualisiere den Bot und wähle in den Einstellungen unter Bots «Neu koppeln». Der Chat und sein Verlauf bleiben.": "The bot {name} is paired without its own key, usually with an older version. Update the bot and choose «Pair again» under Bots in the settings. The chat and its history stay.",
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "The bot {name} is paired without its own key, usually with an older version. Whoever set it up has to update it and pair it again.",
 	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "The member list of this chat was unavailable for 24 hours. So it cannot be checked whether the new devices are confirmed. Ask the others through another channel whether they have new devices.",
@@ -775,9 +822,110 @@ var en_default = {
 	"Diese Version von ELIZA Chat ist veraltet. Bitte lade die Seite neu.": "This version of ELIZA Chat is outdated. Please reload the page.",
 	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Aktualisiere die App auf diesem Gerät.": "Your backup comes from a newer version of ELIZA Chat. Update the app on this device.",
 	"Diese Nachricht braucht eine neuere Version von ELIZA Chat.": "This message needs a newer version of ELIZA Chat.",
-	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Your backup comes from a newer version of ELIZA Chat. Please reload the page."
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Your backup comes from a newer version of ELIZA Chat. Please reload the page.",
+	"Im Chat teilen": "Share in chat",
+	"Person oder Gruppe suchen": "Find a person or group",
+	Einzelchat: "Direct chat",
+	"Suche läuft …": "Searching …",
+	"Keine Treffer": "No results",
+	"Suche fehlgeschlagen.": "Search failed.",
+	"Alle im Chat sehen deine Nachricht. Nur Personen mit Leserecht können den Inhalt öffnen.": "Everyone in the chat sees your message. Only people with read access can open the content.",
+	"Nachricht (optional)": "Message (optional)",
+	"Senden fehlgeschlagen.": "Could not send.",
+	"{count} senden": "Send {count}",
+	"{index} von {count}": "{index} of {count}",
+	"Auswahl entfernen": "Remove selected file",
+	"Bildunterschrift hinzufügen": "Add a caption",
+	"Bildunterschrift konnte nicht geladen werden.": "Could not load the caption.",
+	Drehen: "Rotate",
+	"Fotos und Videos hinzufügen": "Add photos and videos",
+	"Fotos und Videos senden": "Send photos and videos",
+	"Keine Vorschau für {name}": "No preview available for {name}",
+	"Nächste Datei": "Next file",
+	"Text zum Foto": "Photo caption",
+	"Text zum Video": "Video caption",
+	"Vorherige Datei": "Previous file",
+	"Wähle nur Fotos und Videos zusammen aus.": "Only photos and videos can be selected together.",
+	Wiederholen: "Redo",
+	"Zeichne mit dem Finger oder der Maus ins Foto.": "Draw on the photo with your finger or mouse.",
+	"Zeichne mit dem Finger ins Foto.": "Draw on the photo with your finger.",
+	"Zieh einen Rahmen um den gewünschten Ausschnitt.": "Drag a box around the area to keep.",
+	"Anhang gesendet. Der lokale Verlauf konnte nicht gespeichert werden.": "Attachment sent. The local history could not be saved.",
+	"Nach vorne verschieben": "Move earlier",
+	"Nach hinten verschieben": "Move later",
+	"Der Einladungslink wurde inzwischen geändert. Prüfe den aktuellen Stand.": "The invitation link has changed. Check the current link.",
+	"Der bisherige Link wird sofort ungültig.": "The old link will stop working immediately.",
+	"Einladung eingelöst.": "Invitation accepted.",
+	Einladungscode: "Invitation code",
+	"Einladungslink anzeigen": "Show invitation link",
+	"Einladungslink konnte nicht geändert werden.": "Could not change the invitation link.",
+	"Einladungslink konnte nicht geladen werden.": "Could not load the invitation link.",
+	"Erneut versuchen": "Try again",
+	"Füge den Code oder den vollständigen Einladungslink ein.": "Paste the code or the full invitation link.",
+	"Füge einen Einladungscode ein.": "Paste an invitation code.",
+	Gruppenname: "Group name",
+	Kanalname: "Channel name",
+	"Keine weiteren Kontakte.": "No more contacts.",
+	"Kontakte suchen": "Search contacts",
+	"Kopieren fehlgeschlagen.": "Copy failed.",
+	Kopiert: "Copied",
+	"Link erneuern": "Renew link",
+	"Link widerrufen": "Revoke link",
+	"Mit Link einladen": "Invite via link",
+	"Name nicht gespeichert. Versuche es erneut.": "Name not saved. Try again.",
+	"Neuer Kanal": "New channel",
+	"Nur du kannst im Kanal schreiben.": "Only you can post in this channel.",
+	"Weitere Kontakte laden": "Load more contacts",
+	"Der Server des Dienst-Bots kann alle neuen Nachrichten dieser Gruppe lesen.": "The service bot’s server can read all new messages in this group."
 };
 var fr_default = {
+	"{count} Unteragent": "{count} sous-agent",
+	"{count} Unteragenten": "{count} sous-agents",
+	"In Arbeit": "En cours",
+	Abgeschlossen: "Terminé",
+	Fehlgeschlagen: "Échec",
+	"Unteragent {number}": "Sous-agent {number}",
+	"Der andere Tab sendet noch. Warte, bis der Versand abgeschlossen ist.": "Un envoi est en cours dans l’autre onglet. Attends la fin de l’envoi.",
+	"Im anderen Tab gibt es einen Entwurf. Sende oder verwirf ihn dort, um den Chat zu übernehmen.": "Il y a un brouillon dans l’autre onglet. Envoie-le ou supprime-le dans cet onglet pour reprendre le chat.",
+	"Der Chat ist in einem anderen Tab geöffnet.": "Le chat est ouvert dans un autre onglet.",
+	"Im anderen Tab läuft ein Anruf. Du kannst den Chat danach übernehmen.": "Un appel est en cours dans l’autre onglet. Tu pourras reprendre le chat après l’appel.",
+	"Schliesse den anderen Chat-Tab, um hier fortzufahren.": "Ferme l’autre onglet de chat pour continuer ici.",
+	Alle: "Tous",
+	Chatfilter: "Filtres des chats",
+	"Chats und Nachrichten suchen": "Rechercher des chats et des messages",
+	Gruppen: "Groupes",
+	Hauptnavigation: "Navigation principale",
+	Kanäle: "Canaux",
+	"Keine Chats für diesen Filter.": "Aucun chat ne correspond à ce filtre.",
+	Markierte: "Marqués",
+	Nachrichten: "Messages",
+	"Neue Gruppe": "Nouveau groupe",
+	"Starte mit dem Plus oben einen neuen Chat.": "Appuie sur le bouton plus en haut pour démarrer un chat.",
+	"Weitere Chataktionen": "Autres actions de chat",
+	Mehr: "Plus",
+	Ungelesen: "Non lu",
+	Gelesen: "Lu",
+	Lösen: "Détacher",
+	Zurückholen: "Restaurer",
+	"8 Stunden": "8 heures",
+	"1 Woche": "1 semaine",
+	Immer: "Toujours",
+	"Du kannst höchstens drei Chats anheften.": "Tu peux épingler trois discussions au maximum.",
+	"{name} nutzt den Chat nicht mehr": "{name} n’utilise plus le chat",
+	"{name} sieht deine Nachrichten beim ersten Öffnen des Chats.": "{name} verra tes messages à la première ouverture du chat.",
+	"Der Verlauf bleibt auf diesem Gerät.": "L’historique reste sur cet appareil.",
+	"Du hast die Gruppe verlassen": "Tu as quitté le groupe",
+	"Du kannst den Chat im Menü löschen.": "Tu peux supprimer le chat depuis le menu.",
+	"Du kannst schon schreiben": "Tu peux déjà écrire",
+	"Gerät noch nicht freigeschaltet": "Appareil pas encore activé",
+	"Halte den Chat in der Chatliste gedrückt und wähle «Chat löschen».": "Dans la liste des discussions, appuie longuement sur la discussion et sélectionne « Supprimer la discussion ».",
+	"Nur Admins können hier schreiben.": "Seuls les admins peuvent écrire ici.",
+	"Nur der Kanalbetreiber kann hier schreiben.": "Seul le propriétaire du canal peut publier ici.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis {name} den Chat öffnet.": "Ouvre le chat sur un autre appareil ou attends que {name} l’ouvre.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis ein Gruppenmitglied den Chat öffnet.": "Ouvre le chat sur un autre appareil ou attends qu’un membre du groupe l’ouvre.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis jemand aus der Unterhaltung den Chat öffnet.": "Ouvre le chat sur un autre appareil ou attends qu’un membre de la conversation l’ouvre.",
+	"Öffne den Chat auf einem anderen Gerät.": "Ouvre le chat sur un autre appareil.",
+	"Öffne den Kanal auf einem anderen Gerät oder warte, bis ein anderes Mitglied den Kanal öffnet.": "Ouvre le canal sur un autre appareil ou attends qu’un autre membre l’ouvre.",
 	"Vorschlag übernehmen": "Accepter la suggestion",
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Il manque encore ton historique antérieur sur cet appareil. Si tu révoques l’autre appareil maintenant, il risque d’être perdu.",
 	"Chat anheften": "Épingler le chat",
@@ -875,7 +1023,6 @@ var fr_default = {
 	Anhängen: "Joindre",
 	Anheften: "Épingler",
 	"Anheftung lösen": "Désépingler",
-	"Ankündigungs-Kanal erstellen (nur du schreibst)": "Créer un canal d'annonces (personne d'autre que toi n'y écrit)",
 	"Ankündigungsgruppe: Mitglieder lesen und reagieren nur.": "Groupe d'annonces : les membres peuvent seulement lire et réagir.",
 	"Anmeldung fehlgeschlagen oder abgelaufen. Bitte melde dich neu an.": "La connexion a échoué ou a expiré. Reconnecte-toi.",
 	Annehmen: "Accepter",
@@ -903,7 +1050,6 @@ var fr_default = {
 	"Aus dem Archiv geholt": "Désarchivé",
 	"Aus dem Archiv holen": "Désarchiver",
 	Ausgehend: "Sortant",
-	"Ausschnitt übernehmen": "Appliquer le recadrage",
 	"Auswahl beenden": "Quitter la sélection",
 	Auswählen: "Sélectionner",
 	"Avatar-Upload fehlgeschlagen: {status}": "Échec de l'envoi de la photo de profil : {status}",
@@ -915,9 +1061,7 @@ var fr_default = {
 	Bearbeiten: "Modifier",
 	bearbeitet: "modifié",
 	Beenden: "Arrêter",
-	"Beginne einen Chat zu zweit": "Commence un chat à deux",
 	Beitreten: "Rejoindre",
-	"Beitritt angefragt: Ein Admin nimmt dich gleich in die Gruppe auf.": "Demande envoyée : un admin va t'ajouter au groupe.",
 	Benachrichtigungen: "Notifications",
 	"Benachrichtigungen aktivieren": "Activer les notifications",
 	"Benachrichtigungen aktiviert": "Notifications activées",
@@ -929,7 +1073,6 @@ var fr_default = {
 	Bestätigen: "Confirmer",
 	"Bestehendes Gerät: Geräte-Panel → „Neues Gerät koppeln\". Kein Passwort nötig.": "Appareil existant : panneau Appareils → « Associer un nouvel appareil ». Aucun mot de passe nécessaire.",
 	Betreiber: "Propriétaire",
-	"Bild bearbeiten": "Modifier l'image",
 	"Bild konnte nicht entschlüsselt werden": "Impossible de déchiffrer l'image",
 	"Die Datei ist zu gross für die App (höchstens {max} MB). Öffne den Chat im Browser, um sie herunterzuladen.": "Le fichier est trop volumineux pour l'app ({max} Mo au maximum). Ouvre le chat dans le navigateur pour le télécharger.",
 	"Bild konnte nicht verarbeitet werden": "Impossible de traiter l'image",
@@ -947,6 +1090,7 @@ var fr_default = {
 	"Chat wird geladen": "Chargement du chat",
 	"Chat-Anmeldung nicht verfügbar. Bitte im eigenen Tab öffnen.": "Connexion au chat indisponible. Ouvre-le dans un onglet séparé.",
 	"Chat-Optionen": "Options du chat",
+	"Thema-Optionen": "Options du sujet",
 	Chats: "Chats",
 	Code: "Code",
 	"Code anfordern": "Demander un code",
@@ -992,19 +1136,20 @@ var fr_default = {
 	"Dieser Browser unterstützt keine Push-Benachrichtigungen.": "Ce navigateur ne prend pas en charge les notifications push.",
 	"Dieser Zugang ist gesperrt. Wende dich an deine Administration.": "Cet accès est bloqué. Adresse-toi à ton administration.",
 	"dieses Gerät": "cet appareil",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät oder warte, bis jemand aus der Unterhaltung den Chat öffnet.": "Cet appareil est en cours d'activation pour le chat. Ouvre le chat sur un autre appareil ou attends qu'un membre de la conversation ouvre le chat.",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät oder warte, bis {name} den Chat öffnet.": "Cet appareil est en cours d'activation pour le chat. Ouvre le chat sur un autre appareil ou attends que {name} ouvre le chat.",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät.": "Cet appareil est en cours d'activation pour le chat. Ouvre le chat sur un autre appareil.",
 	"Dieses Profil ist bereits in einem anderen Tab aktiv. Schliesse den anderen Tab: Dieser übernimmt automatisch.": "Ce profil est déjà actif dans un autre onglet. Ferme l'autre onglet : celui-ci prendra le relais automatiquement.",
 	Dokument: "Document",
 	Du: "Toi",
 	"Du bist angemeldet als": "Connexion en tant que",
-	"Du bist der Gruppe beigetreten": "Tu as rejoint le groupe",
+	"Du bist über den Einladungslink beigetreten.": "Tu as rejoint le groupe via le lien d’invitation.",
+	"Du hast {members} zur Gruppe hinzugefügt.": "Tu as ajouté {members} au groupe.",
+	"{who} hat dich zur Gruppe hinzugefügt.": "{who} t’a ajouté au groupe.",
+	"{who} hat {members} zur Gruppe hinzugefügt.": "{who} a ajouté {members} au groupe.",
+	"{who} hat dich und {name} zur Gruppe hinzugefügt.": "{who} t’a ajouté au groupe, ainsi que {name}.",
+	"{who} hat dich, {names} und {last} zur Gruppe hinzugefügt.": "{who} t’a ajouté au groupe, ainsi que {names} et {last}.",
+	"{names} und {last}": "{names} et {last}",
 	"Du hast {name} blockiert.": "Tu as bloqué {name}.",
 	"Du hast die maximale Anzahl Geräte erreicht. Widerrufe ein altes Gerät, um dich anzumelden.": "Tu as atteint le nombre maximal d'appareils. Révoque un ancien appareil pour te connecter.",
 	"Du hast die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, um dich hier anzumelden.": "Tu as atteint le nombre maximal d'appareils. Révoque un appareil que tu n'utilises plus pour te connecter ici.",
-	"Du hast diese Gruppe verlassen. Der Verlauf bleibt auf diesem Gerät.": "Tu as quitté ce groupe. L'historique reste sur cet appareil.",
-	"Du hast einen Einladungs-Code erhalten": "Tu as reçu un code d'invitation",
 	"Du meldest dich mit deinem gewohnten ELIZA-Konto an.": "Tu te connectes avec ton compte ELIZA habituel.",
 	Dunkel: "Sombre",
 	"E-Mail hinterlegen": "Enregistrer une adresse e-mail",
@@ -1019,21 +1164,26 @@ var fr_default = {
 	"{who} hat Themen ausgeschaltet": "{who} a désactivé les sujets",
 	"Ein Mitglied": "Un membre",
 	"Ein widerrufenes Gerät wird sofort abgemeldet und erhält keine Nachrichten mehr.": "Un appareil révoqué est immédiatement déconnecté et ne reçoit plus de messages.",
-	"Eine Gruppe gründen": "Créer un groupe",
 	"Eine Stimme": "Un seul choix",
-	"Einer Person schreiben": "Écrire à une personne",
 	Eingehend: "Entrant",
 	"Eingehender Sprachanruf": "Appel vocal entrant",
 	"Eingehender Videoanruf": "Appel vidéo entrant",
 	"Einladung einlösen": "Utiliser une invitation",
 	"Einladung ungültig oder widerrufen: {error}": "Invitation non valide ou révoquée : {error}",
-	"Einladungs-Code einfügen …": "Colle le code d'invitation …",
 	Einladungslink: "Lien d'invitation",
 	"Einladungslink erstellen": "Créer un lien d'invitation",
 	Einmalansicht: "Vue unique",
 	"Einmalansicht gesendet": "Vue unique envoyée",
 	"Einmalansicht: verschwindet beim Empfänger nach dem Öffnen": "Vue unique : disparaît chez le destinataire après ouverture",
 	Einstellungen: "Paramètres",
+	Profil: "Profil",
+	"Verknüpfte Geräte": "Appareils connectés",
+	"Zurück zu den Einstellungen": "Retour aux paramètres",
+	Suchen: "Rechercher",
+	"Einstellungen durchsuchen": "Rechercher dans les paramètres",
+	"Wenn du Lesebestätigungen ausschaltest, siehst du keine blauen Häkchen mehr. Andere sehen dann auch nicht, ob du ihre Nachrichten gelesen hast.": "Si tu désactives les confirmations de lecture, tu ne verras plus de coches bleues. Les autres ne sauront pas non plus si tu as lu leurs messages.",
+	"Alle Geräte teilen sich ein verschlüsseltes Backup und denselben Recovery-Code. Beim Koppeln eines neuen Geräts wird dein Chatverlauf automatisch übertragen.": "Tous tes appareils partagent une sauvegarde chiffrée et le même code de récupération. Ton historique est transféré automatiquement lorsque tu associes un nouvel appareil.",
+	"Beim Abmelden werden deine lokalen Schlüssel und der entschlüsselte Chatverlauf auf diesem Gerät gelöscht.": "La déconnexion supprime tes clés locales et l’historique déchiffré de tes discussions sur cet appareil.",
 	"ELIZA Chat: Export „{title}\" vom {date}": "ELIZA Chat : export « {title} » du {date}",
 	"ELIZA Mobile": "ELIZA Mobile",
 	"ELIZA im Browser": "ELIZA dans le navigateur",
@@ -1052,7 +1202,6 @@ var fr_default = {
 	"Mikrofon gewechselt: {name}": "Micro changé : {name}",
 	"Mikrofon wählen": "Choisir le micro",
 	"noch nicht im Chat": "pas encore dans le chat",
-	"{name} hat den Chat noch nie geöffnet und sieht deine Nachrichten beim ersten Öffnen.": "{name} n'a encore jamais ouvert le chat et verra tes messages à la première ouverture.",
 	"ELIZA-Anmeldung fehlgeschlagen ({error}).": "Échec de la connexion ELIZA ({error}).",
 	"Emoji einfügen": "Insérer un emoji",
 	"Emoji suchen": "Rechercher un emoji",
@@ -1084,7 +1233,6 @@ var fr_default = {
 	"Fotos & Videos": "Photos et vidéos",
 	"Frage stellen …": "Pose une question …",
 	"Freigabe beenden": "Arrêter le partage",
-	"Füge hier den Einladungs-Code ein, den du erhalten hast.": "Colle ici le code d'invitation que tu as reçu.",
 	"Funktioniert nur mit bestätigter E-Mail-Adresse. Das neue Passwort gibt Kontozugriff; die Chat-Historie kommt aus dem Backup (Recovery-Code).": "Fonctionne uniquement avec une adresse e-mail confirmée. Le nouveau mot de passe donne accès au compte ; l'historique du chat provient de la sauvegarde (code de récupération).",
 	"Für alle löschen": "Supprimer pour tout le monde",
 	"Für alle löschen (nur eigene)": "Supprimer pour tout le monde (tes messages uniquement)",
@@ -1112,7 +1260,7 @@ var fr_default = {
 	"Gruppenbild ändern": "Changer la photo du groupe",
 	Gruppeninfo: "Infos du groupe",
 	"Handle (z. B. alice)": "Identifiant (p. ex. alice)",
-	"Handles der neuen Mitglieder (kommagetrennt):": "Identifiants des nouveaux membres (séparés par des virgules) :",
+	Hinzufügen: "Ajouter",
 	Hell: "Clair",
 	Herunterladen: "Télécharger",
 	Heute: "Aujourd'hui",
@@ -1120,6 +1268,7 @@ var fr_default = {
 	"Höchstens 63 Zeichen.": "63 caractères maximum.",
 	"Holt das Profil sofort in diesen Tab und stoppt den anderen.": "Transfère immédiatement le profil dans cet onglet et arrête l'autre.",
 	"im Nachrichtenmenü.": "dans le menu du message.",
+	"Diese Beschriftung lässt sich nicht bearbeiten.": "Cette légende ne peut pas être modifiée.",
 	"Nachrichten lassen sich nur 24 Stunden lang bearbeiten.": "Les messages ne peuvent être modifiés que pendant 24 heures.",
 	"Ändern und neu senden": "Modifier et renvoyer",
 	"Diese Nachricht für alle löschen?": "Supprimer ce message pour tous ?",
@@ -1161,7 +1310,6 @@ var fr_default = {
 	Leeren: "Vider",
 	"Leerer Status": "Statut vide",
 	Lesebestätigungen: "Confirmations de lecture",
-	"Link anzeigen/erstellen …": "Afficher/créer le lien …",
 	"Live-Standort": "Position en direct",
 	"Live-Standort (15 min)": "Position en direct (15 min)",
 	"Live-Standort beenden": "Arrêter la position en direct",
@@ -1184,6 +1332,8 @@ var fr_default = {
 	Mitglieder: "Membres",
 	"Mitglieder hinzufügen": "Ajouter des membres",
 	Nachricht: "Message",
+	"Nachricht bearbeiten": "Modifier le message",
+	"Die Nachricht wurde inzwischen geändert oder gelöscht.": "Le message a été modifié ou supprimé entre-temps.",
 	"Nachricht bearbeiten:": "Modifier le message :",
 	"Nachricht gelöscht": "Message supprimé",
 	"Nachricht weitergeleitet": "Message transféré",
@@ -1192,7 +1342,6 @@ var fr_default = {
 	"Nachrichten sind Ende-zu-Ende-verschlüsselt. Tippe, um mehr zu erfahren.": "Les messages sont chiffrés de bout en bout. Appuie pour en savoir plus.",
 	"Nächster Status": "Statut suivant",
 	"Name der Gruppe (für alle Mitglieder, verschlüsselt):": "Nom du groupe (pour tous les membres, chiffré) :",
-	"Name eingeben …": "Saisis un nom …",
 	"Neu laden": "Recharger",
 	"Neue Handles werden automatisch registriert.": "Les nouveaux identifiants sont enregistrés automatiquement.",
 	"Neue Nachricht": "Nouveau message",
@@ -1208,7 +1357,6 @@ var fr_default = {
 	"Nicht mehr angeheftet": "Désépinglé",
 	"Nicht mehr anheften": "Désépingler",
 	"Nichts gefunden. Andere Suchbegriffe probieren.": "Aucun résultat. Essaie d'autres termes de recherche.",
-	"Niemanden gefunden. Prüfe die Schreibweise.": "Aucune personne trouvée. Vérifie l'orthographe.",
 	"Noch keine Nachrichten": "Aucun message pour l'instant",
 	"Noch keine Stimmen": "Aucun vote pour l'instant",
 	"Noch keine Unterhaltungen. Starte unten rechts mit + eine, oder warte, bis dich jemand anschreibt.": "Aucune conversation pour l'instant. Commence-en une avec + en bas à droite, ou attends que quelqu'un t'écrive.",
@@ -1218,9 +1366,7 @@ var fr_default = {
 	"Noch von niemandem gesehen.": "Vu par personne pour l'instant.",
 	"Nochmal prüfen": "Vérifier à nouveau",
 	"Nochmal versuchen": "Réessayer",
-	"Nur Admins können in dieser Gruppe schreiben.": "Seuls les admins peuvent écrire dans ce groupe.",
 	"Nur Admins senden": "Envoi réservé aux admins",
-	"Nur der Kanal-Betreiber kann hier senden.": "Seul le propriétaire du canal peut envoyer des messages ici.",
 	"Nur Kleinbuchstaben, Ziffern und . _ - erlaubt, Beginn mit Buchstabe oder Ziffer.": "Seuls les minuscules, les chiffres et . _ - sont autorisés ; commence par une lettre ou un chiffre.",
 	Objekte: "Objets",
 	oder: "ou",
@@ -1245,7 +1391,6 @@ var fr_default = {
 	Rückkamera: "Caméra arrière",
 	Schliessen: "Fermer",
 	"Schliessen (tilgt das Medium)": "Fermer (efface le média)",
-	"Schreibe mit mehreren Personen gemeinsam": "Écris à plusieurs personnes à la fois",
 	"Selbstlöschende Nachrichten": "Messages éphémères",
 	"Selbstlöschende Nachrichten aktiviert": "Messages éphémères activés",
 	"Selbstlöschende Nachrichten deaktiviert": "Messages éphémères désactivés",
@@ -1277,13 +1422,12 @@ var fr_default = {
 	"Stummschaltung aufgehoben": "Son réactivé",
 	"Stummschaltung aufheben": "Réactiver le son",
 	"Suche den aktiven Tab …": "Recherche de l'onglet actif …",
-	"Suche Personen und tippe sie an, um sie hinzuzufügen.": "Recherche des personnes et appuie dessus pour les ajouter.",
+	"Suche fehlgeschlagen. Bitte versuche es erneut.": "La recherche a échoué. Réessaie.",
 	"Suche schliessen": "Fermer la recherche",
 	Suchergebnisse: "Résultats de recherche",
 	Symbole: "Symboles",
 	System: "Système",
 	"Tiere & Natur": "Animaux & nature",
-	"Tippe den Namen ein und wähle die Person aus.": "Saisis le nom et choisis la personne.",
 	"Tippe, um zu posten. 24 Stunden sichtbar.": "Appuie pour publier. Visible pendant 24 heures.",
 	"Tippen zum Entfernen": "Appuie pour retirer",
 	tippt: "écrit",
@@ -1316,7 +1460,6 @@ var fr_default = {
 	"Verpasster Anruf": "Appel manqué",
 	Verschlüsselung: "Chiffrement",
 	"verschwindet nach dem Schliessen": "disparaît après fermeture",
-	Verwerfen: "Abandonner",
 	Video: "Vidéo",
 	"Video ansehen": "Voir la vidéo",
 	"Video aufnehmen": "Enregistrer une vidéo",
@@ -1332,7 +1475,6 @@ var fr_default = {
 	"Wähle eine Option.": "Choisis une option.",
 	"Wähle links eine Unterhaltung, oder starte eine neue.": "Choisis une conversation à gauche, ou commence-en une nouvelle.",
 	"Was gibt's Neues?": "Quoi de neuf ?",
-	"Was möchtest du tun?": "Que veux-tu faire ?",
 	Weiter: "Suivant",
 	"Weiter als {name}": "Continuer en tant que {name}",
 	"Weiter anmelden": "Continuer la connexion",
@@ -1367,7 +1509,6 @@ var fr_default = {
 	"Gruppe verlassen und gelöscht": "Groupe quitté et supprimé",
 	"Gruppe verlassen und löschen": "Quitter et supprimer le groupe",
 	"Gruppe verlassen und löschen? Die Nachrichten verschwinden auf deinen Geräten, die anderen behalten ihren Verlauf.": "Quitter et supprimer le groupe ? Les messages disparaissent de tes appareils, les autres conservent leur historique.",
-	"{name} nutzt den Chat nicht mehr. Du kannst den Chat löschen.": "{name} n'utilise plus le chat. Tu peux supprimer cette discussion.",
 	Melden: "Signaler",
 	"Nachricht melden": "Signaler le message",
 	"Die Meldung geht an die zuständige Stelle deiner Organisation. Mitgeschickt werden Absender, Zeitpunkt und der Text dieser Nachricht, Anhänge nicht.": "Le signalement est envoyé au service compétent de ton organisation. Il contient l'expéditeur, l'heure et le texte de ce message, sans les pièces jointes.",
@@ -1441,21 +1582,21 @@ var fr_default = {
 	"{name} wirklich aus dem Kanal entfernen?": "Retirer vraiment {name} du canal ?",
 	"Art des Bots": "Type de bot",
 	Bot: "Bot",
-	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Supprimer vraiment le bot « {name} » ? Son appareil couplé sera déconnecté et il ne publiera plus dans les canaux.",
-	"Danach im Chat einen Kanal öffnen und den Bot in der Kanalinfo hinzufügen.": "Ouvre ensuite un canal dans le chat et ajoute le bot dans les infos du canal.",
+	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen und Gruppen schreibt er danach nicht mehr.": "Supprimer vraiment le bot « {name} » ? Son appareil couplé sera déconnecté et il ne publiera plus dans les canaux ni dans les groupes.",
+	"Öffne danach die Kanal- oder Gruppeninfo im Chat und füge den Bot hinzu.": "Ouvre ensuite les infos du canal ou du groupe dans le chat et ajoute le bot.",
 	"Das gekoppelte Hermes-Gerät wird getrennt.": "L'appareil Hermes couplé sera déconnecté.",
 	"Der Code ist einmal verwendbar und gültig bis {time}.": "Le code est à usage unique et valable jusqu'à {time}.",
 	"Dienst-Bot": "Bot de service",
-	"Dienst-Bot (schreibt nur in Kanäle)": "Bot de service (publie seulement dans des canaux)",
+	"Dienst-Bot (Kanäle und Gruppen)": "Bot de service (canaux et groupes)",
 	"Dienst-Bot {name} hinzufügen": "Ajouter le bot de service {name}",
 	"Ein Dienst-Bot ist Mitglied. Was du hier schreibst, kann auch der Server lesen, auf dem er läuft.": "Un bot de service est membre. Le serveur sur lequel il tourne peut aussi lire ce que tu écris ici.",
-	"Feste ID des Kanals für Nachrichten aus Skripten. Sie ändert sich beim Umbenennen nicht.": "ID permanent du canal pour les messages envoyés par des scripts. Il ne change pas quand on renomme le canal.",
+	"Die ID für Nachrichten aus Skripten bleibt beim Umbenennen gleich.": "L’identifiant des messages de scripts reste le même après un changement de nom.",
 	"ID für Skripte kopieren": "Copier l'ID pour les scripts",
 	"In ELIZA bei den Chat-Einstellungen eingeben. ELIZA koppelt damit den Dienst-Bot.": "Saisis-le dans ELIZA, dans les réglages du chat. ELIZA couple ainsi le bot de service.",
 	"Kopplungscode: {code}": "Code d'association : {code}",
 	"Persönlicher Bot": "Bot personnel",
 	"Persönlicher Bot (z.B. Hermes)": "Bot personnel (p. ex. Hermes)",
-	"Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Son appareil couplé sera déconnecté et il ne publiera plus dans les canaux.",
+	"Sein gekoppeltes Gerät wird getrennt, in Kanälen und Gruppen schreibt er danach nicht mehr.": "Son appareil couplé sera déconnecté et il ne publiera plus dans les canaux ni dans les groupes.",
 	"Emoji auswählen": "Choisir un emoji",
 	"Symbol entfernen": "Supprimer l'icône",
 	"{who} hat den Kanal in „{title}\" umbenannt": "{who} a renommé le canal en « {title} »",
@@ -1472,7 +1613,15 @@ var fr_default = {
 	"Das Gerät ist gekoppelt, aber noch nicht bestätigt, weil der Server den Schlüssel nicht mitgeschickt hat. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "L'appareil est associé, mais pas encore confirmé, car le serveur n'a pas transmis la clé. Déconnecte-toi, puis reconnecte-toi avec ELIZA sur cet appareil pour le confirmer.",
 	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "Cet appareil n'est pas confirmé et n'est pas ajouté aux nouveaux chats. Déconnecte-toi, puis reconnecte-toi avec ELIZA sur cet appareil pour le confirmer.",
 	"Hast du den Bot {name} gerade selbst neu gekoppelt, ist das erwartet.": "Si tu viens de recoupler toi-même le bot {name}, c’est normal.",
-	"Ein Gerät von {name} ist nicht bestätigt.": "Un appareil de {name} n’est pas confirmé.",
+	Sicherheitsnummer: "Numéro de sécurité",
+	"Vergleicht diese Nummer persönlich oder telefonisch. Sie sollte bei allen Gruppenmitgliedern gleich sein.": "Comparez ce numéro en personne ou par téléphone. Il devrait être identique pour tous les membres du groupe.",
+	"Der Gerätestatus ist zurzeit nicht verfügbar.": "L’état des appareils est momentanément indisponible.",
+	"In dieser Gruppe ist noch kein weiteres Gerät aktiv.": "Aucun autre appareil n’est encore actif dans ce groupe.",
+	"ELIZA hat alle anderen Geräte in dieser Gruppe bestätigt.": "ELIZA a vérifié tous les autres appareils de ce groupe.",
+	"ELIZA konnte ein Gerät von {name} nicht bestätigen.": "ELIZA n’a pas pu vérifier un appareil de {name}.",
+	"ELIZA konnte Geräte von {people} nicht bestätigen.": "ELIZA n’a pas pu vérifier des appareils de {people}.",
+	"Frag {name} persönlich oder telefonisch, ob das Gerät dazugehört. Eine ältere App kann der Grund sein. Es könnte aber auch jemand Fremdes mitlesen.": "Demande à {name} en personne ou par téléphone si cet appareil lui appartient. Cela peut venir d’une ancienne version de l’application. Une autre personne pourrait aussi lire tes messages.",
+	"Frag {people} persönlich oder telefonisch, ob sie die Geräte kennen. Eine ältere App kann der Grund sein. Es könnte aber auch jemand Fremdes mitlesen.": "Demande à {people} en personne ou par téléphone si ces appareils leur appartiennent. Cela peut venir d’une ancienne version de l’application. Une autre personne pourrait aussi lire tes messages.",
 	"Ein Gerät deines Kontos ist nicht bestätigt.": "Un appareil de ton compte n’est pas confirmé.",
 	"Ein unbekanntes Gerät ist in diesem Chat.": "Un appareil inconnu se trouve dans ce chat.",
 	"Die Sicherheitsnummer von {name} hat sich geändert.": "Le numéro de sécurité de {name} a changé.",
@@ -1483,7 +1632,6 @@ var fr_default = {
 	"{name} hat eine neue Sicherheitsnummer. Das passiert, wenn {name} das ELIZA-Konto neu eingerichtet hat oder wenn jemand mitlesen will. Vergleicht die Sicherheitsnummer auf einem anderen Weg, etwa persönlich oder am Telefon.": "{name} a un nouveau numéro de sécurité. Cela arrive lorsque {name} a reconfiguré son compte ELIZA, ou si quelqu’un tente de lire les messages. Comparez le numéro de sécurité par un autre moyen, par exemple en personne ou par téléphone.",
 	"In diesem Chat ist ein Gerät deines Kontos, das nicht mit deinem ELIZA-Konto bestätigt ist. Meist ist es ein Gerät, das du vor dem Update angemeldet hast: Melde dich dort ab und mit ELIZA wieder an. Kennst du das Gerät nicht, widerrufe es in den Einstellungen und wende dich an deine ELIZA-Administration.": "Ce chat contient un appareil de ton compte qui n’est pas confirmé avec ton compte ELIZA. Le plus souvent, c’est un appareil connecté avant la mise à jour : déconnecte-toi sur cet appareil et reconnecte-toi avec ELIZA. Si tu ne connais pas cet appareil, révoque-le dans les paramètres et contacte ton administration ELIZA.",
 	"In diesem Chat ist ein Gerät, das sich keiner Person im Chat zuordnen lässt. Wer es eingerichtet hat, kann mitlesen. Schreib hier nichts Vertrauliches und wende dich an deine ELIZA-Administration.": "Ce chat contient un appareil qui ne peut être attribué à aucune personne du chat. La personne qui l’a configuré peut lire les messages. N’écris rien de confidentiel ici et contacte ton administration ELIZA.",
-	"In diesem Chat ist ein Gerät von {name}, das nicht mit dem ELIZA-Konto bestätigt ist. Meist ist es ein älteres Gerät oder eine alte App-Version. Es kann aber auch ein fremdes Gerät sein, das mitlesen will. Frag {name} auf einem anderen Weg, etwa persönlich oder am Telefon, ob das Gerät dazugehört.": "Ce chat contient un appareil de {name} qui n’est pas confirmé avec le compte ELIZA. Le plus souvent, c’est un ancien appareil ou une ancienne version de l’app. Mais cela peut aussi être un appareil étranger qui tente de lire les messages. Demande à {name} par un autre moyen, par exemple en personne ou par téléphone, si l’appareil lui appartient.",
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Aktualisiere den Bot und wähle in den Einstellungen unter Bots «Neu koppeln». Der Chat und sein Verlauf bleiben.": "Le bot {name} est couplé sans clé propre, le plus souvent avec une ancienne version. Mets le bot à jour et choisis « Recoupler » sous Bots dans les paramètres. Le chat et son historique restent.",
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "Le bot {name} est couplé sans clé propre, le plus souvent avec une ancienne version. La personne qui l’a configuré doit le mettre à jour et le recoupler.",
 	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "La liste des membres de ce chat est restée indisponible pendant 24 heures. Il n’est donc pas possible de vérifier si les nouveaux appareils sont confirmés. Demande aux autres par un autre moyen s’ils ont de nouveaux appareils.",
@@ -1505,9 +1653,110 @@ var fr_default = {
 	"Diese Version von ELIZA Chat ist veraltet. Bitte lade die Seite neu.": "Cette version d’ELIZA Chat est obsolète. Recharge la page.",
 	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Aktualisiere die App auf diesem Gerät.": "Ta sauvegarde provient d’une version plus récente d’ELIZA Chat. Mets l’app à jour sur cet appareil.",
 	"Diese Nachricht braucht eine neuere Version von ELIZA Chat.": "Ce message nécessite une version plus récente d’ELIZA Chat.",
-	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Ta sauvegarde provient d’une version plus récente d’ELIZA Chat. Recharge la page."
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Ta sauvegarde provient d’une version plus récente d’ELIZA Chat. Recharge la page.",
+	"Im Chat teilen": "Partager dans le chat",
+	"Person oder Gruppe suchen": "Chercher une personne ou un groupe",
+	Einzelchat: "Chat individuel",
+	"Suche läuft …": "Recherche en cours…",
+	"Keine Treffer": "Aucun résultat",
+	"Suche fehlgeschlagen.": "La recherche a échoué.",
+	"Alle im Chat sehen deine Nachricht. Nur Personen mit Leserecht können den Inhalt öffnen.": "Tout le monde dans le chat voit ton message. Seules les personnes ayant le droit de lecture peuvent ouvrir le contenu.",
+	"Nachricht (optional)": "Message (facultatif)",
+	"Senden fehlgeschlagen.": "Échec de l’envoi.",
+	"{count} senden": "Envoyer {count}",
+	"{index} von {count}": "{index} sur {count}",
+	"Auswahl entfernen": "Retirer le fichier sélectionné",
+	"Bildunterschrift hinzufügen": "Ajouter une légende",
+	"Bildunterschrift konnte nicht geladen werden.": "Impossible de charger la légende.",
+	Drehen: "Faire pivoter",
+	"Fotos und Videos hinzufügen": "Ajouter des photos et des vidéos",
+	"Fotos und Videos senden": "Envoyer des photos et des vidéos",
+	"Keine Vorschau für {name}": "Aperçu indisponible pour {name}",
+	"Nächste Datei": "Fichier suivant",
+	"Text zum Foto": "Légende de la photo",
+	"Text zum Video": "Légende de la vidéo",
+	"Vorherige Datei": "Fichier précédent",
+	"Wähle nur Fotos und Videos zusammen aus.": "Seules les photos et les vidéos peuvent être sélectionnées ensemble.",
+	Wiederholen: "Rétablir",
+	"Zeichne mit dem Finger oder der Maus ins Foto.": "Dessine sur la photo avec ton doigt ou ta souris.",
+	"Zeichne mit dem Finger ins Foto.": "Dessine sur la photo avec ton doigt.",
+	"Zieh einen Rahmen um den gewünschten Ausschnitt.": "Trace un cadre autour de la zone à conserver.",
+	"Anhang gesendet. Der lokale Verlauf konnte nicht gespeichert werden.": "Pièce jointe envoyée. Impossible d’enregistrer l’historique local.",
+	"Nach vorne verschieben": "Déplacer vers le début",
+	"Nach hinten verschieben": "Déplacer vers la fin",
+	"Der Einladungslink wurde inzwischen geändert. Prüfe den aktuellen Stand.": "Le lien d’invitation a été modifié entre-temps. Vérifie le lien actuel.",
+	"Der bisherige Link wird sofort ungültig.": "L’ancien lien cessera immédiatement de fonctionner.",
+	"Einladung eingelöst.": "Invitation acceptée.",
+	Einladungscode: "Code d’invitation",
+	"Einladungslink anzeigen": "Afficher le lien d’invitation",
+	"Einladungslink konnte nicht geändert werden.": "Impossible de modifier le lien d’invitation.",
+	"Einladungslink konnte nicht geladen werden.": "Impossible de charger le lien d’invitation.",
+	"Erneut versuchen": "Réessayer",
+	"Füge den Code oder den vollständigen Einladungslink ein.": "Colle le code ou le lien d’invitation complet.",
+	"Füge einen Einladungscode ein.": "Colle un code d’invitation.",
+	Gruppenname: "Nom du groupe",
+	Kanalname: "Nom du canal",
+	"Keine weiteren Kontakte.": "Aucun autre contact.",
+	"Kontakte suchen": "Rechercher des contacts",
+	"Kopieren fehlgeschlagen.": "Échec de la copie.",
+	Kopiert: "Copié",
+	"Link erneuern": "Renouveler le lien",
+	"Link widerrufen": "Révoquer le lien",
+	"Mit Link einladen": "Inviter par lien",
+	"Name nicht gespeichert. Versuche es erneut.": "Nom non enregistré. Réessaie.",
+	"Neuer Kanal": "Nouveau canal",
+	"Nur du kannst im Kanal schreiben.": "Toi seul peux publier dans ce canal.",
+	"Weitere Kontakte laden": "Charger plus de contacts",
+	"Der Server des Dienst-Bots kann alle neuen Nachrichten dieser Gruppe lesen.": "Le serveur du bot de service peut lire tous les nouveaux messages de ce groupe."
 };
 var it_default = {
+	"{count} Unteragent": "{count} sottoagente",
+	"{count} Unteragenten": "{count} sottoagenti",
+	"In Arbeit": "In corso",
+	Abgeschlossen: "Completato",
+	Fehlgeschlagen: "Non riuscito",
+	"Unteragent {number}": "Sottoagente {number}",
+	"Der andere Tab sendet noch. Warte, bis der Versand abgeschlossen ist.": "È in corso un invio nell’altra scheda. Attendi il completamento dell’invio.",
+	"Im anderen Tab gibt es einen Entwurf. Sende oder verwirf ihn dort, um den Chat zu übernehmen.": "C’è una bozza nell’altra scheda. Inviala o eliminala in quella scheda per riprendere la chat.",
+	"Der Chat ist in einem anderen Tab geöffnet.": "La chat è aperta in un’altra scheda.",
+	"Im anderen Tab läuft ein Anruf. Du kannst den Chat danach übernehmen.": "È in corso una chiamata nell’altra scheda. Potrai riprendere la chat al termine della chiamata.",
+	"Schliesse den anderen Chat-Tab, um hier fortzufahren.": "Chiudi l’altra scheda della chat per continuare qui.",
+	Alle: "Tutte",
+	Chatfilter: "Filtri delle chat",
+	"Chats und Nachrichten suchen": "Cerca chat e messaggi",
+	Gruppen: "Gruppi",
+	Hauptnavigation: "Navigazione principale",
+	Kanäle: "Canali",
+	"Keine Chats für diesen Filter.": "Nessuna chat corrisponde a questo filtro.",
+	Markierte: "Con stella",
+	Nachrichten: "Messaggi",
+	"Neue Gruppe": "Nuovo gruppo",
+	"Starte mit dem Plus oben einen neuen Chat.": "Premi il pulsante più in alto per iniziare una chat.",
+	"Weitere Chataktionen": "Altre azioni della chat",
+	Mehr: "Altro",
+	Ungelesen: "Non letto",
+	Gelesen: "Letto",
+	Lösen: "Rimuovi",
+	Zurückholen: "Ripristina",
+	"8 Stunden": "8 ore",
+	"1 Woche": "1 settimana",
+	Immer: "Sempre",
+	"Du kannst höchstens drei Chats anheften.": "Puoi fissare al massimo tre chat.",
+	"{name} nutzt den Chat nicht mehr": "{name} non usa più la chat",
+	"{name} sieht deine Nachrichten beim ersten Öffnen des Chats.": "{name} vedrà i tuoi messaggi alla prima apertura della chat.",
+	"Der Verlauf bleibt auf diesem Gerät.": "La cronologia resta su questo dispositivo.",
+	"Du hast die Gruppe verlassen": "Hai lasciato il gruppo",
+	"Du kannst den Chat im Menü löschen.": "Puoi eliminare la chat dal menu.",
+	"Du kannst schon schreiben": "Puoi già scrivere",
+	"Gerät noch nicht freigeschaltet": "Dispositivo non ancora abilitato",
+	"Halte den Chat in der Chatliste gedrückt und wähle «Chat löschen».": "Tieni premuta la chat nell’elenco delle chat e scegli «Elimina chat».",
+	"Nur Admins können hier schreiben.": "Solo gli amministratori possono scrivere qui.",
+	"Nur der Kanalbetreiber kann hier schreiben.": "Solo il proprietario del canale può scrivere qui.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis {name} den Chat öffnet.": "Apri la chat su un altro dispositivo o aspetta che {name} la apra.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis ein Gruppenmitglied den Chat öffnet.": "Apri la chat su un altro dispositivo o aspetta che un membro del gruppo la apra.",
+	"Öffne den Chat auf einem anderen Gerät oder warte, bis jemand aus der Unterhaltung den Chat öffnet.": "Apri la chat su un altro dispositivo o aspetta che qualcuno nella conversazione la apra.",
+	"Öffne den Chat auf einem anderen Gerät.": "Apri la chat su un altro dispositivo.",
+	"Öffne den Kanal auf einem anderen Gerät oder warte, bis ein anderes Mitglied den Kanal öffnet.": "Apri il canale su un altro dispositivo o aspetta che un altro membro lo apra.",
 	"Vorschlag übernehmen": "Accetta il suggerimento",
 	"Auf diesem Gerät fehlt noch dein früherer Verlauf. Widerrufst du das andere Gerät jetzt, kann er verloren gehen.": "Su questo dispositivo manca ancora la tua cronologia precedente. Se revochi ora l’altro dispositivo, potrebbe andare persa.",
 	"Chat anheften": "Fissa la chat",
@@ -1605,7 +1854,6 @@ var it_default = {
 	Anhängen: "Allega",
 	Anheften: "Fissa",
 	"Anheftung lösen": "Rimuovi fissaggio",
-	"Ankündigungs-Kanal erstellen (nur du schreibst)": "Crea un canale di annunci (scrivi solo tu)",
 	"Ankündigungsgruppe: Mitglieder lesen und reagieren nur.": "Gruppo di annunci: i membri possono solo leggere e reagire.",
 	"Anmeldung fehlgeschlagen oder abgelaufen. Bitte melde dich neu an.": "Accesso non riuscito o scaduto. Accedi di nuovo.",
 	Annehmen: "Accetta",
@@ -1633,7 +1881,6 @@ var it_default = {
 	"Aus dem Archiv geholt": "Chat estratta dall'archivio",
 	"Aus dem Archiv holen": "Estrai dall'archivio",
 	Ausgehend: "In uscita",
-	"Ausschnitt übernehmen": "Applica ritaglio",
 	"Auswahl beenden": "Termina selezione",
 	Auswählen: "Seleziona",
 	"Avatar-Upload fehlgeschlagen: {status}": "Caricamento dell'immagine del profilo non riuscito: {status}",
@@ -1645,9 +1892,7 @@ var it_default = {
 	Bearbeiten: "Modifica",
 	bearbeitet: "modificato",
 	Beenden: "Termina",
-	"Beginne einen Chat zu zweit": "Inizia una chat a due",
 	Beitreten: "Unisciti",
-	"Beitritt angefragt: Ein Admin nimmt dich gleich in die Gruppe auf.": "Richiesta di adesione inviata: un admin ti aggiungerà a breve al gruppo.",
 	Benachrichtigungen: "Notifiche",
 	"Benachrichtigungen aktivieren": "Attiva le notifiche",
 	"Benachrichtigungen aktiviert": "Notifiche attivate",
@@ -1659,7 +1904,6 @@ var it_default = {
 	Bestätigen: "Conferma",
 	"Bestehendes Gerät: Geräte-Panel → „Neues Gerät koppeln\". Kein Passwort nötig.": "Dispositivo esistente: pannello Dispositivi → «Collega nuovo dispositivo». Nessuna password necessaria.",
 	Betreiber: "Gestore",
-	"Bild bearbeiten": "Modifica immagine",
 	"Bild konnte nicht entschlüsselt werden": "Impossibile decifrare l'immagine",
 	"Die Datei ist zu gross für die App (höchstens {max} MB). Öffne den Chat im Browser, um sie herunterzuladen.": "Il file è troppo grande per l'app (al massimo {max} MB). Apri la chat nel browser per scaricarlo.",
 	"Bild konnte nicht verarbeitet werden": "Impossibile elaborare l'immagine",
@@ -1677,6 +1921,7 @@ var it_default = {
 	"Chat wird geladen": "Caricamento della chat",
 	"Chat-Anmeldung nicht verfügbar. Bitte im eigenen Tab öffnen.": "Accesso alla chat non disponibile. Aprila in una scheda separata.",
 	"Chat-Optionen": "Opzioni chat",
+	"Thema-Optionen": "Opzioni dell’argomento",
 	Chats: "Chat",
 	Code: "Codice",
 	"Code anfordern": "Richiedi codice",
@@ -1722,19 +1967,20 @@ var it_default = {
 	"Dieser Browser unterstützt keine Push-Benachrichtigungen.": "Questo browser non supporta le notifiche push.",
 	"Dieser Zugang ist gesperrt. Wende dich an deine Administration.": "Questo accesso è bloccato. Rivolgiti alla tua amministrazione.",
 	"dieses Gerät": "questo dispositivo",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät oder warte, bis jemand aus der Unterhaltung den Chat öffnet.": "Questo dispositivo è in fase di abilitazione per la chat. Apri la chat su un altro dispositivo o attendi che qualcuno della conversazione apra la chat.",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät oder warte, bis {name} den Chat öffnet.": "Questo dispositivo è in fase di abilitazione per la chat. Apri la chat su un altro dispositivo o attendi che {name} apra la chat.",
-	"Dieses Gerät wird für den Chat freigeschaltet. Öffne den Chat auf einem anderen Gerät.": "Questo dispositivo è in fase di abilitazione per la chat. Apri la chat su un altro dispositivo.",
 	"Dieses Profil ist bereits in einem anderen Tab aktiv. Schliesse den anderen Tab: Dieser übernimmt automatisch.": "Questo profilo è già attivo in un'altra scheda. Chiudi l'altra scheda: questa subentra automaticamente.",
 	Dokument: "Documento",
 	Du: "Tu",
 	"Du bist angemeldet als": "Hai effettuato l'accesso come",
-	"Du bist der Gruppe beigetreten": "Hai aderito al gruppo",
+	"Du bist über den Einladungslink beigetreten.": "Hai aderito al gruppo tramite il link di invito.",
+	"Du hast {members} zur Gruppe hinzugefügt.": "Hai aggiunto {members} al gruppo.",
+	"{who} hat dich zur Gruppe hinzugefügt.": "{who} ti ha aggiunto al gruppo.",
+	"{who} hat {members} zur Gruppe hinzugefügt.": "{who} ha aggiunto {members} al gruppo.",
+	"{who} hat dich und {name} zur Gruppe hinzugefügt.": "{who} ha aggiunto te e {name} al gruppo.",
+	"{who} hat dich, {names} und {last} zur Gruppe hinzugefügt.": "{who} ha aggiunto te, {names} e {last} al gruppo.",
+	"{names} und {last}": "{names} e {last}",
 	"Du hast {name} blockiert.": "Hai bloccato {name}.",
 	"Du hast die maximale Anzahl Geräte erreicht. Widerrufe ein altes Gerät, um dich anzumelden.": "Hai raggiunto il numero massimo di dispositivi. Revoca un dispositivo vecchio per accedere.",
 	"Du hast die maximale Anzahl Geräte erreicht. Widerrufe ein Gerät, das du nicht mehr nutzt, um dich hier anzumelden.": "Hai raggiunto il numero massimo di dispositivi. Revoca un dispositivo che non usi più per accedere qui.",
-	"Du hast diese Gruppe verlassen. Der Verlauf bleibt auf diesem Gerät.": "Hai lasciato questo gruppo. La cronologia resta su questo dispositivo.",
-	"Du hast einen Einladungs-Code erhalten": "Hai ricevuto un codice d'invito",
 	"Du meldest dich mit deinem gewohnten ELIZA-Konto an.": "Accedi con il tuo solito account ELIZA.",
 	Dunkel: "Scuro",
 	"E-Mail hinterlegen": "Aggiungi e-mail",
@@ -1749,21 +1995,26 @@ var it_default = {
 	"{who} hat Themen ausgeschaltet": "{who} ha disattivato gli argomenti",
 	"Ein Mitglied": "Un membro",
 	"Ein widerrufenes Gerät wird sofort abgemeldet und erhält keine Nachrichten mehr.": "Un dispositivo revocato viene disconnesso subito e non riceve più messaggi.",
-	"Eine Gruppe gründen": "Crea un gruppo",
 	"Eine Stimme": "Scelta singola",
-	"Einer Person schreiben": "Scrivi a una persona",
 	Eingehend: "In arrivo",
 	"Eingehender Sprachanruf": "Chiamata vocale in arrivo",
 	"Eingehender Videoanruf": "Videochiamata in arrivo",
 	"Einladung einlösen": "Usa un invito",
 	"Einladung ungültig oder widerrufen: {error}": "Invito non valido o revocato: {error}",
-	"Einladungs-Code einfügen …": "Incolla il codice d'invito …",
 	Einladungslink: "Link d'invito",
 	"Einladungslink erstellen": "Crea link d'invito",
 	Einmalansicht: "Visualizzazione singola",
 	"Einmalansicht gesendet": "Visualizzazione singola inviata",
 	"Einmalansicht: verschwindet beim Empfänger nach dem Öffnen": "Visualizzazione singola: scompare per il destinatario dopo l'apertura",
 	Einstellungen: "Impostazioni",
+	Profil: "Profilo",
+	"Verknüpfte Geräte": "Dispositivi collegati",
+	"Zurück zu den Einstellungen": "Torna alle impostazioni",
+	Suchen: "Cerca",
+	"Einstellungen durchsuchen": "Cerca nelle impostazioni",
+	"Wenn du Lesebestätigungen ausschaltest, siehst du keine blauen Häkchen mehr. Andere sehen dann auch nicht, ob du ihre Nachrichten gelesen hast.": "Se disattivi le conferme di lettura, non vedrai più le spunte blu. Nemmeno gli altri sapranno se hai letto i loro messaggi.",
+	"Alle Geräte teilen sich ein verschlüsseltes Backup und denselben Recovery-Code. Beim Koppeln eines neuen Geräts wird dein Chatverlauf automatisch übertragen.": "Tutti i tuoi dispositivi condividono un unico backup cifrato e lo stesso codice di recupero. Quando colleghi un nuovo dispositivo, la cronologia delle chat viene trasferita automaticamente.",
+	"Beim Abmelden werden deine lokalen Schlüssel und der entschlüsselte Chatverlauf auf diesem Gerät gelöscht.": "Quando esci, le chiavi locali e la cronologia delle chat decifrata vengono eliminate da questo dispositivo.",
 	"ELIZA Chat: Export „{title}\" vom {date}": "ELIZA Chat: esportazione «{title}» del {date}",
 	"ELIZA Mobile": "ELIZA Mobile",
 	"ELIZA im Browser": "ELIZA nel browser",
@@ -1782,7 +2033,6 @@ var it_default = {
 	"Mikrofon gewechselt: {name}": "Microfono cambiato: {name}",
 	"Mikrofon wählen": "Scegli microfono",
 	"noch nicht im Chat": "non ancora nella chat",
-	"{name} hat den Chat noch nie geöffnet und sieht deine Nachrichten beim ersten Öffnen.": "{name} non ha ancora mai aperto la chat e vedrà i tuoi messaggi alla prima apertura.",
 	"ELIZA-Anmeldung fehlgeschlagen ({error}).": "Accesso con ELIZA non riuscito ({error}).",
 	"Emoji einfügen": "Inserisci emoji",
 	"Emoji suchen": "Cerca emoji",
@@ -1814,7 +2064,6 @@ var it_default = {
 	"Fotos & Videos": "Foto e video",
 	"Frage stellen …": "Fai una domanda …",
 	"Freigabe beenden": "Interrompi condivisione",
-	"Füge hier den Einladungs-Code ein, den du erhalten hast.": "Incolla qui il codice d'invito che hai ricevuto.",
 	"Funktioniert nur mit bestätigter E-Mail-Adresse. Das neue Passwort gibt Kontozugriff; die Chat-Historie kommt aus dem Backup (Recovery-Code).": "Funziona solo con un indirizzo e-mail confermato. La nuova password dà accesso all'account; la cronologia chat proviene dal backup (codice di recupero).",
 	"Für alle löschen": "Elimina per tutti",
 	"Für alle löschen (nur eigene)": "Elimina per tutti (solo i tuoi)",
@@ -1842,7 +2091,7 @@ var it_default = {
 	"Gruppenbild ändern": "Cambia immagine del gruppo",
 	Gruppeninfo: "Info gruppo",
 	"Handle (z. B. alice)": "Nome utente (ad es. alice)",
-	"Handles der neuen Mitglieder (kommagetrennt):": "Nomi utente dei nuovi membri (separati da virgola):",
+	Hinzufügen: "Aggiungi",
 	Hell: "Chiaro",
 	Herunterladen: "Scarica",
 	Heute: "Oggi",
@@ -1850,6 +2099,7 @@ var it_default = {
 	"Höchstens 63 Zeichen.": "Al massimo 63 caratteri.",
 	"Holt das Profil sofort in diesen Tab und stoppt den anderen.": "Porta subito il profilo in questa scheda e ferma l'altra.",
 	"im Nachrichtenmenü.": "nel menu del messaggio.",
+	"Diese Beschriftung lässt sich nicht bearbeiten.": "Questa didascalia non può essere modificata.",
 	"Nachrichten lassen sich nur 24 Stunden lang bearbeiten.": "I messaggi possono essere modificati solo per 24 ore.",
 	"Ändern und neu senden": "Modifica e invia di nuovo",
 	"Diese Nachricht für alle löschen?": "Eliminare questo messaggio per tutti?",
@@ -1891,7 +2141,6 @@ var it_default = {
 	Leeren: "Svuota",
 	"Leerer Status": "Stato vuoto",
 	Lesebestätigungen: "Conferme di lettura",
-	"Link anzeigen/erstellen …": "Mostra/crea link …",
 	"Live-Standort": "Posizione in tempo reale",
 	"Live-Standort (15 min)": "Posizione in tempo reale (15 min)",
 	"Live-Standort beenden": "Interrompi posizione in tempo reale",
@@ -1914,6 +2163,8 @@ var it_default = {
 	Mitglieder: "Membri",
 	"Mitglieder hinzufügen": "Aggiungi membri",
 	Nachricht: "Messaggio",
+	"Nachricht bearbeiten": "Modifica messaggio",
+	"Die Nachricht wurde inzwischen geändert oder gelöscht.": "Nel frattempo il messaggio è stato modificato o eliminato.",
 	"Nachricht bearbeiten:": "Modifica messaggio:",
 	"Nachricht gelöscht": "Messaggio eliminato",
 	"Nachricht weitergeleitet": "Messaggio inoltrato",
@@ -1922,7 +2173,6 @@ var it_default = {
 	"Nachrichten sind Ende-zu-Ende-verschlüsselt. Tippe, um mehr zu erfahren.": "I messaggi sono crittografati end-to-end. Tocca per saperne di più.",
 	"Nächster Status": "Stato successivo",
 	"Name der Gruppe (für alle Mitglieder, verschlüsselt):": "Nome del gruppo (per tutti i membri, crittografato):",
-	"Name eingeben …": "Inserisci un nome …",
 	"Neu laden": "Ricarica",
 	"Neue Handles werden automatisch registriert.": "I nuovi nomi utente vengono registrati automaticamente.",
 	"Neue Nachricht": "Nuovo messaggio",
@@ -1938,7 +2188,6 @@ var it_default = {
 	"Nicht mehr angeheftet": "Chat non più fissata",
 	"Nicht mehr anheften": "Non fissare più",
 	"Nichts gefunden. Andere Suchbegriffe probieren.": "Nessun risultato. Prova con altri termini di ricerca.",
-	"Niemanden gefunden. Prüfe die Schreibweise.": "Nessuno trovato. Controlla l'ortografia.",
 	"Noch keine Nachrichten": "Ancora nessun messaggio",
 	"Noch keine Stimmen": "Ancora nessun voto",
 	"Noch keine Unterhaltungen. Starte unten rechts mit + eine, oder warte, bis dich jemand anschreibt.": "Ancora nessuna conversazione. Avviane una con + in basso a destra o aspetta che qualcuno ti scriva.",
@@ -1948,9 +2197,7 @@ var it_default = {
 	"Noch von niemandem gesehen.": "Non ancora visto da nessuno.",
 	"Nochmal prüfen": "Verifica di nuovo",
 	"Nochmal versuchen": "Riprova",
-	"Nur Admins können in dieser Gruppe schreiben.": "Solo gli admin possono scrivere in questo gruppo.",
 	"Nur Admins senden": "Solo gli admin inviano",
-	"Nur der Kanal-Betreiber kann hier senden.": "Solo il gestore del canale può inviare messaggi qui.",
 	"Nur Kleinbuchstaben, Ziffern und . _ - erlaubt, Beginn mit Buchstabe oder Ziffer.": "Solo lettere minuscole, cifre e . _ -, all'inizio una lettera o una cifra.",
 	Objekte: "Oggetti",
 	oder: "oppure",
@@ -1975,7 +2222,6 @@ var it_default = {
 	Rückkamera: "Fotocamera posteriore",
 	Schliessen: "Chiudi",
 	"Schliessen (tilgt das Medium)": "Chiudi (elimina il contenuto)",
-	"Schreibe mit mehreren Personen gemeinsam": "Scrivi insieme a più persone",
 	"Selbstlöschende Nachrichten": "Messaggi a scomparsa",
 	"Selbstlöschende Nachrichten aktiviert": "Messaggi a scomparsa attivati",
 	"Selbstlöschende Nachrichten deaktiviert": "Messaggi a scomparsa disattivati",
@@ -2007,13 +2253,12 @@ var it_default = {
 	"Stummschaltung aufgehoben": "Notifiche riattivate",
 	"Stummschaltung aufheben": "Riattiva notifiche",
 	"Suche den aktiven Tab …": "Ricerca della scheda attiva …",
-	"Suche Personen und tippe sie an, um sie hinzuzufügen.": "Cerca persone e toccale per aggiungerle.",
+	"Suche fehlgeschlagen. Bitte versuche es erneut.": "Ricerca non riuscita. Riprova.",
 	"Suche schliessen": "Chiudi ricerca",
 	Suchergebnisse: "Risultati della ricerca",
 	Symbole: "Simboli",
 	System: "Sistema",
 	"Tiere & Natur": "Animali e natura",
-	"Tippe den Namen ein und wähle die Person aus.": "Digita il nome e seleziona la persona.",
 	"Tippe, um zu posten. 24 Stunden sichtbar.": "Tocca per pubblicare. Visibile per 24 ore.",
 	"Tippen zum Entfernen": "Tocca per rimuovere",
 	tippt: "sta scrivendo",
@@ -2046,7 +2291,6 @@ var it_default = {
 	"Verpasster Anruf": "Chiamata persa",
 	Verschlüsselung: "Crittografia",
 	"verschwindet nach dem Schliessen": "scompare dopo la chiusura",
-	Verwerfen: "Scarta",
 	Video: "Video",
 	"Video ansehen": "Guarda video",
 	"Video aufnehmen": "Registra video",
@@ -2062,7 +2306,6 @@ var it_default = {
 	"Wähle eine Option.": "Scegli un'opzione.",
 	"Wähle links eine Unterhaltung, oder starte eine neue.": "Scegli una conversazione a sinistra o avviane una nuova.",
 	"Was gibt's Neues?": "Che c'è di nuovo?",
-	"Was möchtest du tun?": "Cosa vuoi fare?",
 	Weiter: "Avanti",
 	"Weiter als {name}": "Continua come {name}",
 	"Weiter anmelden": "Continua l'accesso",
@@ -2097,7 +2340,6 @@ var it_default = {
 	"Gruppe verlassen und gelöscht": "Gruppo abbandonato ed eliminato",
 	"Gruppe verlassen und löschen": "Abbandona ed elimina gruppo",
 	"Gruppe verlassen und löschen? Die Nachrichten verschwinden auf deinen Geräten, die anderen behalten ihren Verlauf.": "Abbandonare ed eliminare il gruppo? I messaggi spariscono dai tuoi dispositivi, gli altri conservano la loro cronologia.",
-	"{name} nutzt den Chat nicht mehr. Du kannst den Chat löschen.": "{name} non usa più la chat. Puoi eliminare questa chat.",
 	Melden: "Segnala",
 	"Nachricht melden": "Segnala messaggio",
 	"Die Meldung geht an die zuständige Stelle deiner Organisation. Mitgeschickt werden Absender, Zeitpunkt und der Text dieser Nachricht, Anhänge nicht.": "La segnalazione va all'ufficio competente della tua organizzazione. Include mittente, ora e testo di questo messaggio, senza allegati.",
@@ -2171,21 +2413,21 @@ var it_default = {
 	"{name} wirklich aus dem Kanal entfernen?": "Rimuovere davvero {name} dal canale?",
 	"Art des Bots": "Tipo di bot",
 	Bot: "Bot",
-	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Eliminare davvero il bot «{name}»? Il suo dispositivo abbinato verrà scollegato e non scriverà più nei canali.",
-	"Danach im Chat einen Kanal öffnen und den Bot in der Kanalinfo hinzufügen.": "Poi apri un canale nella chat e aggiungi il bot nelle info del canale.",
+	"Bot «{name}» wirklich löschen? Sein gekoppeltes Gerät wird getrennt, in Kanälen und Gruppen schreibt er danach nicht mehr.": "Eliminare davvero il bot «{name}»? Il suo dispositivo abbinato verrà scollegato e non scriverà più nei canali o nei gruppi.",
+	"Öffne danach die Kanal- oder Gruppeninfo im Chat und füge den Bot hinzu.": "Poi apri le info del canale o del gruppo nella chat e aggiungi il bot.",
 	"Das gekoppelte Hermes-Gerät wird getrennt.": "Il dispositivo Hermes abbinato verrà scollegato.",
 	"Der Code ist einmal verwendbar und gültig bis {time}.": "Il codice è utilizzabile una sola volta ed è valido fino alle {time}.",
 	"Dienst-Bot": "Bot di servizio",
-	"Dienst-Bot (schreibt nur in Kanäle)": "Bot di servizio (scrive solo nei canali)",
+	"Dienst-Bot (Kanäle und Gruppen)": "Bot di servizio (canali e gruppi)",
 	"Dienst-Bot {name} hinzufügen": "Aggiungi il bot di servizio {name}",
 	"Ein Dienst-Bot ist Mitglied. Was du hier schreibst, kann auch der Server lesen, auf dem er läuft.": "Un bot di servizio è membro. Anche il server su cui gira può leggere ciò che scrivi qui.",
-	"Feste ID des Kanals für Nachrichten aus Skripten. Sie ändert sich beim Umbenennen nicht.": "ID fisso del canale per i messaggi inviati da script. Non cambia quando il canale viene rinominato.",
+	"Die ID für Nachrichten aus Skripten bleibt beim Umbenennen gleich.": "L’ID per i messaggi da script rimane invariato quando cambi il nome.",
 	"ID für Skripte kopieren": "Copia ID per gli script",
 	"In ELIZA bei den Chat-Einstellungen eingeben. ELIZA koppelt damit den Dienst-Bot.": "Inseriscilo in ELIZA nelle impostazioni della chat. ELIZA abbina così il bot di servizio.",
 	"Kopplungscode: {code}": "Codice di collegamento: {code}",
 	"Persönlicher Bot": "Bot personale",
 	"Persönlicher Bot (z.B. Hermes)": "Bot personale (ad es. Hermes)",
-	"Sein gekoppeltes Gerät wird getrennt, in Kanälen schreibt er danach nicht mehr.": "Il suo dispositivo abbinato verrà scollegato e non scriverà più nei canali.",
+	"Sein gekoppeltes Gerät wird getrennt, in Kanälen und Gruppen schreibt er danach nicht mehr.": "Il suo dispositivo abbinato verrà scollegato e non scriverà più nei canali o nei gruppi.",
 	"Emoji auswählen": "Scegli emoji",
 	"Symbol entfernen": "Rimuovi icona",
 	"{who} hat den Kanal in „{title}\" umbenannt": "{who} ha rinominato il canale in «{title}»",
@@ -2202,7 +2444,15 @@ var it_default = {
 	"Das Gerät ist gekoppelt, aber noch nicht bestätigt, weil der Server den Schlüssel nicht mitgeschickt hat. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "Il dispositivo è collegato, ma non ancora confermato, perché il server non ha inviato la chiave. Esci e accedi di nuovo con ELIZA su questo dispositivo per confermarlo.",
 	"Dieses Gerät ist nicht bestätigt und kommt nicht in neue Chats. Melde dich ab und auf diesem Gerät mit ELIZA wieder an, um es zu bestätigen.": "Questo dispositivo non è confermato e non viene aggiunto alle nuove chat. Esci e accedi di nuovo con ELIZA su questo dispositivo per confermarlo.",
 	"Hast du den Bot {name} gerade selbst neu gekoppelt, ist das erwartet.": "Se hai appena abbinato di nuovo tu stesso il bot {name}, è normale.",
-	"Ein Gerät von {name} ist nicht bestätigt.": "Un dispositivo di {name} non è confermato.",
+	Sicherheitsnummer: "Numero di sicurezza",
+	"Vergleicht diese Nummer persönlich oder telefonisch. Sie sollte bei allen Gruppenmitgliedern gleich sein.": "Confrontate questo numero di persona o al telefono. Dovrebbe essere uguale per tutti i membri del gruppo.",
+	"Der Gerätestatus ist zurzeit nicht verfügbar.": "Lo stato dei dispositivi non è disponibile al momento.",
+	"In dieser Gruppe ist noch kein weiteres Gerät aktiv.": "Nessun altro dispositivo è ancora attivo in questo gruppo.",
+	"ELIZA hat alle anderen Geräte in dieser Gruppe bestätigt.": "ELIZA ha verificato tutti gli altri dispositivi di questo gruppo.",
+	"ELIZA konnte ein Gerät von {name} nicht bestätigen.": "ELIZA non ha potuto verificare un dispositivo di {name}.",
+	"ELIZA konnte Geräte von {people} nicht bestätigen.": "ELIZA non ha potuto verificare alcuni dispositivi di {people}.",
+	"Frag {name} persönlich oder telefonisch, ob das Gerät dazugehört. Eine ältere App kann der Grund sein. Es könnte aber auch jemand Fremdes mitlesen.": "Chiedi a {name} di persona o per telefono se riconosce il dispositivo. La causa potrebbe essere una vecchia versione dell’app. Anche un estraneo potrebbe leggere i tuoi messaggi.",
+	"Frag {people} persönlich oder telefonisch, ob sie die Geräte kennen. Eine ältere App kann der Grund sein. Es könnte aber auch jemand Fremdes mitlesen.": "Chiedi a {people} di persona o per telefono se riconoscono i dispositivi. La causa potrebbe essere una vecchia versione dell’app. Anche un estraneo potrebbe leggere i tuoi messaggi.",
 	"Ein Gerät deines Kontos ist nicht bestätigt.": "Un dispositivo del tuo account non è confermato.",
 	"Ein unbekanntes Gerät ist in diesem Chat.": "Un dispositivo sconosciuto è in questa chat.",
 	"Die Sicherheitsnummer von {name} hat sich geändert.": "Il numero di sicurezza di {name} è cambiato.",
@@ -2213,7 +2463,6 @@ var it_default = {
 	"{name} hat eine neue Sicherheitsnummer. Das passiert, wenn {name} das ELIZA-Konto neu eingerichtet hat oder wenn jemand mitlesen will. Vergleicht die Sicherheitsnummer auf einem anderen Weg, etwa persönlich oder am Telefon.": "{name} ha un nuovo numero di sicurezza. Succede quando {name} ha configurato di nuovo l’account ELIZA, o quando qualcuno vuole intercettare i messaggi. Confrontate il numero di sicurezza tramite un altro canale, per esempio di persona o al telefono.",
 	"In diesem Chat ist ein Gerät deines Kontos, das nicht mit deinem ELIZA-Konto bestätigt ist. Meist ist es ein Gerät, das du vor dem Update angemeldet hast: Melde dich dort ab und mit ELIZA wieder an. Kennst du das Gerät nicht, widerrufe es in den Einstellungen und wende dich an deine ELIZA-Administration.": "In questa chat c’è un dispositivo del tuo account che non è confermato con il tuo account ELIZA. Di solito è un dispositivo su cui hai effettuato l’accesso prima dell’aggiornamento: esci su quel dispositivo e accedi di nuovo con ELIZA. Se non conosci il dispositivo, revocalo nelle impostazioni e contatta la tua amministrazione ELIZA.",
 	"In diesem Chat ist ein Gerät, das sich keiner Person im Chat zuordnen lässt. Wer es eingerichtet hat, kann mitlesen. Schreib hier nichts Vertrauliches und wende dich an deine ELIZA-Administration.": "In questa chat c’è un dispositivo che non si può attribuire a nessuna persona della chat. Chi l’ha configurato può leggere i messaggi. Non scrivere nulla di riservato qui e contatta la tua amministrazione ELIZA.",
-	"In diesem Chat ist ein Gerät von {name}, das nicht mit dem ELIZA-Konto bestätigt ist. Meist ist es ein älteres Gerät oder eine alte App-Version. Es kann aber auch ein fremdes Gerät sein, das mitlesen will. Frag {name} auf einem anderen Weg, etwa persönlich oder am Telefon, ob das Gerät dazugehört.": "In questa chat c’è un dispositivo di {name} che non è confermato con l’account ELIZA. Di solito è un dispositivo vecchio o una vecchia versione dell’app. Ma può anche essere un dispositivo estraneo che vuole intercettare i messaggi. Chiedi a {name} tramite un altro canale, per esempio di persona o al telefono, se il dispositivo gli appartiene.",
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Aktualisiere den Bot und wähle in den Einstellungen unter Bots «Neu koppeln». Der Chat und sein Verlauf bleiben.": "Il bot {name} è abbinato senza una propria chiave, di solito con una versione precedente. Aggiorna il bot e scegli «Abbina di nuovo» in Bot nelle impostazioni. La chat e la sua cronologia restano.",
 	"Der Bot {name} ist ohne eigenen Schlüssel gekoppelt, meist mit einer älteren Version. Wer ihn eingerichtet hat, muss ihn aktualisieren und neu koppeln.": "Il bot {name} è abbinato senza una propria chiave, di solito con una versione precedente. Chi l’ha configurato deve aggiornarlo e abbinarlo di nuovo.",
 	"Die Mitgliederliste dieses Chats war 24 Stunden lang nicht abrufbar. Darum lässt sich nicht prüfen, ob die neuen Geräte bestätigt sind. Frag die anderen auf einem anderen Weg, ob sie neue Geräte haben.": "L’elenco dei membri di questa chat non è stato disponibile per 24 ore. Per questo non si può verificare se i nuovi dispositivi sono confermati. Chiedi agli altri tramite un altro canale se hanno nuovi dispositivi.",
@@ -2235,7 +2484,61 @@ var it_default = {
 	"Diese Version von ELIZA Chat ist veraltet. Bitte lade die Seite neu.": "Questa versione di ELIZA Chat è obsoleta. Ricarica la pagina.",
 	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Aktualisiere die App auf diesem Gerät.": "Il tuo backup proviene da una versione più recente di ELIZA Chat. Aggiorna l’app su questo dispositivo.",
 	"Diese Nachricht braucht eine neuere Version von ELIZA Chat.": "Questo messaggio richiede una versione più recente di ELIZA Chat.",
-	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Il tuo backup proviene da una versione più recente di ELIZA Chat. Ricarica la pagina."
+	"Deine Sicherung stammt von einer neueren Version von ELIZA Chat. Bitte lade die Seite neu.": "Il tuo backup proviene da una versione più recente di ELIZA Chat. Ricarica la pagina.",
+	"Im Chat teilen": "Condividi in chat",
+	"Person oder Gruppe suchen": "Cerca una persona o un gruppo",
+	Einzelchat: "Chat individuale",
+	"Suche läuft …": "Ricerca in corso…",
+	"Keine Treffer": "Nessun risultato",
+	"Suche fehlgeschlagen.": "Ricerca non riuscita.",
+	"Alle im Chat sehen deine Nachricht. Nur Personen mit Leserecht können den Inhalt öffnen.": "Tutti nella chat vedono il tuo messaggio. Solo chi ha il diritto di lettura può aprire il contenuto.",
+	"Nachricht (optional)": "Messaggio (facoltativo)",
+	"Senden fehlgeschlagen.": "Invio non riuscito.",
+	"{count} senden": "Invia {count}",
+	"{index} von {count}": "{index} di {count}",
+	"Auswahl entfernen": "Rimuovi il file selezionato",
+	"Bildunterschrift hinzufügen": "Aggiungi una didascalia",
+	"Bildunterschrift konnte nicht geladen werden.": "Impossibile caricare la didascalia.",
+	Drehen: "Ruota",
+	"Fotos und Videos hinzufügen": "Aggiungi foto e video",
+	"Fotos und Videos senden": "Invia foto e video",
+	"Keine Vorschau für {name}": "Anteprima non disponibile per {name}",
+	"Nächste Datei": "File successivo",
+	"Text zum Foto": "Didascalia della foto",
+	"Text zum Video": "Didascalia del video",
+	"Vorherige Datei": "File precedente",
+	"Wähle nur Fotos und Videos zusammen aus.": "Puoi selezionare insieme solo foto e video.",
+	Wiederholen: "Ripristina",
+	"Zeichne mit dem Finger oder der Maus ins Foto.": "Disegna sulla foto con il dito o il mouse.",
+	"Zeichne mit dem Finger ins Foto.": "Disegna sulla foto con il dito.",
+	"Zieh einen Rahmen um den gewünschten Ausschnitt.": "Traccia un riquadro intorno all’area da conservare.",
+	"Anhang gesendet. Der lokale Verlauf konnte nicht gespeichert werden.": "Allegato inviato. Non è stato possibile salvare la cronologia locale.",
+	"Nach vorne verschieben": "Sposta prima",
+	"Nach hinten verschieben": "Sposta dopo",
+	"Der Einladungslink wurde inzwischen geändert. Prüfe den aktuellen Stand.": "Il link di invito è cambiato nel frattempo. Controlla il link attuale.",
+	"Der bisherige Link wird sofort ungültig.": "Il vecchio link non sarà più valido da subito.",
+	"Einladung eingelöst.": "Invito accettato.",
+	Einladungscode: "Codice di invito",
+	"Einladungslink anzeigen": "Mostra il link di invito",
+	"Einladungslink konnte nicht geändert werden.": "Impossibile modificare il link di invito.",
+	"Einladungslink konnte nicht geladen werden.": "Impossibile caricare il link di invito.",
+	"Erneut versuchen": "Riprova",
+	"Füge den Code oder den vollständigen Einladungslink ein.": "Incolla il codice o il link di invito completo.",
+	"Füge einen Einladungscode ein.": "Incolla un codice di invito.",
+	Gruppenname: "Nome del gruppo",
+	Kanalname: "Nome del canale",
+	"Keine weiteren Kontakte.": "Nessun altro contatto.",
+	"Kontakte suchen": "Cerca contatti",
+	"Kopieren fehlgeschlagen.": "Copia non riuscita.",
+	Kopiert: "Copiato",
+	"Link erneuern": "Rinnova il link",
+	"Link widerrufen": "Revoca il link",
+	"Mit Link einladen": "Invita tramite link",
+	"Name nicht gespeichert. Versuche es erneut.": "Nome non salvato. Riprova.",
+	"Neuer Kanal": "Nuovo canale",
+	"Nur du kannst im Kanal schreiben.": "Solo tu puoi scrivere nel canale.",
+	"Weitere Kontakte laden": "Carica altri contatti",
+	"Der Server des Dienst-Bots kann alle neuen Nachrichten dieser Gruppe lesen.": "Il server del bot di servizio può leggere tutti i nuovi messaggi di questo gruppo."
 };
 //#endregion
 //#region ../core/src/i18n/i18n.ts
@@ -2289,6 +2592,224 @@ function tn$1(count, one, other, params) {
 function msg(source) {
 	return source;
 }
+//#endregion
+//#region ../core/src/lib/ulid.ts
+/** Client-generierte ULID, Idempotenzschlüssel der Envelopes (Crockford Base32). */
+var ENC = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+function ulid(now = Date.now()) {
+	let time = "";
+	let t = now;
+	for (let i = 0; i < 10; i++) {
+		time = ENC[t % 32] + time;
+		t = Math.floor(t / 32);
+	}
+	const bytes = crypto.getRandomValues(/* @__PURE__ */ new Uint8Array(16));
+	let random = "";
+	for (const b of bytes) random += ENC[b % 32];
+	return time + random;
+}
+//#endregion
+//#region ../core/src/lib/topics.ts
+/** «Allgemein»: im Protokoll nur in `read_topic`, sonst intern (dort = kein Feld). */
+var GENERAL_TOPIC = "general";
+/** Reserviertes Cron-Thema von Hermes; die Apps nennen es «Stream». */
+var STREAM_TOPIC = "stream";
+var TOPIC_ID_PATTERN = /^[0-9A-Za-z_-]{1,40}$/;
+/**
+* Eingehendes Thema (angreiferkontrolliert): eine gültige ID ausser den nur
+* intern verwendeten `general` und `all`, sonst `undefined` (= «Allgemein»).
+* Namen wie `constructor` oder `__proto__` fallen weg: Titel, Pins und
+* Lesestände sind Objekte mit dem Thema als Schlüssel.
+*/
+function normalizeTopic(raw) {
+	if (typeof raw !== "string" || !TOPIC_ID_PATTERN.test(raw)) return void 0;
+	if (raw === "general" || raw === "all" || raw in Object.prototype) return void 0;
+	return raw;
+}
+/**
+* Wie `normalizeTopic`, aber mit «Allgemein» als eigenem Wert: für Lesestand,
+* Anheften und Stummschalten je Thema und für `read_topic`, die einzige
+* Nutzlast, in der `general` reist.
+*/
+function normalizeTopicOrGeneral(raw) {
+	return raw === "general" ? GENERAL_TOPIC : normalizeTopic(raw);
+}
+/**
+* Ausgehendes Thema fürs Senden: «Allgemein» fällt weg; eine ungültige ID
+* (auch `all`) ist ein Programmfehler und wird nicht still nach «Allgemein»
+* umgeleitet.
+*/
+function wireTopic(topic) {
+	if (topic === void 0 || topic === "general") return void 0;
+	const valid = normalizeTopic(topic);
+	if (!valid) throw new Error("invalid_topic");
+	return valid;
+}
+/** Titel getrimmt und auf TOPIC_TITLE_MAX gekürzt (ohne halbes Ersatzzeichenpaar). */
+function limitTitle(raw) {
+	const title = raw.trim();
+	if (title.length <= 100) return title;
+	return title.slice(0, 100).replace(/[\uD800-\uDBFF]$/, "").trimEnd();
+}
+/**
+* Prüft empfangene (angreiferkontrollierte) oder eigene Metadaten: Titel
+* über limitTitle, leer fällt weg; ein zu langes Symbol fällt weg; `closed`
+* nur bei `true`.
+*/
+function normalizeTopicMeta(raw) {
+	const input = typeof raw === "object" && raw !== null ? raw : {};
+	const meta = {};
+	if (typeof input.title === "string") {
+		const title = limitTitle(input.title);
+		if (title) meta.title = title;
+	}
+	if (typeof input.icon === "string") {
+		const icon = input.icon.trim();
+		if (icon && icon.length <= 16) meta.icon = icon;
+	}
+	meta.closed = input.closed === true;
+	return meta;
+}
+var TOPIC_STATE_KINDS = [
+	"topic_read",
+	"topic_pin",
+	"topic_muted"
+];
+function topicStateKey(kind, conversationId, topic) {
+	return `${kind}:${conversationId}:${topic}`;
+}
+/** Zerlegt einen State-Schlüssel; das Thema steht nach dem letzten `:`. */
+function parseTopicStateKey(key) {
+	const first = key.indexOf(":");
+	const last = key.lastIndexOf(":");
+	if (first <= 0 || last <= first) return null;
+	const kind = key.slice(0, first);
+	if (!TOPIC_STATE_KINDS.includes(kind)) return null;
+	const conversationId = key.slice(first + 1, last);
+	const topic = key.slice(last + 1);
+	if (!conversationId || !topic) return null;
+	return {
+		kind,
+		conversationId,
+		topic
+	};
+}
+var TITLE_MAX_WORDS = 5;
+var TITLE_MAX_CHARS = 40;
+/**
+* Titel ohne `topic_meta` (R7): «Allgemein» und «Stream» heissen so, sonst die
+* ersten Wörter der ersten Nachricht (erste Zeile, höchstens fünf Wörter und
+* 40 Zeichen, gekürzt mit «…»).
+*/
+function defaultTopicTitle(topic, firstText) {
+	if (topic === "general") return t("Allgemein");
+	if (topic === "stream") return "Stream";
+	const words = ((firstText ?? "").split(/\r?\n/).find((l) => l.trim()) ?? "").trim().split(/\s+/).filter(Boolean);
+	if (words.length === 0) return t("Neues Thema");
+	let title = words.slice(0, TITLE_MAX_WORDS).join(" ");
+	let cut = words.length > TITLE_MAX_WORDS;
+	if (title.length > TITLE_MAX_CHARS) {
+		title = title.slice(0, TITLE_MAX_CHARS - 1);
+		if (/[\uD800-\uDBFF]$/.test(title)) title = title.slice(0, -1);
+		title = title.trimEnd();
+		cut = true;
+	}
+	return cut ? `${title}…` : title;
+}
+/** Prüft einen empfangenen oder gespeicherten Schalter (angreiferkontrolliert). */
+function normalizeTopicsMode(raw) {
+	if (typeof raw !== "object" || raw === null) return void 0;
+	const { on, seq } = raw;
+	if (typeof on !== "boolean" || typeof seq !== "number" || !Number.isFinite(seq) || seq <= 0) return void 0;
+	return {
+		on,
+		seq
+	};
+}
+//#endregion
+//#region ../core/src/chat/botActivity.ts
+function label(value) {
+	return typeof value === "string" && !!value.trim() && value.length <= 240 && !/[\p{Cc}\p{Bidi_Control}]/u.test(value);
+}
+/** Ausschliesslich Anzeigedaten übernehmen, keine Hermes-Sitzungen oder Werkzeugaufrufe. */
+function parseBotActivity(raw) {
+	if (!raw || typeof raw !== "object") return;
+	const { topic, request, model, children, done } = raw;
+	if (topic !== void 0 && !normalizeTopic(topic)) return;
+	if (!Number.isSafeInteger(request) || !request || request < 1) return;
+	if (done === true) return {
+		topic,
+		request,
+		done
+	};
+	if (!label(model) || !Array.isArray(children) || children.length > 64) return;
+	const agents = [];
+	for (const child of children) {
+		if (!child || child.task !== "" && !label(child.task) || child.model !== void 0 && !label(child.model) || ![
+			"running",
+			"completed",
+			"failed",
+			"interrupted"
+		].includes(child.status)) return;
+		agents.push({
+			task: child.task,
+			model: child.model,
+			status: child.status
+		});
+	}
+	return {
+		topic,
+		request,
+		model,
+		children: agents
+	};
+}
+var TTL = 5e4;
+var BotActivities = class {
+	entries = /* @__PURE__ */ new Map();
+	timers = /* @__PURE__ */ new Map();
+	listeners = /* @__PURE__ */ new Set();
+	current = [];
+	snapshot = () => this.current;
+	subscribe = (listener) => {
+		this.listeners.add(listener);
+		return () => {
+			this.listeners.delete(listener);
+		};
+	};
+	publish() {
+		this.current = [...this.entries.values()];
+		for (const listener of this.listeners) listener();
+	}
+	receive(conversationId, raw, insertedAt) {
+		const value = parseBotActivity(raw);
+		const age = Date.now() - Date.parse(insertedAt);
+		if (!value || !Number.isFinite(age) || age >= TTL) return;
+		const key = JSON.stringify([
+			conversationId,
+			value.topic,
+			value.request
+		]);
+		clearTimeout(this.timers.get(key));
+		const remove = () => {
+			this.timers.delete(key);
+			if (this.entries.delete(key)) this.publish();
+		};
+		if ("done" in value) return remove();
+		this.timers.set(key, setTimeout(remove, TTL - Math.max(age, 0)));
+		this.entries.set(key, {
+			conversationId,
+			value
+		});
+		this.publish();
+	}
+	clear() {
+		for (const timer of this.timers.values()) clearTimeout(timer);
+		this.timers.clear();
+		this.entries.clear();
+		this.publish();
+	}
+};
 //#endregion
 //#region ../core/src/lib/api.ts
 /** REST-Client für /api/v1 (generierte Clients via open_api_spex folgen später). */
@@ -2454,11 +2975,12 @@ function register(config, tenant, handle, displayName, password) {
 		password
 	});
 }
-function login(config, tenant, handle, password) {
+function login(config, tenant, handle, password, devLogin = false) {
 	return request(config, "POST", "/api/v1/auth/login", {
 		tenant,
 		handle,
-		password
+		password,
+		...devLogin && { dev_login: true }
 	});
 }
 function registerDevice(config, userToken, name, identityKeyPublicB64) {
@@ -2600,6 +3122,15 @@ function reportMessage(config, token, conversationId, report) {
 function findUsersByElizaUuid(config, token, elizaUuid) {
 	return request(config, "GET", `/api/v1/users?eliza_uuid=${encodeURIComponent(elizaUuid)}`, void 0, token);
 }
+async function contactPage(config, token, query, cursor) {
+	const after = cursor ? "&cursor=" + encodeURIComponent(cursor) : "";
+	const page = await request(config, "GET", "/api/v1/users/directory?q=" + encodeURIComponent(query) + after, void 0, token);
+	const validUsers = Array.isArray(page?.users) && page.users.every((user) => typeof user?.id === "string" && typeof user.handle === "string" && typeof user.display_name === "string" && (user.joined === void 0 || typeof user.joined === "boolean"));
+	const next = page?.next_cursor;
+	const validCursor = next === null || typeof next === "string" && next.length > 0 && next !== cursor;
+	if (!validUsers || !validCursor) throw new Error("Invalid contact directory response");
+	return page;
+}
 function searchUsers(config, token, query) {
 	return request(config, "GET", `/api/v1/users?q=${encodeURIComponent(query)}`, void 0, token);
 }
@@ -2735,14 +3266,18 @@ function botToken(config, tenant, deviceId, nonce, signatureB64) {
 	});
 }
 /** Einladungslink erstellen/erneuern (nur Admins). */
-function createInvite(config, token, conversationId) {
-	return request(config, "POST", `/api/v1/conversations/${encodeURIComponent(conversationId)}/invite`, {}, token);
+async function createInvite(config, token, conversationId, expectedToken) {
+	const result = await request(config, "POST", `/api/v1/conversations/${encodeURIComponent(conversationId)}/invite`, { expected_token: expectedToken }, token);
+	if (!result?.invite_token || typeof result.invite_token !== "string") throw new Error("Invalid invitation response");
+	return result;
 }
-function getInvite(config, token, conversationId) {
-	return request(config, "GET", `/api/v1/conversations/${encodeURIComponent(conversationId)}/invite`, void 0, token);
+async function getInvite(config, token, conversationId) {
+	const result = await request(config, "GET", `/api/v1/conversations/${encodeURIComponent(conversationId)}/invite`, void 0, token);
+	if (result?.invite_token !== null && (!result?.invite_token || typeof result.invite_token !== "string")) throw new Error("Invalid invitation response");
+	return result;
 }
-function revokeInvite(config, token, conversationId) {
-	return request(config, "DELETE", `/api/v1/conversations/${encodeURIComponent(conversationId)}/invite`, void 0, token);
+function revokeInvite(config, token, conversationId, expectedToken) {
+	return request(config, "DELETE", `/api/v1/conversations/${encodeURIComponent(conversationId)}/invite`, { expected_token: expectedToken }, token);
 }
 /** Beitritt über einen Einladungslink. */
 function joinInvite(config, token, inviteToken) {
@@ -5350,6 +5885,9 @@ function memoryStorage() {
 		saveMessage: async (record) => {
 			messages.set(`${record.conversationId}:${record.seq}`, record);
 		},
+		deleteMessage: async (id, seq) => {
+			messages.delete(`${id}:${seq}`);
+		},
 		deleteExpired: async (now) => {
 			const expired = [];
 			for (const [key, m] of messages) if (m.expiresAt !== void 0 && m.expiresAt <= now) {
@@ -5392,23 +5930,9 @@ function memoryStorage() {
 	};
 }
 //#endregion
-//#region ../core/src/lib/ulid.ts
-/** Client-generierte ULID, Idempotenzschlüssel der Envelopes (Crockford Base32). */
-var ENC = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
-function ulid(now = Date.now()) {
-	let time = "";
-	let t = now;
-	for (let i = 0; i < 10; i++) {
-		time = ENC[t % 32] + time;
-		t = Math.floor(t / 32);
-	}
-	const bytes = crypto.getRandomValues(/* @__PURE__ */ new Uint8Array(16));
-	let random = "";
-	for (const b of bytes) random += ENC[b % 32];
-	return time + random;
-}
-//#endregion
 //#region ../core/src/lib/upload.ts
+/** The server confirmed delivery before the local session or history write failed. */
+var FileDeliveredError = class extends Error {};
 /** Vorgabe ohne Adapter (App, Bot-Bridge): fetch kennt keinen Upload-Fortschritt. */
 var fetchUpload = ({ url, body, signal }) => fetch(url, {
 	method: "PUT",
@@ -5422,124 +5946,6 @@ var UploadCancelled = class extends Error {
 		this.name = "UploadCancelled";
 	}
 };
-//#endregion
-//#region ../core/src/lib/topics.ts
-/** «Allgemein»: im Protokoll nur in `read_topic`, sonst intern (dort = kein Feld). */
-var GENERAL_TOPIC = "general";
-/** Reserviertes Cron-Thema von Hermes; die Apps nennen es «Stream». */
-var STREAM_TOPIC = "stream";
-var TOPIC_ID_PATTERN = /^[0-9A-Za-z_-]{1,40}$/;
-/**
-* Eingehendes Thema (angreiferkontrolliert): eine gültige ID ausser den nur
-* intern verwendeten `general` und `all`, sonst `undefined` (= «Allgemein»).
-* Namen wie `constructor` oder `__proto__` fallen weg: Titel, Pins und
-* Lesestände sind Objekte mit dem Thema als Schlüssel.
-*/
-function normalizeTopic(raw) {
-	if (typeof raw !== "string" || !TOPIC_ID_PATTERN.test(raw)) return void 0;
-	if (raw === "general" || raw === "all" || raw in Object.prototype) return void 0;
-	return raw;
-}
-/**
-* Wie `normalizeTopic`, aber mit «Allgemein» als eigenem Wert: für Lesestand,
-* Anheften und Stummschalten je Thema und für `read_topic`, die einzige
-* Nutzlast, in der `general` reist.
-*/
-function normalizeTopicOrGeneral(raw) {
-	return raw === "general" ? GENERAL_TOPIC : normalizeTopic(raw);
-}
-/**
-* Ausgehendes Thema fürs Senden: «Allgemein» fällt weg; eine ungültige ID
-* (auch `all`) ist ein Programmfehler und wird nicht still nach «Allgemein»
-* umgeleitet.
-*/
-function wireTopic(topic) {
-	if (topic === void 0 || topic === "general") return void 0;
-	const valid = normalizeTopic(topic);
-	if (!valid) throw new Error("invalid_topic");
-	return valid;
-}
-/** Titel getrimmt und auf TOPIC_TITLE_MAX gekürzt (ohne halbes Ersatzzeichenpaar). */
-function limitTitle(raw) {
-	const title = raw.trim();
-	if (title.length <= 100) return title;
-	return title.slice(0, 100).replace(/[\uD800-\uDBFF]$/, "").trimEnd();
-}
-/**
-* Prüft empfangene (angreiferkontrollierte) oder eigene Metadaten: Titel
-* über limitTitle, leer fällt weg; ein zu langes Symbol fällt weg; `closed`
-* nur bei `true`.
-*/
-function normalizeTopicMeta(raw) {
-	const input = typeof raw === "object" && raw !== null ? raw : {};
-	const meta = {};
-	if (typeof input.title === "string") {
-		const title = limitTitle(input.title);
-		if (title) meta.title = title;
-	}
-	if (typeof input.icon === "string") {
-		const icon = input.icon.trim();
-		if (icon && icon.length <= 16) meta.icon = icon;
-	}
-	meta.closed = input.closed === true;
-	return meta;
-}
-var TOPIC_STATE_KINDS = [
-	"topic_read",
-	"topic_pin",
-	"topic_muted"
-];
-function topicStateKey(kind, conversationId, topic) {
-	return `${kind}:${conversationId}:${topic}`;
-}
-/** Zerlegt einen State-Schlüssel; das Thema steht nach dem letzten `:`. */
-function parseTopicStateKey(key) {
-	const first = key.indexOf(":");
-	const last = key.lastIndexOf(":");
-	if (first <= 0 || last <= first) return null;
-	const kind = key.slice(0, first);
-	if (!TOPIC_STATE_KINDS.includes(kind)) return null;
-	const conversationId = key.slice(first + 1, last);
-	const topic = key.slice(last + 1);
-	if (!conversationId || !topic) return null;
-	return {
-		kind,
-		conversationId,
-		topic
-	};
-}
-var TITLE_MAX_WORDS = 5;
-var TITLE_MAX_CHARS = 40;
-/**
-* Titel ohne `topic_meta` (R7): «Allgemein» und «Stream» heissen so, sonst die
-* ersten Wörter der ersten Nachricht (erste Zeile, höchstens fünf Wörter und
-* 40 Zeichen, gekürzt mit «…»).
-*/
-function defaultTopicTitle(topic, firstText) {
-	if (topic === "general") return t("Allgemein");
-	if (topic === "stream") return "Stream";
-	const words = ((firstText ?? "").split(/\r?\n/).find((l) => l.trim()) ?? "").trim().split(/\s+/).filter(Boolean);
-	if (words.length === 0) return t("Neues Thema");
-	let title = words.slice(0, TITLE_MAX_WORDS).join(" ");
-	let cut = words.length > TITLE_MAX_WORDS;
-	if (title.length > TITLE_MAX_CHARS) {
-		title = title.slice(0, TITLE_MAX_CHARS - 1);
-		if (/[\uD800-\uDBFF]$/.test(title)) title = title.slice(0, -1);
-		title = title.trimEnd();
-		cut = true;
-	}
-	return cut ? `${title}…` : title;
-}
-/** Prüft einen empfangenen oder gespeicherten Schalter (angreiferkontrolliert). */
-function normalizeTopicsMode(raw) {
-	if (typeof raw !== "object" || raw === null) return void 0;
-	const { on, seq } = raw;
-	if (typeof on !== "boolean" || typeof seq !== "number" || !Number.isFinite(seq) || seq <= 0) return void 0;
-	return {
-		on,
-		seq
-	};
-}
 //#endregion
 //#region ../core/src/chat/outgoingUploads.ts
 /**
@@ -16670,8 +17076,8 @@ function trustNoticeText(notice, bot) {
 	};
 	const name = notice.name;
 	return {
-		text: t("Ein Gerät von {name} ist nicht bestätigt.", { name }),
-		details: t("In diesem Chat ist ein Gerät von {name}, das nicht mit dem ELIZA-Konto bestätigt ist. Meist ist es ein älteres Gerät oder eine alte App-Version. Es kann aber auch ein fremdes Gerät sein, das mitlesen will. Frag {name} auf einem anderen Weg, etwa persönlich oder am Telefon, ob das Gerät dazugehört.", { name })
+		text: t("ELIZA konnte ein Gerät von {name} nicht bestätigen.", { name }),
+		details: t("Frag {name} persönlich oder telefonisch, ob das Gerät dazugehört. Eine ältere App kann der Grund sein. Es könnte aber auch jemand Fremdes mitlesen.", { name })
 	};
 }
 function botUnverifiedText(name, bot) {
@@ -18479,6 +18885,23 @@ var objectToNumericMapAsync = async (object) => {
 };
 var wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 var SPACE_OR_PUNCTUATION = /[\n\r\p{Z}\p{P}]+/u;
+//#endregion
+//#region ../core/src/chat/historySync.ts
+/**
+* History-Bundle für Backup und History-Sync beim Geräte-Koppeln (WhatsApp-
+* Muster): EIN verschlüsseltes Blob im Backup-Slot trägt die komplette lokale
+* Historie. v2 ergänzt gegenüber v1 volle MessageRecords, Konversations-
+* Metadaten, App-State-Snapshot und ein gedeckeltes Medienpaket. Rein pur
+* (kein I/O): der ChatClient liefert die Daten und wendet den Import-Plan an.
+*/
+var GROUP_AVATAR_BUDGET = 8 * 1024 * 1024;
+function validGroupAvatar(image) {
+	return !!image && [
+		"image/jpeg",
+		"image/png",
+		"image/webp"
+	].includes(image.mime) && typeof image.dataB64 === "string" && image.dataB64.length > 0 && image.dataB64.length <= 1024 * 1024 && image.dataB64.length % 4 === 0 && /^[A-Za-z0-9+/]+={0,2}$/.test(image.dataB64) && (image.seq === void 0 || Number.isSafeInteger(image.seq) && image.seq >= 0);
+}
 /**
 * Wählt Medien fürs Bundle: neueste Nachrichten zuerst, Einzelstücke über
 * MEDIA_ITEM_MAX_BYTES ausgelassen, Gesamtbudget hart gedeckelt.
@@ -19176,6 +19599,11 @@ var APP_STATE_SETTING = "app_state_v1";
 * (JSON-Liste). Fehlt sie (ältere Version), gilt alles als ungesendet.
 */
 var APP_STATE_UNSENT_SETTING = "app_state_unsent";
+function excessChatPins(state) {
+	const pins = [...state.values()].filter((entry) => entry.k.startsWith("pin:") && entry.v === true);
+	if (pins.length <= 3) return [];
+	return pins.sort((a, b) => a.ts - b.ts || (a.k < b.k ? -1 : 1)).slice(3);
+}
 var MAX_KEY_LENGTH = 200;
 var MAX_STRING_VALUE_LENGTH = 4096;
 var MAX_ENTRIES = 5e4;
@@ -19213,17 +19641,20 @@ function wins(incoming, current) {
 function mergeState(current, incoming) {
 	const merged = new Map(current);
 	const changedKeys = [];
+	let pinsChanged = false;
 	for (const raw of incoming) {
 		if (!validEntry(raw)) continue;
 		if (merged.size >= MAX_ENTRIES && !merged.has(raw.k)) continue;
 		const existing = merged.get(raw.k);
 		if (!wins(raw, existing)) continue;
 		merged.set(raw.k, raw);
+		if (raw.k.startsWith("pin:")) pinsChanged = true;
 		if (existing?.v !== raw.v) changedKeys.push(raw.k);
 	}
 	return {
 		merged,
-		changedKeys
+		changedKeys,
+		pinsChanged
 	};
 }
 /** Serialisiert den Zustand fürs Settings-KV. */
@@ -19314,6 +19745,13 @@ async function decryptFile(ciphertext, keyB64, ivB64, expectedSha256B64) {
 function withinEditWindow(ts, now = Date.now()) {
 	return ts === void 0 || now - ts <= 864e5;
 }
+/** Bei älteren Nachrichten fehlt das eigene Feld für die Beschriftung. Eine echte
+* Beschriftung darf auch mit 📎 beginnen. Der aktuelle Text enthält alle Korrekturen. */
+function attachmentCaption(m) {
+	if (!m.file || m.deleted || m.viewOnce || typeof m.text !== "string" || !m.text) return void 0;
+	if (!m.caption && isAttachmentPlaceholder(m.text)) return void 0;
+	return m.text;
+}
 /** m:ss-Anzeige für Audio-/Video-/Anrufdauern. */
 function formatDuration(seconds) {
 	if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
@@ -19331,6 +19769,13 @@ Array.from({ length: 32 }, (_, i) => .3 + .5 * Math.abs(Math.sin(i * 2.7)));
 */
 function voiceNoteLabel(durationSec) {
 	return durationSec && durationSec > 0 ? `🎤 ${t("Sprachnachricht ({duration})", { duration: formatDuration(durationSec) })}` : `🎤 ${t("Sprachnachricht")}`;
+}
+/**
+* Ist der Text nur der generierte Anhang-Platzhalter (kein Nutzer-Caption)?
+* Dann zeigt die Bubble ihn nicht zusätzlich unter dem Medium an.
+*/
+function isAttachmentPlaceholder(text) {
+	return text.startsWith("📎 ") || text.startsWith("🎤 ") || text.startsWith("1️⃣ ");
 }
 //#endregion
 //#region ../../node_modules/marked/lib/marked.esm.js
@@ -22467,6 +22912,14 @@ function progressReporter(onProgress) {
 }
 //#endregion
 //#region ../core/src/chat/chatClient.ts
+/**
+* Chat-Orchestrierung: REST (Auth, Geräte, KeyPackages, DMs) + Phoenix-Transport
+* + Krypto-Schicht. Kennt Ciphertext nur als opake Base64-Strings.
+*
+* Persistenz: Account/Gerät, privates KeyPackage-Material und Gruppen-States
+* liegen im ChatStorage (IndexedDB): Ein Reload stellt das Gerät wieder her
+* und synct ab dem gespeicherten Cursor.
+*/
 /** Längstes Warten auf laufende Arbeit, bevor der Socket im Hintergrund trennt. */
 var SUSPEND_MAX_WAIT_MS = 3e4;
 /** Wartezeit bis zum nächsten Abgleich nach dem Zurückkommen, wenn keine neue Verbindung dazwischenkommt. */
@@ -22573,6 +23026,45 @@ var ESCROW_CLOSED_WARNING = "Device not certified: the account key escrow does n
 * the leaves the offline review cannot settle get one generic notice.
 */
 var OFFLINE_REVIEW_LIMIT_MS = 1440 * 6e4;
+function membersAddedText(envelope, myId) {
+	const { actor_name: who, members } = JSON.parse(new TextDecoder().decode(fromBase64(envelope.ciphertext)));
+	if (typeof who !== "string" || !who || !Array.isArray(members) || !members.length || members.some((m) => typeof m?.user_id !== "string" || typeof m.name !== "string" || !m.name)) throw new Error("Invalid group addition");
+	const names = members.filter((m) => m.user_id !== myId).map((m) => m.name);
+	if (!names.length) return t("{who} hat dich zur Gruppe hinzugefügt.", { who });
+	if (names.length !== members.length) {
+		const last = names[names.length - 1];
+		return names.length === 1 ? t("{who} hat dich und {name} zur Gruppe hinzugefügt.", {
+			who,
+			name: last
+		}) : t("{who} hat dich, {names} und {last} zur Gruppe hinzugefügt.", {
+			who,
+			names: names.slice(0, -1).join(", "),
+			last
+		});
+	}
+	const list = joinNames(names);
+	return envelope.sender_user_id === myId ? t("Du hast {members} zur Gruppe hinzugefügt.", { members: list }) : t("{who} hat {members} zur Gruppe hinzugefügt.", {
+		who,
+		members: list
+	});
+}
+function joinNames(names) {
+	return names.length === 1 ? names[0] : t("{names} und {last}", {
+		names: names.slice(0, -1).join(", "),
+		last: names[names.length - 1]
+	});
+}
+function reviewNoticeTexts(notices, members, type, remembered) {
+	const names = notices.flatMap((n) => n.kind === "unverified_device" && !n.own && n.name && !noticeBot(n, members, type, remembered) ? [n.name] : []);
+	if (names.length > 1 && names.length === notices.length) {
+		const people = joinNames(names);
+		return [{
+			text: t("ELIZA konnte Geräte von {people} nicht bestätigen.", { people }),
+			details: t("Frag {people} persönlich oder telefonisch, ob sie die Geräte kennen. Eine ältere App kann der Grund sein. Es könnte aber auch jemand Fremdes mitlesen.", { people })
+		}];
+	}
+	return notices.map((n) => trustNoticeText(n, noticeBot(n, members, type, remembered)));
+}
 /** Leaf signature keys of claimed packages, for acceptOwnAdditions. */
 function leafKeys(packages) {
 	return packages.flatMap((kp) => keyPackageLeaf(kp.key_package)?.signaturePublicKeyB64 ?? []);
@@ -22598,6 +23090,9 @@ var GAP_SYNC_INTERVAL_MS = 1440 * 6e4;
 var GAP_REQUEST_DELAY_MS = 2e3;
 var GAP_ANSWER_STEP_MS = 1500;
 var GAP_ASK_LIMIT = 3;
+function pendingAvatarSeq(entry) {
+	return entry?.reshare ? entry.avatarSeq ?? 0 : entry?.seq ?? 0;
+}
 var AVATAR_CHECK_DELAY_MS = 15e3;
 var AVATAR_CHECK_INTERVAL_MS = 24 * 36e5;
 var AVATAR_ASK_INTERVAL_MS = 168 * 36e5;
@@ -22761,6 +23256,13 @@ function accountProfile(base, tenant, handle) {
 function accountProfileLegacy(base, tenant, handle) {
 	return `${base ?? "default"}-${accountSlug(tenant, handle)}-${legacyProfileHash(`${tenant}:${handle}`)}`;
 }
+/** Einmalansichten und reine Datei-Platzhalter haben keinen bearbeitbaren Text. */
+function canApplyCaptionEdit(record, text) {
+	if (record.viewOnce) return false;
+	if (!record.file) return true;
+	return !!attachmentCaption(record) && typeof text === "string" && !!text.trim();
+}
+/** Handle normalisieren wie der Server: ohne führendes @/Leerraum, kleingeschrieben. */
 function normalizeHandle(handle) {
 	return handle.trim().replace(/^@+/, "").toLowerCase();
 }
@@ -22882,6 +23384,7 @@ var ChatClient = class ChatClient {
 	presenceCounts = /* @__PURE__ */ new Map();
 	lastTypingSent = /* @__PURE__ */ new Map();
 	channelRoles = /* @__PURE__ */ new Map();
+	channelLastSeq = /* @__PURE__ */ new Map();
 	messagesSinceBackup = 0;
 	expireTimers = /* @__PURE__ */ new Map();
 	/** The seq of the control that set each line setting of a conversation here (setBySeq). */
@@ -22910,6 +23413,7 @@ var ChatClient = class ChatClient {
 	pendingAvatars = /* @__PURE__ */ new Map();
 	avatarsLoading = false;
 	avatarCheckTimer;
+	checkMissingAvatars = false;
 	/** Bild → wann zuletzt angefragt, von diesem oder einem anderen Gerät der Unterhaltung. */
 	avatarAsked = /* @__PURE__ */ new Map();
 	/** Unterhaltung (eigenes Bild) bzw. group:<id> → wann das Bild dort zuletzt verschickt wurde. */
@@ -23087,6 +23591,7 @@ var ChatClient = class ChatClient {
 		const upTo = deletionCursor(await this.storage.loadMessages(conversationId), this.lastSeq.get(conversationId));
 		await this.storage.clearConversation(conversationId);
 		await this.setStateEntry(`${DELETED_PREFIX}${conversationId}`, upTo);
+		await this.setUnreadReminder(conversationId, false);
 		if (this.appState.get(`archived:${conversationId}`)?.v === true) await this.setStateEntry(`archived:${conversationId}`, false);
 		if (this.appState.get(`pin:${conversationId}`)?.v === true) await this.setStateEntry(`pin:${conversationId}`, false);
 	}
@@ -23112,13 +23617,40 @@ var ChatClient = class ChatClient {
 		await this.setStateEntry(`archived:${conversationId}`, archived);
 		return this.archivedConversations();
 	}
+	unreadReminders() {
+		return this.stateKeysWithFlag("unread:");
+	}
+	async setUnreadReminder(id, on) {
+		const key = `unread:${id}`;
+		if (this.appState.get(key)?.v === true === on) return;
+		await this.setStateEntry(key, on);
+		for (const listener of this.stateListeners) listener([key]);
+	}
+	muteTimer;
 	/** IDs stummgeschalteter Konversationen (synct zwischen den eigenen Geräten). */
 	async mutedConversations() {
-		return this.stateKeysWithFlag("muted:");
+		const now = Date.now();
+		const ids = [];
+		let next = Infinity;
+		for (const [key, { v }] of this.appState) {
+			if (!key.startsWith("muted:")) continue;
+			if (typeof v === "number" && v > now) next = Math.min(next, v);
+			else if (v !== true) continue;
+			ids.push(key.slice(6));
+		}
+		clearTimeout(this.muteTimer);
+		if (Number.isFinite(next) && !this.disposed) this.muteTimer = setTimeout(() => {
+			const expired = ids.filter((id) => {
+				const value = this.appState.get(`muted:${id}`)?.v;
+				return typeof value === "number" && value <= Date.now();
+			});
+			for (const listener of this.stateListeners) listener(expired.map((id) => `muted:${id}`));
+		}, Math.min(next - now, 2147483647));
+		return ids;
 	}
 	/** Schaltet eine Konversation stumm bzw. wieder laut; liefert die neue Liste. */
-	async setMuted(conversationId, muted) {
-		await this.setStateEntry(`muted:${conversationId}`, muted);
+	async setMuted(conversationId, muted, hours = 0) {
+		await this.setStateEntry(`muted:${conversationId}`, muted && hours > 0 ? Date.now() + hours * 36e5 : muted);
 		return this.mutedConversations();
 	}
 	/** IDs angehefteter Konversationen (synct zwischen den eigenen Geräten). */
@@ -23127,7 +23659,10 @@ var ChatClient = class ChatClient {
 	}
 	/** Heftet eine Konversation an bzw. löst sie; liefert die neue Liste. */
 	async setPinned(conversationId, pinned) {
-		await this.setStateEntry(`pin:${conversationId}`, pinned);
+		const key = `pin:${conversationId}`;
+		if (this.appState.get(key)?.v === true === pinned) return this.pinnedConversations();
+		if (pinned && this.stateKeysWithFlag("pin:").length >= 3) throw new Error(t("Du kannst höchstens drei Chats anheften."));
+		await this.setStateEntry(key, pinned);
 		return this.pinnedConversations();
 	}
 	/** Thema für den Pro-Thema-Zustand: «Allgemein» oder eine gültige ID, sonst invalid_topic. */
@@ -23209,6 +23744,16 @@ var ChatClient = class ChatClient {
 	* Fällen serverseitig geprüft.
 	*/
 	static async bootstrap(options, credentials) {
+		if (credentials.devLogin) {
+			const { token, user, dev_backup_key } = await ChatClient.loginOrRegister({ baseUrl: options.apiBaseUrl }, credentials);
+			return ChatClient.bootstrapWithToken(options, {
+				tenant: credentials.tenant,
+				deviceName: credentials.deviceName,
+				token,
+				user,
+				backupKey: dev_backup_key
+			});
+		}
 		const base = options.profile ?? "default";
 		const profile = accountProfile(base, credentials.tenant, credentials.handle);
 		const accountOptions = {
@@ -23651,22 +24196,21 @@ var ChatClient = class ChatClient {
 	}
 	/**
 	* Markdown einer Nachricht, sofern sie formatiert erscheinen darf: vom eigenen Bot im
-	* Direktchat und von einem Dienst-Bot im Kanal. Von anderen gilt der Klartext, sonst
+	* Direktchat und von einem Dienst-Bot im Kanal oder in der Gruppe. Von anderen gilt der Klartext, sonst
 	* könnte ein Mitglied Links beliebig beschriften.
 	*/
 	markdownFor(message) {
 		if (message.own || message.deleted || message.markdown === void 0) return void 0;
-		if (this.isOwnBotChat(message.conversationId) || this.isChannelBotMessage(message)) return message.markdown;
+		if (this.isOwnBotChat(message.conversationId) || this.isServiceBotMessage(message)) return message.markdown;
 		this.askForUnknownSender(message);
 	}
 	/**
-	* Nachricht eines Bots im Kanal: Den Absender bestätigt der Server (sender_handle), dass er
-	* ein Bot ist, sagt die Mitgliederliste des Servers. In Kanäle kommt ein Bot nur über
-	* «Dienst-Bot hinzufügen» eines Betreibers.
+	* Nachricht eines Bots in einer Gruppe oder einem Kanal: Den Absender bestätigt der Server (sender_handle), dass er
+	* ein Bot ist, sagt die Mitgliederliste des Servers. Nur Dienst-Bots sind hier zugelassen.
 	*/
-	isChannelBotMessage(message) {
+	isServiceBotMessage(message) {
 		const handle = message.senderHandle;
-		return handle !== void 0 && this.convTypes.get(message.conversationId) === "channel" && this.botHandles.has(handle);
+		return handle !== void 0 && ["channel", "group"].includes(this.convTypes.get(message.conversationId) ?? "") && this.botHandles.has(handle);
 	}
 	/**
 	* Bot-Liste holen und zwischenspeichern; ein Fehler (offline, Alt-Server)
@@ -24132,6 +24676,9 @@ var ChatClient = class ChatClient {
 	/** Devices were added to or removed from the chat (the member list may have changed too). */
 	onLeavesChange(listener) {
 		this.leavesChangeListeners.push(listener);
+		return () => {
+			this.leavesChangeListeners = this.leavesChangeListeners.filter((l) => l !== listener);
+		};
 	}
 	/** A device review in the chat opened or closed: pushPreviewSnapshot leaves the chat out while it is open. */
 	onTrustReviewChange(listener) {
@@ -24194,18 +24741,37 @@ var ChatClient = class ChatClient {
 	safetyNumber(conversationId) {
 		return this.safetyNumbers.get(conversationId);
 	}
-	/**
-	* Meldet "gelesen bis zur aktuellen seq" als verschlüsselte Kontrollnachricht.
-	* Der Server sieht nur einen opaken receipt-Envelope, nie den Lesestatus.
-	*/
-	markRead(conversationId) {
-		const readUpTo = this.lastSeq.get(conversationId) ?? 0;
+	/** Check the current group for display only. A stored review means the user was informed,
+	* not that the device was certified. Never adopt keys or mark a review complete here. */
+	groupDeviceSecurity(conversationId, list) {
+		const session = this.sessions.get(conversationId);
+		if (!session || !list?.length) return {
+			summary: t("Der Gerätestatus ist zurzeit nicht verfügbar."),
+			details: []
+		};
+		const group = {
+			leaves: groupLeaves(session),
+			ownDeviceId: this.deviceId,
+			ownLeafKeyB64: ownLeafSignatureKey(session)
+		};
+		const { result, texts } = this.checkDevices(conversationId, group, trustMembers(list), "group", /* @__PURE__ */ new Set());
+		if (texts.length) return {
+			summary: texts.map((n) => n.text).join(" "),
+			details: texts.map((n) => n.details)
+		};
+		return {
+			summary: result.reviewed.length ? t("ELIZA hat alle anderen Geräte in dieser Gruppe bestätigt.") : t("In dieser Gruppe ist noch kein weiteres Gerät aktiv."),
+			details: []
+		};
+	}
+	/** Capture the selected cursor before queued incoming messages advance lastSeq. */
+	markRead(conversationId, readUpTo = this.lastSeq.get(conversationId) ?? 0) {
 		if (readUpTo > 0) {
 			const current = this.appState.get(`read:${conversationId}`);
 			if (!(typeof current?.v === "number" && current.v >= readUpTo)) this.setStateEntry(`read:${conversationId}`, readUpTo).catch(() => {});
 		}
 		if (!this.readReceipts) return Promise.resolve();
-		return this.enqueue(conversationId, () => this.sendReadReceipt(conversationId, this.lastSeq.get(conversationId) ?? 0));
+		return this.enqueue(conversationId, () => this.sendReadReceipt(conversationId, readUpTo));
 	}
 	/**
 	* Sendet die Lesebestätigung des ganzen Chats oder eines Themas, sofern der
@@ -24658,6 +25224,13 @@ var ChatClient = class ChatClient {
 			description: this.conversationDescriptions.get(id),
 			expireTimer: this.expireTimers.get(id)
 		}));
+		let remaining = GROUP_AVATAR_BUDGET;
+		for (const meta of conversations) {
+			const image = this.groupAvatars.get(meta.id);
+			if (!validGroupAvatar(image) || image.dataB64.length > remaining) continue;
+			meta.avatar = image;
+			remaining -= image.dataB64.length;
+		}
 		const candidates = messages.filter((m) => m.file && !m.viewOnce && !m.deleted).map((m) => ({
 			blobId: m.file.blobId,
 			byteSize: m.file.byteSize,
@@ -24676,7 +25249,11 @@ var ChatClient = class ChatClient {
 			handle: account.handle,
 			tenant: account.tenant,
 			conversations,
-			messages,
+			messages: messages.map((record) => {
+				if (record.viewOnceCaption === void 0) return record;
+				const { viewOnceCaption: _private, ...history } = record;
+				return history;
+			}),
 			appState: [...this.appState.values()],
 			media,
 			callEvents,
@@ -24748,9 +25325,22 @@ var ChatClient = class ChatClient {
 			} catch {}
 		}
 		let metaChanged = false;
+		let avatarsChanged = false;
+		let remaining = GROUP_AVATAR_BUDGET;
+		const left = new Set(await this.leftConversations());
 		for (const meta of bundle.conversations) {
 			if (typeof meta?.id !== "string" || meta.id.length === 0) continue;
 			if (meta.type && !this.convTypes.has(meta.id)) this.convTypes.set(meta.id, meta.type);
+			const image = meta.avatar;
+			if (validGroupAvatar(image) && !left.has(meta.id) && image.dataB64.length <= remaining && (image.seq ?? 0) > this.groupAvatarSeq(meta.id)) {
+				this.groupAvatars.set(meta.id, {
+					mime: image.mime,
+					dataB64: image.dataB64,
+					seq: image.seq
+				});
+				remaining -= image.dataB64.length;
+				avatarsChanged = true;
+			}
 			if (meta.dmPeer && !this.dmPeers.has(meta.id)) {
 				this.dmPeers.set(meta.id, meta.dmPeer);
 				metaChanged = true;
@@ -24769,25 +25359,19 @@ var ChatClient = class ChatClient {
 				metaChanged = true;
 			}
 		}
+		if (avatarsChanged) await this.persistAvatars();
 		if (metaChanged) {
 			await this.storage.setSetting("dm_peers", JSON.stringify(Object.fromEntries(this.dmPeers)));
 			await this.persistConversationTitles();
 			await this.storage.setSetting("conversation_descriptions", JSON.stringify(Object.fromEntries(this.conversationDescriptions)));
 			await this.storage.setSetting("expire_timers", JSON.stringify(Object.fromEntries(this.expireTimers)));
-			this.notifyAvatars();
 		}
+		if (metaChanged || avatarsChanged) this.notifyAvatars();
 		for (const event of bundle.callEvents) {
 			if (typeof event?.id !== "string" || typeof event?.conversationId !== "string") continue;
 			await this.storage.saveCallEvent(event);
 		}
-		if (bundle.appState.length > 0) {
-			const { merged, changedKeys } = mergeState(this.appState, bundle.appState);
-			if (changedKeys.length > 0) {
-				this.appState = merged;
-				await this.storage.setSetting(APP_STATE_SETTING, serializeState(merged));
-				await this.applyAppStateChanges(changedKeys);
-			}
-		}
+		if (bundle.appState.length > 0) await this.receiveStateEntries(bundle.appState);
 		const receipts = planReceiptImport(bundle.receiptState, (id) => this.receiptStateFor(id));
 		for (const { conversationId, reads } of receipts) this.receiptState.set(conversationId, reads);
 		if (receipts.length > 0) await this.persistReceiptState();
@@ -24859,6 +25443,7 @@ var ChatClient = class ChatClient {
 	* ein Teilobjekt verlöre deshalb Felder (z. B. das Thema beim Bearbeiten).
 	*/
 	messageFromRecord(r) {
+		if (r.viewOnce && r.file && this.closingViewOnce.has(`${r.conversationId}:${r.seq}`)) r = this.viewedRecord(r);
 		return {
 			conversationId: r.conversationId,
 			seq: r.seq,
@@ -24885,7 +25470,7 @@ var ChatClient = class ChatClient {
 			markdown: r.markdown,
 			actions: r.actions,
 			actionReply: r.actionReply,
-			caption: r.caption,
+			caption: attachmentCaption(r),
 			unsupported: r.unsupported
 		};
 	}
@@ -24904,12 +25489,12 @@ var ChatClient = class ChatClient {
 	*/
 	async addMembers(conversationId, memberHandles) {
 		if (!this.sessions.has(conversationId)) throw new Error("Konversation nicht initialisiert");
-		await addGroupMembers(this.config, this.deviceToken, conversationId, memberHandles);
+		const { members_added } = await addGroupMembers(this.config, this.deviceToken, conversationId, memberHandles);
+		if (members_added) await this.handleEnvelope(members_added);
 		await this.commitAdd(conversationId, memberHandles, "user");
 	}
 	/**
-	* Nimmt einen eigenen Dienst-Bot als Publisher in einen Kanal auf (nur
-	* Publisher): REST-Mitgliedschaft, dann Add-Commit wie bei addMembers.
+	* Nimmt einen eigenen Dienst-Bot in eine Gruppe oder einen Kanal auf: REST-Mitgliedschaft, dann Add-Commit wie bei addMembers.
 	* Auch bei «already_member» wird geclaimt: Scheiterte beim letzten Mal der
 	* Commit, holt das ihn nach; Geräte, die schon in der Gruppe sind, claimt es nicht.
 	*/
@@ -24946,7 +25531,7 @@ var ChatClient = class ChatClient {
 			}, chosen))) this.shareGroupState(conversationId);
 		}
 		this.announceAvatar(conversationId, true);
-		this.reshareGroupAvatar(conversationId);
+		if (this.convTypes.get(conversationId) !== "channel") this.reshareGroupAvatar(conversationId);
 	}
 	/**
 	* Entfernt ein Mitglied aus einer Gruppe (nur Admin): erst REST-Delete
@@ -25050,6 +25635,9 @@ var ChatClient = class ChatClient {
 	async findUserByElizaUuid(elizaUuid) {
 		const { users } = await findUsersByElizaUuid(this.config, this.deviceToken, elizaUuid);
 		return users[0] ?? null;
+	}
+	contactPage(query, cursor) {
+		return contactPage(this.config, this.deviceToken, query, cursor);
 	}
 	async searchUsers(query) {
 		const { users } = await searchUsers(this.config, this.deviceToken, query);
@@ -25179,7 +25767,7 @@ var ChatClient = class ChatClient {
 		if (!handle || message.own || message.system || handle === this.user.handle) return;
 		const type = this.convTypes.get(message.conversationId);
 		if (type !== "group" && type !== "channel") return;
-		const botUnknown = type === "channel" && message.markdown !== void 0 && !this.botHandles.has(handle);
+		const botUnknown = message.markdown !== void 0 && !this.botHandles.has(handle);
 		if (this.memberNames.has(handle) && !botUnknown) return;
 		const key = JSON.stringify([message.conversationId, handle]);
 		if (this.memberNameAsked.has(key)) return;
@@ -25231,6 +25819,7 @@ var ChatClient = class ChatClient {
 		this.avatarAnnounced.delete(conversationId);
 		this.cancelAvatarIntro(conversationId);
 		this.cancelAvatarIntro(`group:${conversationId}`);
+		this.cancelAvatarIntro(`self-channel:${conversationId}`);
 		this.cancelTopicsTimer(`ask:${conversationId}`);
 		this.cancelTopicsTimer(`answer:${conversationId}`);
 		this.topicsAnswers.forget(conversationId);
@@ -25284,20 +25873,22 @@ var ChatClient = class ChatClient {
 	onConversationJoined(listener) {
 		this.joinedListeners.push(listener);
 	}
+	/** Keep the server allocation separate so a failed device setup can resume in the same chat. */
+	async prepareGroup(type, handles) {
+		const { conversation, members_added } = await (type === "group" ? createGroup$1 : createChannel)(this.config, this.deviceToken, handles);
+		if (type === "channel") this.channelRoles.set(conversation.id, "publisher");
+		this.convTypes.set(conversation.id, type);
+		this.persistConvTypes();
+		if (members_added) await this.handleEnvelope(members_added);
+		return () => this.foundMlsGroup(conversation.id, handles, conversation.mls_epoch, "user");
+	}
 	/** Startet eine Gruppe mit den genannten Handles (Ersteller = admin). */
 	async openGroup(memberHandles) {
-		const { conversation } = await createGroup$1(this.config, this.deviceToken, memberHandles);
-		this.convTypes.set(conversation.id, "group");
-		this.persistConvTypes();
-		return this.foundMlsGroup(conversation.id, memberHandles, conversation.mls_epoch, "user");
+		return (await this.prepareGroup("group", memberHandles))();
 	}
 	/** Startet einen Broadcast-Kanal (Ersteller = publisher, Rest = subscriber). */
 	async openChannel(subscriberHandles) {
-		const { conversation } = await createChannel(this.config, this.deviceToken, subscriberHandles);
-		this.channelRoles.set(conversation.id, "publisher");
-		this.convTypes.set(conversation.id, "channel");
-		this.persistConvTypes();
-		return this.foundMlsGroup(conversation.id, subscriberHandles, conversation.mls_epoch, "user");
+		return (await this.prepareGroup("channel", subscriberHandles))();
 	}
 	/** Bekannte Rolle in einer Konversation (nur für Kanäle relevant). */
 	channelRole(conversationId) {
@@ -25385,23 +25976,52 @@ var ChatClient = class ChatClient {
 			forwarded: true
 		});
 	}
-	/**
-	* Einmalansicht konsumieren: nach dem Schliessen des Viewers werden
-	* Anhang-Referenz UND gecachte Bytes lokal getilgt; nur die Hülle bleibt.
-	*/
-	async consumeViewOnce(conversationId, seq) {
-		const target = (await this.storage.loadMessages(conversationId)).find((r) => r.seq === seq);
-		if (!target?.viewOnce || !target.file) return;
-		await this.storage.deleteMedia(target.file.blobId);
-		const updated = {
-			...target,
+	closingViewOnce = /* @__PURE__ */ new Set();
+	viewedRecord(record) {
+		return {
+			...record,
 			file: void 0,
+			viewOnceCaption: void 0,
 			text: "1️⃣ Angesehen",
 			viewed: true
 		};
-		await this.storage.saveMessage(updated);
-		const message = this.messageFromRecord(updated);
-		for (const listener of this.messageUpdateListeners) listener(message);
+	}
+	/** Read only from the open viewer. ChatMessage also feeds search, quotes and notifications. */
+	async viewOnceCaption(conversationId, seq) {
+		const target = (await this.storage.loadMessages(conversationId)).find((r) => r.seq === seq);
+		if (this.closingViewOnce.has(`${conversationId}:${seq}`)) return;
+		if (!target?.viewOnce || target.own || target.viewed || target.deleted || !target.file) return;
+		if (target.expiresAt !== void 0 && target.expiresAt <= Date.now()) return;
+		return target.viewOnceCaption;
+	}
+	async storeViewedRecord(record, key) {
+		try {
+			await this.storage.saveMessage(record).catch(() => this.storage.saveMessage(record));
+		} catch (error) {
+			await this.storage.deleteMessage(record.conversationId, record.seq);
+			this.closingViewOnce.delete(key);
+			throw error;
+		}
+		this.closingViewOnce.delete(key);
+	}
+	/** Serialize with incoming updates so none can write back a copy from before the viewer closed. */
+	consumeViewOnce(conversationId, seq) {
+		const key = `${conversationId}:${seq}`;
+		this.closingViewOnce.add(key);
+		return this.enqueue(conversationId, async () => {
+			const target = (await this.storage.loadMessages(conversationId)).find((r) => r.seq === seq);
+			if (!target?.viewOnce || !target.file) {
+				this.closingViewOnce.delete(key);
+				return;
+			}
+			const updated = this.viewedRecord(target);
+			try {
+				const message = this.messageFromRecord(updated);
+				for (const listener of this.messageUpdateListeners) listener(message);
+			} finally {
+				await this.discardMedia(target.file.blobId).finally(() => this.storeViewedRecord(updated, key));
+			}
+		});
 	}
 	liveShare = null;
 	/** Läuft gerade eine eigene Live-Freigabe (optional: in dieser Konversation)? */
@@ -25602,6 +26222,15 @@ var ChatClient = class ChatClient {
 			text
 		});
 	}
+	botActivities = new BotActivities();
+	async sendBotActivity(conversationId, raw) {
+		const activity = parseBotActivity(raw);
+		if (!activity) throw new Error("invalid_activity");
+		await this.sendControl(conversationId, {
+			kind: "bot_activity",
+			activity
+		});
+	}
 	/** Antwort (Kontrollnachricht seq) eintragen, wenn acceptActionReply sie zulässt (by = Handle). */
 	async applyActionReply(conversationId, targetSeq, by, buttonId, seq) {
 		const target = (await this.storage.loadMessages(conversationId)).find((r) => r.seq === targetSeq);
@@ -25633,6 +26262,7 @@ var ChatClient = class ChatClient {
 		const closeActions = opts?.closeActions === true;
 		if (!this.botSigningKeyB64) {
 			const target = (await this.storage.loadMessages(conversationId)).find((r) => r.seq === targetSeq);
+			if (target && !canApplyCaptionEdit(target, text)) throw new Error(t("Diese Beschriftung lässt sich nicht bearbeiten."));
 			if (target && !withinEditWindow(target.ts)) throw new Error(t("Nachrichten lassen sich nur 24 Stunden lang bearbeiten."));
 		}
 		const { markdown } = markdownField(opts?.markdown);
@@ -25701,17 +26331,20 @@ var ChatClient = class ChatClient {
 	onTitleChange(listener) {
 		this.titleListeners.push(listener);
 	}
-	/** Benennt die Gruppe oder den Kanal um, für alle Mitglieder, als Kontrollnachricht. */
-	async setConversationTitle(conversationId, title) {
+	/** Send the initial group title or a rename as an encrypted control. */
+	async setConversationTitle(conversationId, title, opts) {
 		const seq = await this.sendControl(conversationId, {
 			kind: "title",
 			title,
+			initial: opts?.initial,
 			sender: this.user.handle
 		});
-		await this.applyTitle(conversationId, seq, title, this.user.handle, this.deviceId, true);
+		await this.applyTitle(conversationId, seq, title, this.user.handle, this.deviceId, true, opts);
 	}
-	async applyTitle(conversationId, seq, title, sender, senderDeviceId, own, ts = Date.now(), silent = false) {
+	async applyTitle(conversationId, seq, title, sender, senderDeviceId, own, options = {}) {
+		const initial = options.initial && this.conversationType(conversationId) === "group" && !this.conversationTitles.has(conversationId);
 		await this.storeTitle(conversationId, title, seq);
+		if (initial) return;
 		const who = sender ?? t("Ein Mitglied");
 		await this.emit({
 			conversationId,
@@ -25725,9 +26358,9 @@ var ChatClient = class ChatClient {
 			}),
 			senderDeviceId,
 			own,
-			ts,
+			ts: options.ts ?? Date.now(),
 			system: true
-		}, void 0, { silent });
+		}, void 0, { silent: options.silent });
 	}
 	/**
 	* Speichert den Namen, wenn er gilt: noch keiner bekannt oder höhere seq als
@@ -26203,7 +26836,7 @@ var ChatClient = class ChatClient {
 	unsentState = /* @__PURE__ */ new Set();
 	stateFlushTimer = null;
 	stateFlush;
-	/** Feuert, wenn synchronisierter Zustand von einem anderen Gerät eintrifft. */
+	/** Remote state updates, local unread reminders and expiring mutes. */
 	onStateChange(listener) {
 		this.stateListeners.push(listener);
 	}
@@ -26228,26 +26861,53 @@ var ChatClient = class ChatClient {
 		const entry = {
 			k: key,
 			v: value,
-			ts: previous && previous.d === this.deviceId ? Math.max(now, previous.ts + 1) : now,
+			ts: previous && (previous.d === this.deviceId || key.startsWith("pin:")) ? Math.max(now, previous.ts + 1) : now,
 			d: this.deviceId
 		};
 		const { merged, changedKeys } = mergeState(this.appState, [entry]);
 		this.appState = merged;
-		if (!this.botSigningKeyB64 && !this.unsentState.has(key)) {
-			this.unsentState.add(key);
-			await this.persistUnsentState();
+		const enqueue = !this.botSigningKeyB64 && !this.unsentState.has(key);
+		try {
+			if (enqueue) {
+				this.unsentState.add(key);
+				await this.persistUnsentState();
+			}
+			await this.storage.setSetting(APP_STATE_SETTING, serializeState(this.appState));
+		} catch (error) {
+			if (this.appState.get(key) === entry) {
+				if (previous) this.appState.set(key, previous);
+				else this.appState.delete(key);
+				if (enqueue) this.unsentState.delete(key);
+			}
+			throw error;
 		}
-		await this.storage.setSetting(APP_STATE_SETTING, serializeState(merged));
 		if (changedKeys.length > 0) await this.mirrorAppState(changedKeys);
 		this.queueStateFlush();
 	}
+	async reconcileChatPins() {
+		const overflow = excessChatPins(this.appState);
+		if (!overflow.length) return [];
+		for (const { k, ts } of overflow) {
+			this.appState.set(k, {
+				k,
+				v: false,
+				ts: ts + 1,
+				d: this.deviceId
+			});
+			this.unsentState.add(k);
+		}
+		await this.persistUnsentState();
+		this.queueStateFlush();
+		return overflow.map((entry) => entry.k);
+	}
 	/** Eingehende State-Einträge (anderes eigenes Gerät oder History-Import). */
 	async receiveStateEntries(entries) {
-		const { merged, changedKeys } = mergeState(this.appState, entries);
-		if (changedKeys.length === 0) return;
+		const { merged, changedKeys, pinsChanged } = mergeState(this.appState, entries);
+		if (!changedKeys.length && !pinsChanged) return;
 		this.appState = merged;
-		await this.storage.setSetting(APP_STATE_SETTING, serializeState(merged));
-		await this.applyAppStateChanges(changedKeys);
+		const unpinned = pinsChanged ? await this.reconcileChatPins() : [];
+		await this.storage.setSetting(APP_STATE_SETTING, serializeState(this.appState));
+		if (changedKeys.length || unpinned.length) await this.applyAppStateChanges([.../* @__PURE__ */ new Set([...changedKeys, ...unpinned])]);
 	}
 	/** Wendet geänderte Keys an und informiert die UI (für Fremd-Updates). */
 	async applyAppStateChanges(changedKeys) {
@@ -26658,6 +27318,7 @@ var ChatClient = class ChatClient {
 			}
 		}
 		this.unsentState = loadUnsentKeys(await this.storage.getSetting(APP_STATE_UNSENT_SETTING), this.appState);
+		if ((await this.reconcileChatPins()).length) await this.storage.setSetting(APP_STATE_SETTING, serializeState(this.appState));
 		for (const [key, entry] of this.appState) {
 			if (key.startsWith("star:")) {
 				const starKey = key.slice(5);
@@ -27075,8 +27736,8 @@ var ChatClient = class ChatClient {
 			sender: this.user.handle,
 			...ref
 		}, [ref.blobId]);
-		this.pendingAvatars.delete(`group:${conversationId}`);
-		await this.persistPendingAvatars();
+		const key = `group:${conversationId}`;
+		if (pendingAvatarSeq(this.pendingAvatars.get(key)) <= seq && this.pendingAvatars.delete(key)) await this.persistPendingAvatars();
 		await this.applyGroupAvatar(conversationId, seq, {
 			mime,
 			dataB64: toBase64(bytes)
@@ -27088,7 +27749,8 @@ var ChatClient = class ChatClient {
 	* für Neuzugänge einen frischen Blob hoch (der alte ist ggf. schon GC'd).
 	*/
 	async announceAvatar(conversationId, force = false) {
-		if (this.convTypes.get(conversationId) === "self") return;
+		const type = this.convTypes.get(conversationId);
+		if (type === "self" || type === "channel" && this.channelRoles.get(conversationId) !== "publisher") return;
 		const image = this.userAvatars.get(this.user.handle);
 		const version = image ? this.myAvatarVersion : "";
 		if (!force && this.avatarAnnounced.get(conversationId) === version) return;
@@ -27121,12 +27783,34 @@ var ChatClient = class ChatClient {
 	* Unterhaltung als nicht angekündigt, damit der nächste Start es nachholt, falls die App zugeht.
 	*/
 	introduceAvatar(conversationId) {
+		this.offerChannelAvatar(conversationId);
 		if (this.convTypes.get(conversationId) === "self" || !this.myAvatar()) return;
 		this.cancelAvatarIntro(conversationId);
 		if (this.avatarAnnounced.delete(conversationId)) this.persistAvatarAnnounced().catch(() => {});
 		this.shareAvatarSoon(conversationId, () => this.announceAvatar(conversationId, true));
 	}
-	/** key: die Unterhaltung für das eigene Bild, group:<id> für das Gruppenbild. */
+	/** Im Kanal können Abonnenten nicht nachfragen. Publisher stellen das Bild
+	* einmal für den aktuellen Mitgliederstand vor. Das erreicht auch Geräte,
+	* die schon vor diesem Update dabei waren. Nach einem Add wechselt die Epoche. */
+	offerChannelAvatar(id) {
+		if (this.botSigningKeyB64 || this.convTypes.get(id) !== "channel") return;
+		if (this.channelRoles.get(id) !== "publisher" || !this.groupAvatars.has(id)) return;
+		const key = `group:${id}`;
+		this.shareAvatarSoon(key, async () => {
+			const session = this.sessions.get(id);
+			const image = this.groupAvatars.get(id);
+			if (!session || !image || this.channelRoles.get(id) !== "publisher" || this.pendingAvatars.has(key)) return;
+			const setting = `channel_avatar_shared:${id}`;
+			try {
+				const version = `${sessionEpoch(session)}:${image.seq ?? 0}`;
+				if (await this.storage.getSetting(setting) === version) return;
+				if (await this.reshareGroupAvatar(id)) await this.storage.setSetting(setting, version);
+			} catch (error) {
+				console.warn("Kanalbild beim nächsten Abgleich erneut prüfen:", error);
+			}
+		});
+	}
+	/** Die Antwort auf mehrere nahe Anfragen wird zusammengefasst. */
 	shareAvatarSoon(key, share) {
 		this.cancelAvatarIntro(key);
 		const delay = AVATAR_INTRO_MIN_MS + Math.random() * AVATAR_INTRO_SPREAD_MS;
@@ -27141,12 +27825,54 @@ var ChatClient = class ChatClient {
 		clearTimeout(this.avatarIntros.get(key));
 		this.avatarIntros.delete(key);
 	}
-	/** Fragt nach Bildern, die hier fehlen (siehe requestMissingAvatars). */
-	scheduleAvatarCheck() {
-		if (this.botSigningKeyB64 || this.avatarCheckTimer || this.disposed) return;
+	/** -1 fehlt, 0 ist ein Bild aus der Zeit vor der Versionierung. */
+	groupAvatarSeq(id) {
+		const image = this.groupAvatars.get(id);
+		return image ? image.seq ?? 0 : -1;
+	}
+	syncsChatAvatar(id) {
+		return this.sessions.has(id) && !this.supersededDms.has(id) && (this.convTypes.get(id) === "group" || this.convTypes.get(id) === "channel" || this.isOwnBotChat(id));
+	}
+	/** Nach jeder Verbindung nur die Stände an die eigenen Geräte schicken. Eine
+	* Anfrage pro Gruppe würde bei jedem Tabwechsel alle Mitglieder erreichen. */
+	async compareChatAvatars() {
+		const self = this.selfConversationAnchor;
+		const session = self && this.sessions.get(self);
+		if (!self || !session || this.isSoloSession(session)) return;
+		const versions = [...this.sessions.keys()].filter((id) => id !== self && this.syncsChatAvatar(id)).map((id) => [id, this.groupAvatarSeq(id)]);
+		for (const part of splitBySize(versions, 48e3)) {
+			if (this.disposed || this.socketSuspended) return;
+			await this.sendControl(self, {
+				kind: "avatar_sync",
+				versions: Object.fromEntries(part)
+			});
+		}
+	}
+	/** Im Kanal dürfen Abonnenten nichts senden. Für Kanalbilder bleibt
+	* deshalb auch die Antwort in der zertifizierten Self-Konversation. */
+	answerChatAvatarSync(versions) {
+		if (!versions || typeof versions !== "object" || Array.isArray(versions)) return;
+		for (const [id, seq] of Object.entries(versions)) {
+			if (typeof seq !== "number" || !Number.isSafeInteger(seq) || seq < -1 || !this.syncsChatAvatar(id)) continue;
+			if (this.groupAvatarSeq(id) <= seq) continue;
+			const channel = this.convTypes.get(id) === "channel";
+			const key = channel ? `self-channel:${id}` : `group:${id}`;
+			if (Date.now() - (this.avatarSharedAt.get(key) ?? 0) < AVATAR_SHARED_RECENTLY_MS) continue;
+			this.shareAvatarSoon(key, () => this.reshareGroupAvatar(id, channel));
+		}
+	}
+	scheduleAvatarCheck(missing = true) {
+		if (this.botSigningKeyB64 || this.disposed) return;
+		this.checkMissingAvatars ||= missing;
+		if (this.avatarCheckTimer) return;
 		this.avatarCheckTimer = setTimeout(() => {
 			this.avatarCheckTimer = void 0;
-			if (this.resumeBuffer && !this.socketSuspended) return this.scheduleAvatarCheck();
+			if (this.socketSuspended || this.disposed) return;
+			if (this.resumeBuffer) return this.scheduleAvatarCheck(false);
+			for (const id of this.sessions.keys()) this.offerChannelAvatar(id);
+			this.compareChatAvatars().catch((error) => console.warn("Chatbilder nicht abgeglichen:", error));
+			if (!this.checkMissingAvatars) return;
+			this.checkMissingAvatars = false;
 			this.requestMissingAvatars().catch((error) => console.warn("Fehlende Profilbilder nicht angefragt:", error));
 		}, AVATAR_CHECK_DELAY_MS);
 	}
@@ -27207,19 +27933,32 @@ var ChatClient = class ChatClient {
 		await this.persistAvatarAnnounced();
 	}
 	/** Teilt das Gruppenbild erneut (frischer Blob), für später Hinzugefügte. */
-	async reshareGroupAvatar(conversationId) {
+	async reshareGroupAvatar(conversationId, viaSelf = false) {
 		const image = this.groupAvatars.get(conversationId);
-		if (!image) return;
+		const target = viaSelf ? this.selfConversationAnchor : conversationId;
+		if (!image || !target || !this.sessions.has(target) || this.disposed) return false;
 		try {
 			const ref = await this.uploadAvatarBlob(fromBase64(image.dataB64), image.mime);
-			await this.sendControl(conversationId, {
+			if (this.disposed || this.groupAvatars.get(conversationId) !== image) return false;
+			const payload = viaSelf ? {
+				kind: "channel_avatar",
+				id: conversationId
+			} : {
 				kind: "group_avatar",
 				sender: this.user.handle,
-				reshare: true,
+				reshare: true
+			};
+			await this.sendControl(target, {
+				...payload,
+				avatarSeq: image.seq ?? 0,
 				...ref
 			}, [ref.blobId]);
-			this.avatarSharedAt.set(`group:${conversationId}`, Date.now());
-		} catch {}
+			const key = viaSelf ? `self-channel:${conversationId}` : `group:${conversationId}`;
+			this.avatarSharedAt.set(key, Date.now());
+			return true;
+		} catch {
+			return false;
+		}
 	}
 	/** Frischer (oder <1h junger) Upload des eigenen Profilbilds. */
 	async uploadedAvatarRef(image) {
@@ -27257,8 +27996,11 @@ var ChatClient = class ChatClient {
 	*/
 	async noteAvatar(key, entry) {
 		const pending = this.pendingAvatars.get(key);
-		if ((pending?.at ?? 0) > entry.at && !pending?.reshare) return;
-		if (entry.reshare && (pending && !pending.reshare || this.groupAvatars.has(entry.conversationId))) return;
+		if (key.startsWith("group:")) {
+			const seq = pendingAvatarSeq(entry);
+			if (seq <= this.groupAvatarSeq(entry.conversationId) || seq < pendingAvatarSeq(pending)) return;
+			if (pending && seq === pendingAvatarSeq(pending) && !pending.tries && entry.reshare) return;
+		} else if ((pending?.at ?? 0) > entry.at) return;
 		this.pendingAvatars.set(key, {
 			...entry,
 			tries: 0
@@ -27299,12 +28041,15 @@ var ChatClient = class ChatClient {
 			entry.tries++;
 		}
 		if (this.disposed || this.pendingAvatars.get(key) !== entry) return;
-		if (entry.reshare && this.groupAvatars.has(entry.conversationId)) {} else if (image || !entry.ref) if (key.startsWith("user:")) await this.applyUserAvatar(key.slice(5), image, !entry.ref);
-		else await this.applyGroupAvatar(entry.conversationId, entry.seq ?? 0, image, entry.sender, entry.senderDeviceId ?? "", false, entry.at, entry.reshare);
+		if (image || !entry.ref) if (key.startsWith("user:")) await this.applyUserAvatar(key.slice(5), image, !entry.ref);
+		else await this.applyGroupAvatar(entry.conversationId, pendingAvatarSeq(entry), image, entry.sender, entry.senderDeviceId ?? "", false, entry.at, entry.reshare);
 		else if (entry.tries < AVATAR_LOAD_TRIES) {
 			await this.persistPendingAvatars();
 			return;
-		} else this.scheduleAvatarCheck();
+		} else {
+			if (key.startsWith("group:") && this.avatarAsked.delete(key)) await this.storage.setSetting(AVATARS_ASKED_SETTING, JSON.stringify(Object.fromEntries(this.avatarAsked)));
+			this.scheduleAvatarCheck();
+		}
 		if (this.pendingAvatars.get(key) === entry) this.pendingAvatars.delete(key);
 		await this.persistPendingAvatars();
 	}
@@ -27320,9 +28065,14 @@ var ChatClient = class ChatClient {
 		this.notifyAvatars();
 	}
 	async applyGroupAvatar(conversationId, seq, image, sender, senderDeviceId, own, ts = Date.now(), reshare = false) {
-		if (!image || this.groupAvatars.get(conversationId)?.dataB64 === image.dataB64) return;
-		this.groupAvatars.set(conversationId, image);
+		if (!image || seq <= this.groupAvatarSeq(conversationId)) return;
+		const previous = this.groupAvatars.get(conversationId);
+		this.groupAvatars.set(conversationId, {
+			...image,
+			seq
+		});
 		await this.persistAvatars();
+		if (previous?.dataB64 === image.dataB64 && previous.mime === image.mime) return;
 		this.notifyAvatars();
 		if (reshare) return;
 		const who = sender ?? t("Ein Mitglied");
@@ -27394,7 +28144,7 @@ var ChatClient = class ChatClient {
 			name: file.name,
 			mime: file.mime,
 			byteSize: file.bytes.length,
-			caption: caption?.trim() || void 0
+			caption: opts?.viewOnce ? void 0 : caption?.trim() || void 0
 		});
 		try {
 			const encrypted = await encryptFile(file.bytes);
@@ -27435,20 +28185,34 @@ var ChatClient = class ChatClient {
 			upload.end();
 		}
 	}
-	/**
-	* Liefert einen Anhang: aus dem lokalen Cache, sonst Download + Entschlüsselung.
-	* Der Server-Blob lebt nur bis zur Zustellung (Retention-GC), deshalb wird
-	* jeder erfolgreiche Download lokal weggeschrieben (WhatsApp-Muster).
-	*/
+	pendingDownloads = /* @__PURE__ */ new Set();
+	/** A prefetch and the viewer can both still be downloading when the message disappears. */
+	async discardMedia(blobId) {
+		for (const download of this.pendingDownloads) if (download.blobId === blobId) download.discarded = true;
+		await this.storage.deleteMedia(blobId);
+	}
+	/** Cache downloads locally because the server drops the blob after delivery. */
 	async downloadFile(attachment) {
-		const cached = await this.storage.getMedia(attachment.blobId);
-		if (cached) return cached;
-		const { download_url } = await getMediaUrl(this.config, this.deviceToken, attachment.blobId);
-		const response = await fetch(download_url);
-		if (!response.ok) throw new Error(t("Anhang-Download fehlgeschlagen: {status}", { status: response.status }));
-		const plaintext = await decryptFile(new Uint8Array(await response.arrayBuffer()), attachment.keyB64, attachment.ivB64, attachment.sha256B64);
-		await this.storage.saveMedia(attachment.blobId, plaintext);
-		return plaintext;
+		const download = {
+			blobId: attachment.blobId,
+			discarded: false
+		};
+		this.pendingDownloads.add(download);
+		try {
+			const cached = await this.storage.getMedia(attachment.blobId);
+			if (cached) return cached;
+			const { download_url } = await getMediaUrl(this.config, this.deviceToken, attachment.blobId);
+			const response = await fetch(download_url);
+			if (!response.ok) throw new Error(t("Anhang-Download fehlgeschlagen: {status}", { status: response.status }));
+			const plaintext = await decryptFile(new Uint8Array(await response.arrayBuffer()), attachment.keyB64, attachment.ivB64, attachment.sha256B64);
+			if (!download.discarded) {
+				await this.storage.saveMedia(attachment.blobId, plaintext);
+				if (download.discarded) await this.storage.deleteMedia(attachment.blobId);
+			}
+			return plaintext;
+		} finally {
+			this.pendingDownloads.delete(download);
+		}
 	}
 	/** Liegt der Anhang bereits im lokalen Cache? (Test-/Diagnose-Helfer) */
 	async mediaCached(blobId) {
@@ -27469,8 +28233,13 @@ var ChatClient = class ChatClient {
 				...push_preview === void 0 ? {} : { push_preview },
 				blob_ids: payload.kind === "file" ? [payload.blobId] : void 0
 			});
-			await this.storeSession(conversationId, newSession, ack.seq);
-			await this.emit(this.toChatMessage(conversationId, ack.seq, this.deviceId, true, payload));
+			try {
+				await this.storeSession(conversationId, newSession, ack.seq);
+				await this.emit(this.toChatMessage(conversationId, ack.seq, this.deviceId, true, payload));
+			} catch (cause) {
+				if (payload.kind !== "file") throw cause;
+				throw new FileDeliveredError(t("Anhang gesendet. Der lokale Verlauf konnte nicht gespeichert werden."), { cause });
+			}
 			return ack.seq;
 		});
 	}
@@ -27608,12 +28377,14 @@ var ChatClient = class ChatClient {
 		};
 	}
 	disconnect() {
+		this.botActivities.clear();
 		this.suspendAttempt++;
 		this.endSuspendWait?.();
 		this.resumeRun++;
 		this.endResumeAttempt?.();
 		this.wakeResumeRetry?.();
 		this.disposed = true;
+		clearTimeout(this.muteTimer);
 		clearTimeout(this.botRenewTimer);
 		clearTimeout(this.restoreRetryTimer);
 		this.clearOrphanDmTimers();
@@ -27625,7 +28396,8 @@ var ChatClient = class ChatClient {
 		this.transport?.disconnect();
 	}
 	async startFresh(credentials) {
-		const token = await this.loginOrRegister(credentials);
+		const { token, user } = await ChatClient.loginOrRegister(this.config, credentials);
+		this.user = user;
 		const identityKey = toBase64(crypto.getRandomValues(/* @__PURE__ */ new Uint8Array(32)));
 		const device = await registerDeviceWithinLimit(this.config, token, credentials.deviceName, identityKey);
 		this.deviceId = device.device.id;
@@ -28194,7 +28966,10 @@ var ChatClient = class ChatClient {
 		const { conversations } = await listConversations(this.config, this.deviceToken);
 		for (const conversation of conversations) {
 			if (stale()) return failed;
-			if (conversation.type === "channel") this.channelRoles.set(conversation.id, conversation.role);
+			if (conversation.type === "channel") {
+				this.channelRoles.set(conversation.id, conversation.role);
+				this.channelLastSeq.set(conversation.id, conversation.last_seq);
+			}
 			this.convTypes.set(conversation.id, conversation.type);
 			if (conversation.announcement !== void 0) this.announcements.set(conversation.id, conversation.announcement);
 			if (conversation.mls_epoch !== void 0) this.serverEpochs.set(conversation.id, conversation.mls_epoch);
@@ -28228,7 +29003,7 @@ var ChatClient = class ChatClient {
 		const comparedAt = Number(await this.storage.getSetting(GAP_SYNC_SETTING) || 0);
 		if (Date.now() - comparedAt > GAP_SYNC_INTERVAL_MS) this.scheduleGapSync();
 		const checkedAt = Number(await this.storage.getSetting(AVATAR_CHECK_SETTING) || 0);
-		if (Date.now() - checkedAt > AVATAR_CHECK_INTERVAL_MS) this.scheduleAvatarCheck();
+		this.scheduleAvatarCheck(Date.now() - checkedAt > AVATAR_CHECK_INTERVAL_MS);
 		for (const id of this.topicMetaStore.keys()) this.scheduleTopicsRequest(id);
 		if (failed.size === 0) {
 			await noteCatchUp(this.storage);
@@ -28400,23 +29175,23 @@ var ChatClient = class ChatClient {
 	async refreshRoles() {
 		const { conversations } = await listConversations(this.config, this.deviceToken);
 		for (const c of conversations) {
-			if (c.type === "channel") this.channelRoles.set(c.id, c.role);
+			if (c.type === "channel") {
+				this.channelRoles.set(c.id, c.role);
+				this.channelLastSeq.set(c.id, c.last_seq);
+			}
 			this.convTypes.set(c.id, c.type);
 			if (c.announcement !== void 0) this.announcements.set(c.id, c.announcement);
 		}
 		await this.persistConvTypes();
 	}
-	async loginOrRegister(credentials) {
-		const { tenant, handle, displayName, password } = credentials;
+	static async loginOrRegister(config, credentials) {
+		const { tenant, handle, displayName, password, devLogin } = credentials;
+		const login$1 = () => login(config, tenant, handle, password, devLogin);
 		try {
-			const result = await login(this.config, tenant, handle, password);
-			this.user = result.user;
-			return result.token;
+			return await login$1();
 		} catch {
-			await register(this.config, tenant, handle, displayName, password);
-			const result = await login(this.config, tenant, handle, password);
-			this.user = result.user;
-			return result.token;
+			await register(config, tenant, handle, displayName, password);
+			return login$1();
 		}
 	}
 	joinConversationChannel(conversationId) {
@@ -28577,7 +29352,8 @@ var ChatClient = class ChatClient {
 	}
 	/** Nur aus der Queue (oder queue-intern, z. B. Welcome-Nachzug) aufrufen. */
 	async processIncoming(envelope, live = false) {
-		if (envelope.sender_device_id === this.deviceId) return;
+		const membership = envelope.type === "members_added" || envelope.type === "member_joined";
+		if (envelope.sender_device_id === this.deviceId && !membership) return;
 		if (live && [
 			"app",
 			"receipt",
@@ -28591,6 +29367,7 @@ var ChatClient = class ChatClient {
 			} else if (envelope.type === "receipt") await this.handleReceipt(envelope);
 			else if (envelope.type === "mls_commit") await this.handleCommit(envelope);
 			else if (envelope.type === "control") await this.handleControl(envelope);
+			else if (envelope.type === "members_added") await this.recordMembership(envelope, membersAddedText(envelope, this.user.id));
 			else if (envelope.type === "member_joined") await this.handleMemberJoined(envelope);
 			else if (envelope.type === "device_joined") await this.handleDeviceJoined(envelope);
 			else if (envelope.type === "handle_changed") await this.handleHandleChanged(envelope);
@@ -28754,15 +29531,6 @@ var ChatClient = class ChatClient {
 		for (const missed of envelopes) await this.processIncoming(missed);
 		if ((replacesSolo || wasSuperseded) && this.convTypes.get(envelope.conversation_id) === "dm") this.backfillDm(envelope.conversation_id).catch(() => {});
 		else if (reinit) this.backfillDm(envelope.conversation_id, lastRead).catch(() => {});
-		if (this.convTypes.get(envelope.conversation_id) === "group") await this.emit({
-			conversationId: envelope.conversation_id,
-			seq: envelope.seq,
-			text: t("Du bist der Gruppe beigetreten"),
-			senderDeviceId: this.deviceId,
-			own: true,
-			ts: Date.parse(envelope.inserted_at) || Date.now(),
-			system: true
-		});
 		await this.storage.setSetting(GAP_SYNC_SETTING, "");
 		this.scheduleGapSync();
 		if (existing) this.introduceAvatar(envelope.conversation_id);
@@ -28804,7 +29572,11 @@ var ChatClient = class ChatClient {
 	async applyAppPayload(conversationId, envelope, { payload, message }, options) {
 		if ("topic" in payload && normalizeTopic(payload.topic)) this.scheduleTopicsRequest(conversationId);
 		this.learnDmPeer(conversationId, envelope.sender_handle);
-		await this.emit(message, envelope.sender_user_id, options);
+		const viewOnceCaption = payload.kind === "file" && payload.view_once && !message.own && typeof payload.caption === "string" ? payload.caption : void 0;
+		await this.emit(message, envelope.sender_user_id, {
+			...options,
+			viewOnceCaption
+		});
 		if (payload.kind === "system" && !options.silent) await this.handleSystemPayload(conversationId, payload, {
 			deviceId: envelope.sender_device_id,
 			userId: envelope.sender_user_id
@@ -28906,21 +29678,37 @@ var ChatClient = class ChatClient {
 		if (!key) return false;
 		return groupLeaves(session).some((leaf) => leaf.identity === deviceId && leaf.cert !== void 0 && leaf.cert.userId === sender.userId && verifyDeviceCert(leaf.cert, key, deviceId, leaf.signaturePublicKeyB64));
 	}
+	async recordMembership(envelope, text) {
+		const { conversation_id: conversationId, seq } = envelope;
+		const cleared = (await this.clearedHistory())[conversationId] ?? 0;
+		if (seq <= Math.max(cleared, this.deletedConversations()[conversationId] ?? 0)) return;
+		if ((await this.storage.loadMessages(conversationId)).some((m) => m.seq === seq)) return;
+		await this.emit({
+			conversationId,
+			seq,
+			text,
+			senderDeviceId: envelope.sender_device_id,
+			own: envelope.sender_user_id === this.user.id,
+			ts: Date.parse(envelope.inserted_at) || Date.now(),
+			system: true
+		});
+	}
 	/** Tritt über einen Einladungslink bei; die Aufnahme (Welcome) folgt vom Admin. */
 	async joinViaInvite(token) {
-		const { conversation } = await joinInvite(this.config, this.deviceToken, token);
+		const { conversation, member_joined } = await joinInvite(this.config, this.deviceToken, token);
 		this.convTypes.set(conversation.id, conversation.type);
 		this.persistConvTypes();
+		if (member_joined) await this.handleEnvelope(member_joined);
 		return conversation.id;
 	}
 	inviteToken(conversationId) {
 		return getInvite(this.config, this.deviceToken, conversationId).then((r) => r.invite_token);
 	}
-	createInvite(conversationId) {
-		return createInvite(this.config, this.deviceToken, conversationId).then((r) => r.invite_token);
+	createInvite(conversationId, expectedToken = null) {
+		return createInvite(this.config, this.deviceToken, conversationId, expectedToken).then((r) => r.invite_token);
 	}
-	async revokeInvite(conversationId) {
-		await revokeInvite(this.config, this.deviceToken, conversationId);
+	async revokeInvite(conversationId, expectedToken) {
+		await revokeInvite(this.config, this.deviceToken, conversationId, expectedToken);
 	}
 	/**
 	* SERVER-generiertes Beitritts-Envelope (Invite): System-Pill für alle;
@@ -28929,6 +29717,10 @@ var ChatClient = class ChatClient {
 	*/
 	async handleMemberJoined(envelope) {
 		const conversationId = envelope.conversation_id;
+		if (envelope.sender_user_id === this.user.id) {
+			await this.recordMembership(envelope, t("Du bist über den Einladungslink beigetreten."));
+			return;
+		}
 		if (!this.sessions.has(conversationId)) return;
 		if (this.alreadyProcessed(envelope)) return;
 		let handle;
@@ -29202,7 +29994,7 @@ var ChatClient = class ChatClient {
 	}
 	async claimAndAddDevices(conversationId, handle, logContext, backfill = false) {
 		if (this.supersededDms.has(conversationId)) return;
-		if (this.botSigningKeyB64 && this.convTypes.get(conversationId) === "channel") return;
+		if (this.botSigningKeyB64 && ["channel", "group"].includes(this.convTypes.get(conversationId) ?? "")) return;
 		const existing = this.sessions.get(conversationId);
 		const present = existing ? groupMembers(existing).map((m) => m.identity) : [];
 		const claim = await claimKeyPackages(this.config, this.deviceToken, handle, present);
@@ -29410,7 +30202,9 @@ var ChatClient = class ChatClient {
 			"history_request",
 			"history_offer",
 			"gap_request",
-			"gap_offer"
+			"gap_offer",
+			"avatar_sync",
+			"channel_avatar"
 		].includes(payload.kind ?? "")) {
 			if (options.silent) return;
 			const sendingLeaf = options.silent === false ? options.sender : void 0;
@@ -29423,6 +30217,22 @@ var ChatClient = class ChatClient {
 				if (payload.to && payload.to !== this.deviceId) return;
 				if (await this.storage.getSetting("history_sync_pending") === "1") return;
 				this.serveHistoryRequest(conversationId).catch((error) => console.warn("History-Request nicht bedienbar:", error));
+			} else if (payload.kind === "avatar_sync") this.answerChatAvatarSync(payload.versions);
+			else if (payload.kind === "channel_avatar") {
+				const id = payload.id;
+				const seq = payload.avatarSeq;
+				const ref = completeAvatarRef(payload);
+				if (typeof id !== "string" || !this.sessions.has(id) || this.convTypes.get(id) !== "channel" || !ref) return;
+				const latest = Math.max(this.lastSeq.get(id) ?? 0, this.channelLastSeq.get(id) ?? 0);
+				if (typeof seq !== "number" || !Number.isSafeInteger(seq) || seq < 0 || seq > latest) return;
+				if (seq >= this.groupAvatarSeq(id)) this.cancelAvatarIntro(`self-channel:${id}`);
+				await this.noteAvatar(`group:${id}`, {
+					conversationId: id,
+					at: Date.parse(envelope.inserted_at) || Date.now(),
+					reshare: true,
+					avatarSeq: seq,
+					ref
+				});
 			} else if (payload.kind === "gap_request") this.answerGapRequest(conversationId, sender, payload.id, payload.digests);
 			else if (payload.kind === "gap_offer") this.importGapOffer(payload.id, payload.records, payload.topic_metas, payload.topics_modes).catch((error) => console.warn("Fehlende Nachrichten nicht übernommen:", error));
 			else this.consumeHistoryOffer(payload).catch((error) => console.warn("History-Offer nicht verarbeitbar:", error));
@@ -29481,14 +30291,20 @@ var ChatClient = class ChatClient {
 			const ref = completeAvatarRef(payload);
 			if (ref) {
 				const at = Date.parse(envelope.inserted_at) || Date.now();
-				this.cancelAvatarIntro(`group:${conversationId}`);
-				this.avatarSharedAt.set(`group:${conversationId}`, at);
+				const reshare = payload.reshare === true;
+				const seq = reshare ? payload.avatarSeq ?? 0 : envelope.seq;
+				if (typeof seq !== "number" || !Number.isSafeInteger(seq) || seq < 0 || seq > envelope.seq) return;
+				if (seq >= this.groupAvatarSeq(conversationId)) {
+					this.cancelAvatarIntro(`group:${conversationId}`);
+					this.avatarSharedAt.set(`group:${conversationId}`, at);
+				}
 				await this.noteAvatar(`group:${conversationId}`, {
 					conversationId,
 					at,
-					reshare: payload.reshare === true,
+					reshare,
 					ref,
 					seq: envelope.seq,
+					avatarSeq: seq,
 					sender: payload.sender,
 					senderDeviceId: sender
 				});
@@ -29496,7 +30312,11 @@ var ChatClient = class ChatClient {
 			return;
 		}
 		if (payload.kind === "title") {
-			if (typeof payload.title === "string" && payload.title.trim()) await this.applyTitle(conversationId, envelope.seq, payload.title.trim(), payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
+			if (typeof payload.title === "string" && payload.title.trim()) await this.applyTitle(conversationId, envelope.seq, payload.title.trim(), payload.sender, sender, false, {
+				initial: payload.initial === true,
+				ts: Date.parse(envelope.inserted_at) || Date.now(),
+				silent: options.silent
+			});
 			return;
 		}
 		if (payload.kind === "topic_meta") {
@@ -29566,6 +30386,10 @@ var ChatClient = class ChatClient {
 			if (typeof payload.description === "string") await this.applyDescription(conversationId, envelope.seq, payload.description.trim(), payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
 			return;
 		}
+		if (payload.kind === "bot_activity") {
+			if (!options.silent && this.isOwnBotChat(conversationId) && envelope.sender_handle && envelope.sender_handle === this.dmPeers.get(conversationId)) this.botActivities.receive(conversationId, payload.activity, envelope.inserted_at);
+			return;
+		}
 		if (payload.kind === "timer") {
 			if (typeof payload.seconds === "number" && payload.seconds >= 0) await this.applyTimer(conversationId, envelope.seq, payload.seconds, payload.sender, sender, false, Date.parse(envelope.inserted_at) || Date.now(), options.silent);
 			return;
@@ -29613,12 +30437,13 @@ var ChatClient = class ChatClient {
 	*/
 	async applyEdit(conversationId, targetSeq, senderDeviceId, text, markdown, seq, closeActions, by = {}) {
 		await this.updateRecord(conversationId, targetSeq, senderDeviceId, by.userId, seq, (record) => {
-			if (record.deleted) return void 0;
+			if (record.deleted || !canApplyCaptionEdit(record, text)) return void 0;
 			const unlimited = !!this.botSigningKeyB64 || !record.own && this.isOwnBotChat(conversationId) || closeActions && !!record.actions;
 			if (by.at && !unlimited && !withinEditWindow(record.ts, by.at - EDIT_GRACE_MS)) return void 0;
 			return {
 				...record,
 				text,
+				...record.file ? { caption: text } : {},
 				markdown,
 				edited: true,
 				...closeActions && record.actions ? closeActionsAt(record, seq) : {}
@@ -29641,6 +30466,7 @@ var ChatClient = class ChatClient {
 				actions: void 0,
 				actionReply: void 0,
 				caption: void 0,
+				viewOnceCaption: void 0,
 				markdown: void 0,
 				unsupported: void 0,
 				deleted: true
@@ -29656,7 +30482,7 @@ var ChatClient = class ChatClient {
 	async deleteMediaUnlessReferenced(blobId) {
 		for (const posts of this.statuses.values()) if (posts.some((p) => p.file?.blobId === blobId)) return;
 		for (const id of this.conversationIds()) if ((await this.storage.loadMessages(id)).some((r) => r.file?.blobId === blobId)) return;
-		await this.storage.deleteMedia(blobId).catch(() => {});
+		await this.discardMedia(blobId).catch(() => {});
 	}
 	/**
 	* The author may change a message from any of their devices. The account comes from the server
@@ -29904,25 +30730,29 @@ var ChatClient = class ChatClient {
 		this.pendingTrustReviews.delete(conversationId);
 		await this.persistDeviceTrust();
 	}
-	/**
-	* Reviews leaves of the chat against the members' account keys (deviceTrust.ts) and writes the
-	* notices into the timeline at `seq`. Adopts the result in memory only once they are stored; the
-	* caller persists it.
-	*/
-	async reviewLeavesWithMembers(conversationId, group, seq, ts, members, type) {
-		const reviewed = this.reviewedLeaves.get(conversationId) ?? /* @__PURE__ */ new Set();
+	checkDevices(conversationId, group, members, type, reviewed) {
 		const pinned = new Map(this.pinnedAccountKeys);
+		const acknowledged = this.acknowledgedAccountKeys.get(conversationId) ?? /* @__PURE__ */ new Map();
 		const result = reviewLeaves({
 			...group,
 			reviewed,
 			ownUserId: this.user.id,
 			members,
 			pinned,
-			acknowledged: this.acknowledgedAccountKeys.get(conversationId) ?? /* @__PURE__ */ new Map(),
+			acknowledged,
 			allowedUserIds: this.allowedChatUserIds(conversationId, type)
 		});
-		const remembered = /* @__PURE__ */ new Set([...pinned.keys(), ...this.acknowledgedAccountKeys.get(conversationId)?.keys() ?? []]);
-		const texts = result.notices.map((notice) => trustNoticeText(notice, noticeBot(notice, members, type, remembered)));
+		const remembered = /* @__PURE__ */ new Set([...pinned.keys(), ...acknowledged.keys()]);
+		return {
+			pinned,
+			result,
+			texts: reviewNoticeTexts(result.notices, members, type, remembered)
+		};
+	}
+	/** Adopt the review only once its notices are stored. The caller persists the result. */
+	async reviewLeavesWithMembers(conversationId, group, seq, ts, members, type) {
+		const reviewed = this.reviewedLeaves.get(conversationId) ?? /* @__PURE__ */ new Set();
+		const { pinned, result, texts } = this.checkDevices(conversationId, group, members, type, reviewed);
 		if (!await this.emitTrustNotices(conversationId, seq, ts, texts)) throw new Error("Security notice not stored, nothing adopted");
 		for (const [userId, key] of result.pinned) if (pinned.get(userId) !== key) this.pinnedAccountKeys.set(userId, key);
 		this.acknowledgedAccountKeys.set(conversationId, result.acknowledged);
@@ -30434,6 +31264,7 @@ var ChatClient = class ChatClient {
 			actions: message.actions,
 			actionReply: message.actionReply,
 			caption: message.caption,
+			...options.viewOnceCaption ? { viewOnceCaption: options.viewOnceCaption } : {},
 			unsupported: message.unsupported,
 			expiresAt
 		});
@@ -30673,6 +31504,12 @@ function parseCommand(line) {
 			topic: raw.topic ?? void 0,
 			replyTo: typeof raw.replyTo === "number" ? raw.replyTo : void 0
 		};
+		case "activity": return {
+			id,
+			cmd: raw.cmd,
+			conversationId: str(raw.conversationId, "conversationId"),
+			activity: raw.activity
+		};
 		case "typing":
 		case "info": return {
 			id,
@@ -30806,6 +31643,10 @@ function openFileStorage(dir, profile) {
 		loadMessages: async (id) => [...messages.values()].filter((m) => m.conversationId === id).sort((a, b) => a.seq - b.seq),
 		saveMessage: async (r) => {
 			messages.set(`${r.conversationId}:${r.seq}`, r);
+			persist();
+		},
+		deleteMessage: async (id, seq) => {
+			messages.delete(`${id}:${seq}`);
 			persist();
 		},
 		deleteExpired: async (now) => {
@@ -34667,6 +35508,9 @@ var Bridge = class {
 			case "suggest":
 				await this.need().sendSuggestion(cmd.conversationId, cmd.seq, cmd.text);
 				return {};
+			case "activity":
+				await this.need().sendBotActivity(cmd.conversationId, cmd.activity);
+				return {};
 			case "typing":
 				this.need().notifyTyping(cmd.conversationId);
 				return {};
@@ -35676,27 +36520,40 @@ var NotifyService = class {
 		if (count > 0) this.deps.log(`${count} Meldung(en) verworfen: ${reason}`);
 	}
 	/**
-	* Kanäle, in die der Bot schreiben darf. Bots kommen nur über «Dienst-Bot
-	* hinzufügen» in einen Kanal und sind dort immer Publisher; die DM mit dem
-	* Besitzer zählt nicht. Verbunden: aktueller Stand, sonst der zuletzt gespeicherte.
+	* Schreibbare Kanäle und Gruppen ohne Ankündigungsmodus, nie die DM mit dem Besitzer.
+	* Verbunden: aktueller Stand, sonst der zuletzt gespeicherte.
 	*/
 	knownConversations() {
 		const outbox = this.outbox;
 		if (!outbox) return [];
 		const client = this.client;
 		if (client) {
-			const list = client.conversationIds().filter((id) => client.conversationType(id) === "channel").map((id) => ({
-				id,
-				title: client.conversationTitle(id) ?? "",
-				type: "channel",
-				topics: Object.entries(client.topicMetas(id)).filter(([, meta]) => !meta.closed).map(([topic, meta]) => ({
-					id: topic,
-					title: meta.title ?? ""
-				}))
-			})).sort((a, b) => a.title.localeCompare(b.title) || a.id.localeCompare(b.id));
+			const list = client.conversationIds().flatMap((id) => {
+				const type = client.conversationType(id);
+				if (type !== "channel" && !(type === "group" && !client.announcementMode(id))) return [];
+				return [{
+					id,
+					title: client.conversationTitle(id) ?? "",
+					type,
+					topics: type === "group" ? [] : Object.entries(client.topicMetas(id)).filter(([, meta]) => !meta.closed).map(([topic, meta]) => ({
+						id: topic,
+						title: meta.title ?? ""
+					}))
+				}];
+			}).sort((a, b) => a.title.localeCompare(b.title) || a.id.localeCompare(b.id));
 			outbox.rememberConversations(list);
 		}
 		return outbox.conversations;
+	}
+	async lostAccess(client, id, error) {
+		if (error instanceof ChannelError && error.detail.reason === "not_a_publisher") return true;
+		if (client.conversationType(id) !== "group") return false;
+		try {
+			await client.listMembers(id);
+			return false;
+		} catch (e) {
+			return e instanceof ApiError && e.status === 404;
+		}
 	}
 	kickDrain() {
 		if (!this.draining) this.draining = this.drain().finally(() => this.draining = null);
@@ -35709,8 +36566,8 @@ var NotifyService = class {
 			outbox.prune(now);
 			const item = outbox.peek();
 			if (!item) return;
-			if (!client.conversationIds().includes(item.conversationId)) {
-				this.deps.log(`Meldung ${item.id} verworfen: Der Bot ist nicht mehr im Kanal ${item.conversationId}`);
+			if (!this.knownConversations().some((entry) => entry.id === item.conversationId)) {
+				this.deps.log(`Meldung ${item.id} verworfen: Der Bot hat kein Schreibrecht mehr in ${item.conversationId}`);
 				outbox.remove(item.id);
 				continue;
 			}
@@ -35725,6 +36582,11 @@ var NotifyService = class {
 				outbox.remove(item.id);
 				this.deps.log(`Meldung ${item.id} zugestellt (seq ${seq})`);
 			} catch (err) {
+				if (await this.lostAccess(client, item.conversationId, err)) {
+					this.deps.log(`Meldung ${item.id} verworfen: kein Schreibrecht mehr in ${item.conversationId}`);
+					outbox.remove(item.id);
+					continue;
+				}
 				this.deps.log(`Meldung ${item.id} nicht zugestellt:`, err instanceof Error ? err.message : err);
 				clearTimeout(this.drainTimer);
 				this.drainTimer = setTimeout(() => this.kickDrain(), DELIVERY_RETRY_MS);
@@ -35791,13 +36653,13 @@ function parseSend(body) {
 	};
 }
 /**
-* Kanal über die ID, sonst über den Titel, aber nur wenn er eindeutig ist. Die
+* Gruppe oder Kanal über die ID, Kanal auch über den Titel, aber nur wenn er eindeutig ist. Die
 * Bridge rät nie: Bei mehreren oder keinem Treffer gibt es einen Fehler.
 */
 function resolveConversation(known, ref) {
 	const byId = known.find((c) => c.id === ref);
 	if (byId) return byId;
-	const byTitle = known.filter((c) => c.title.trim() !== "" && c.title.trim() === ref);
+	const byTitle = known.filter((c) => c.type === "channel" && c.title.trim() !== "" && c.title.trim() === ref);
 	if (byTitle.length === 1) return byTitle[0];
 	if (byTitle.length > 1) return {
 		status: 409,

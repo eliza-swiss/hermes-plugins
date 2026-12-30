@@ -355,6 +355,26 @@ lokalen Verlauf des Bots mit. Bei Dateien zählt die Bildunterschrift. Die Nachr
 im selben Thema verfügbar sein. Gelöschte und abgelaufene Nachrichten, Einmalansichten und
 Systemmeldungen werden nicht zitiert. Fehlt das Zitat, erhält Hermes deine Antwort trotzdem.
 
+## Modell und Unteragenten beim Antworten
+
+Neben den drei Punkten siehst du das Modell, das Hermes für deine Anfrage aufruft.
+Wechselt Hermes das Modell, aktualisiert sich der Name beim nächsten gemeldeten Aufruf.
+Was ein externer Anbieter intern auswählt, kann Hermes dabei nicht immer erkennen.
+
+Sind Unteragenten beteiligt, tippe auf die Anzahl. Du siehst für jeden Unteragenten eine
+kurze Aufgabe, das gemeldete Modell und den Stand. Hermes meldet den Abschluss paralleler
+Aufgaben teilweise erst gemeinsam. Die Anzeige gehört zum jeweiligen Thema und verschwindet,
+wenn Hermes die Bearbeitung beendet. Laufen nach der Antwort noch Unteragenten im Hintergrund,
+bleibt die Anzeige bis zu deren Abschluss sichtbar. Fehlt eine Abschlussmeldung, endet sie
+nach zehn Minuten ohne weitere Aktivität. Sie zeigt höchstens 64 Unteragenten pro Anfrage.
+
+Das Plugin sendet die Angaben als verschlüsselte Kontrollnachrichten an deinen Direktchat.
+Für die Aufgabe nutzt es die erste Zeile des von Hermes gefilterten Arbeitsauftrags
+(bis zu 100 Zeichen). Fehlt der Filter, verwendet es nur die Rolle. Es gibt keinen eigenen
+Eintrag im Verlauf. Bei einem Verbindungsabbruch verschwindet die Anzeige spätestens
+50 Sekunden nach dem letzten Stand. Ohne passende Hermes-Ereignisse oder mit älteren
+Chat-Apps bleiben die drei Punkte.
+
 ## Modell auswählen
 
 Sende `/model` im gewünschten Thema. Wähle zuerst den Anbieter und dann das Modell. Bei nur
@@ -477,3 +497,8 @@ mit einer Chat-ID (`eliza-chat:<conv>`) zeigen noch auf den alten Chat und sind 
 Ab 0.10.0 bleibt die Kopplung erhalten. Aktualisiere das Plugin wie unter «Plugin aktualisieren».
 Schalte bei Bedarf vor dem Neustart die Funktion unter «Vorschlag für die nächste Nachricht»
 ein. Ältere Chat-Clients ignorieren Vorschläge.
+
+**Update auf 0.12.0 (Modell und Unteragenten)**
+
+Aktualisiere Plugin und Chat-App für die neue Anzeige. Die Kopplung bleibt erhalten.
+Die bestehende Modellauswahl und die Einstellungen für Unteragenten gelten weiterhin.
