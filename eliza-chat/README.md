@@ -358,11 +358,13 @@ Systemmeldungen werden nicht zitiert. Fehlt das Zitat, erhält Hermes deine Antw
 ## Modell und Unteragenten beim Antworten
 
 Neben den drei Punkten siehst du das Modell, das Hermes für deine Anfrage aufruft.
-Wechselt Hermes das Modell, aktualisiert sich der Name beim nächsten gemeldeten Aufruf.
+Meldet Hermes eine Denkstufe, steht sie neben dem Modellnamen, etwa `GPT-5.4 · high`.
+Die Stufe gibt an, welche Denkintensität Hermes beim Anbieter anfordert. Sie wird bei jedem
+Aufruf aktualisiert. Fehlt die Stufe oder kürzt Hermes die Angaben, siehst du nur das Modell.
 Was ein externer Anbieter intern auswählt, kann Hermes dabei nicht immer erkennen.
 
 Sind Unteragenten beteiligt, tippe auf die Anzahl. Du siehst für jeden Unteragenten eine
-kurze Aufgabe, das gemeldete Modell und den Stand. Hermes meldet den Abschluss paralleler
+kurze Aufgabe, das gemeldete Modell mit seiner eigenen Denkstufe und den Stand. Hermes meldet den Abschluss paralleler
 Aufgaben teilweise erst gemeinsam. Die Anzeige gehört zum jeweiligen Thema und verschwindet,
 wenn Hermes die Bearbeitung beendet. Laufen nach der Antwort noch Unteragenten im Hintergrund,
 bleibt die Anzeige bis zu deren Abschluss sichtbar. Fehlt eine Abschlussmeldung, endet sie
@@ -502,3 +504,8 @@ ein. Ältere Chat-Clients ignorieren Vorschläge.
 
 Aktualisiere Plugin und Chat-App für die neue Anzeige. Die Kopplung bleibt erhalten.
 Die bestehende Modellauswahl und die Einstellungen für Unteragenten gelten weiterhin.
+
+**Update auf 0.13.0 (Denkintensität)**
+
+Aktualisiere Plugin und Chat-App, damit du die angeforderte Denkstufe beim Antworten auch
+für Unteragenten siehst. Die Kopplung bleibt erhalten.

@@ -1,7 +1,7 @@
 name: eliza-chat
 label: ELIZA Chat
 kind: platform
-version: 0.12.0
+version: 0.13.0
 provides_hooks: [pre_llm_call, pre_api_request, subagent_start, subagent_stop]
 requires_hermes: ">=0.23"
 description: >

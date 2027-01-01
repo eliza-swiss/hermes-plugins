@@ -2728,13 +2728,25 @@ function normalizeTopicsMode(raw) {
 }
 //#endregion
 //#region ../core/src/chat/botActivity.ts
+var efforts = [
+	"none",
+	"minimal",
+	"low",
+	"medium",
+	"high",
+	"xhigh",
+	"max"
+];
+function parseEffort(value) {
+	return efforts.find((effort) => effort === value);
+}
 function label(value) {
 	return typeof value === "string" && !!value.trim() && value.length <= 240 && !/[\p{Cc}\p{Bidi_Control}]/u.test(value);
 }
 /** Ausschliesslich Anzeigedaten übernehmen, keine Hermes-Sitzungen oder Werkzeugaufrufe. */
 function parseBotActivity(raw) {
 	if (!raw || typeof raw !== "object") return;
-	const { topic, request, model, children, done } = raw;
+	const { topic, request, model, effort, children, done } = raw;
 	if (topic !== void 0 && !normalizeTopic(topic)) return;
 	if (!Number.isSafeInteger(request) || !request || request < 1) return;
 	if (done === true) return {
@@ -2754,13 +2766,15 @@ function parseBotActivity(raw) {
 		agents.push({
 			task: child.task,
 			model: child.model,
-			status: child.status
+			status: child.status,
+			effort: child.model ? parseEffort(child.effort) : void 0
 		});
 	}
 	return {
 		topic,
 		request,
 		model,
+		effort: parseEffort(effort),
 		children: agents
 	};
 }

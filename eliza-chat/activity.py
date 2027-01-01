@@ -17,6 +17,32 @@ def _label(value) -> str:
 
 
 BACKGROUND_IDLE_SECONDS = 600
+EFFORTS = ("none", "minimal", "low", "medium", "high", "xhigh", "max")
+EFFORT_PATHS = (
+    ("extra_body", "extra_body", "google", "thinking_config", "thinking_level"),
+    ("extra_body", "thinking_config", "thinkingLevel"),
+    ("extra_body", "reasoning", "effort"),
+    ("extra_body", "reasoning_effort"),
+    ("reasoning", "effort"),
+    ("reasoning_effort",),
+    ("output_config", "effort"),
+)
+
+
+def _effort(request):
+    # Nur die Stufe aus strukturierten Anbieterfeldern lesen. Eine gekürzte
+    # Vorschau kann beliebigen Nachrichtentext enthalten und bleibt unberührt.
+    if not isinstance(request, dict) or request.get("_truncated"):
+        return ""
+    for path in EFFORT_PATHS:
+        value = request.get("body")
+        for key in path:
+            if not isinstance(value, dict) or key not in value:
+                break
+            value = value[key]
+        else:
+            return value if value in EFFORTS else ""
+    return ""
 
 
 class Activity:
@@ -28,6 +54,7 @@ class Activity:
             self.key["topic"] = topic
         self.loop = asyncio.get_running_loop()
         self.model = ""
+        self.effort = ""
         self.children = {}
         self.changed = asyncio.Event()
         self.closed = False
@@ -45,13 +72,13 @@ class Activity:
             self.closed = True
         self.changed.set()
 
-    def update(self, session, model="", task="", status=""):
+    def update(self, session, model="", task="", status="", effort=""):
         if self.closed:
             return
         if session is None:
-            if not model or self.model == model:
+            if not model or (self.model, self.effort) == (model, effort):
                 return
-            self.model = model
+            self.model, self.effort = model, effort
         else:
             if not session or (session not in self.children and len(self.children) >= 64):
                 return
@@ -61,6 +88,10 @@ class Activity:
             before = child.copy()
             if model:
                 child["model"] = model
+                if effort:
+                    child["effort"] = effort
+                else:
+                    child.pop("effort", None)
             if task:
                 child["task"] = task
             if status in ("completed", "failed", "interrupted"):
@@ -86,6 +117,8 @@ class Activity:
                 data["done"] = True
             else:
                 data.update(model=self.model, children=[dict(c) for c in self.children.values()])
+                if self.effort:
+                    data["effort"] = self.effort
                 if self.background_until is not None and all(c["status"] != "running" for c in self.children.values()):
                     # Noch den letzten Stand senden, danach die Blase schliessen.
                     self.closed = True
@@ -122,19 +155,19 @@ def finish(*, success):
         activity.finish(success)
 
 
-def _update(session, *, model="", task="", status=""):
+def _update(session, *, model="", task="", status="", effort=""):
     activity = _current.get()
     if activity and not activity.closed:
-        activity.loop.call_soon_threadsafe(activity.update, session, model, task, status)
+        activity.loop.call_soon_threadsafe(activity.update, session, model, task, status, effort)
 
 
-def _model(platform="", session_id="", model="", **_):
+def _model(platform="", session_id="", model="", request=None, **_):
     if not _current.get():
         return
     if platform == "eliza-chat":
-        _update(None, model=_label(model))
+        _update(None, model=_label(model), effort=_effort(request))
     elif platform == "subagent" and session_id:
-        _update(session_id, model=_label(model))
+        _update(session_id, model=_label(model), effort=_effort(request))
 
 
 def _stop(child_session_id="", child_status="", **_):
