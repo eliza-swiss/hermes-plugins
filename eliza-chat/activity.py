@@ -7,6 +7,7 @@ from contextvars import ContextVar
 from typing import Optional
 
 _current: ContextVar[Optional[Activity]] = ContextVar("eliza_activity", default=None)
+_pending_effort = ContextVar("eliza_pending_effort", default=None)
 
 
 def _label(value) -> str:
@@ -29,13 +30,9 @@ EFFORT_PATHS = (
 )
 
 
-def _effort(request):
-    # Nur die Stufe aus strukturierten Anbieterfeldern lesen. Eine gekürzte
-    # Vorschau kann beliebigen Nachrichtentext enthalten und bleibt unberührt.
-    if not isinstance(request, dict) or request.get("_truncated"):
-        return ""
+def _body_effort(body):
     for path in EFFORT_PATHS:
-        value = request.get("body")
+        value = body
         for key in path:
             if not isinstance(value, dict) or key not in value:
                 break
@@ -43,6 +40,14 @@ def _effort(request):
         else:
             return value if value in EFFORTS else ""
     return ""
+
+
+def _remember_effort(platform="", session_id="", model="", api_request_id="", request=None, **_):
+    # Hermes kürzt grosse API-Aufrufe vor pre_api_request. Nur Kennung und
+    # Stufe im Auftragskontext merken, die Anfrage unverändert lassen.
+    if _current.get() and platform in ("eliza-chat", "subagent") and api_request_id:
+        key = (platform, session_id, model, api_request_id)
+        _pending_effort.set((key, _body_effort(request)))
 
 
 class Activity:
@@ -142,6 +147,7 @@ class Activity:
 
 def begin(adapter, event):
     _current.set(None)
+    _pending_effort.set(None)
     seq = str(event.message_id or "")
     if (event.source.chat_id == adapter._dm and seq.isdecimal() and
             getattr(adapter.config, "typing_indicator", True)):
@@ -151,6 +157,7 @@ def begin(adapter, event):
 def finish(*, success):
     activity = _current.get()
     _current.set(None)
+    _pending_effort.set(None)
     if activity:
         activity.finish(success)
 
@@ -161,13 +168,23 @@ def _update(session, *, model="", task="", status="", effort=""):
         activity.loop.call_soon_threadsafe(activity.update, session, model, task, status, effort)
 
 
-def _model(platform="", session_id="", model="", request=None, **_):
+def _model(platform="", session_id="", model="", request=None, api_request_id="", middleware_trace=None, **_):
     if not _current.get():
         return
+    effort = ""
+    if isinstance(request, dict):
+        if not request.get("_truncated"):
+            effort = _body_effort(request.get("body"))
+        elif api_request_id and not middleware_trace:
+            # Bei einer Umschreibung durch andere Plugins könnte die Stufe
+            # inzwischen abweichen. Nie Text aus der Vorschau auswerten.
+            pending = _pending_effort.get()
+            if pending and pending[0] == (platform, session_id, model, api_request_id):
+                effort = pending[1]
     if platform == "eliza-chat":
-        _update(None, model=_label(model), effort=_effort(request))
+        _update(None, model=_label(model), effort=effort)
     elif platform == "subagent" and session_id:
-        _update(session_id, model=_label(model), effort=_effort(request))
+        _update(session_id, model=_label(model), effort=effort)
 
 
 def _stop(child_session_id="", child_status="", **_):
@@ -189,6 +206,8 @@ def register(ctx):
             task = ""
         _update(child_session_id, task=task or _label(child_role))
 
+    if hasattr(ctx, "register_middleware"):
+        ctx.register_middleware("llm_request", _remember_effort)
     ctx.register_hook("pre_llm_call", _model)
     ctx.register_hook("pre_api_request", _model)
     ctx.register_hook("subagent_start", start)

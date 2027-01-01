@@ -360,7 +360,7 @@ Systemmeldungen werden nicht zitiert. Fehlt das Zitat, erhält Hermes deine Antw
 Neben den drei Punkten siehst du das Modell, das Hermes für deine Anfrage aufruft.
 Meldet Hermes eine Denkstufe, steht sie neben dem Modellnamen, etwa `GPT-5.4 · high`.
 Die Stufe gibt an, welche Denkintensität Hermes beim Anbieter anfordert. Sie wird bei jedem
-Aufruf aktualisiert. Fehlt die Stufe oder kürzt Hermes die Angaben, siehst du nur das Modell.
+Aufruf aktualisiert. Fehlt eine verlässliche Angabe, siehst du nur das Modell.
 Was ein externer Anbieter intern auswählt, kann Hermes dabei nicht immer erkennen.
 
 Sind Unteragenten beteiligt, tippe auf die Anzahl. Du siehst für jeden Unteragenten eine
@@ -509,3 +509,9 @@ Die bestehende Modellauswahl und die Einstellungen für Unteragenten gelten weit
 
 Aktualisiere Plugin und Chat-App, damit du die angeforderte Denkstufe beim Antworten auch
 für Unteragenten siehst. Die Kopplung bleibt erhalten.
+
+**Update auf 0.13.1 (Denkstufe bei langen Anfragen)**
+
+Das Plugin liest die Denkstufe, bevor Hermes die Angaben für die Anzeige kürzt.
+Es ändert den Modellaufruf nicht und wertet keine Textvorschau aus. Die Chat-App
+mit der Anzeige aus 0.13.0 kann die Stufe bereits darstellen.
